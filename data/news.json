@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T03:09:45.542Z",
+  "generatedAt": "2026-11-29T01:55:15.242Z",
   "sources": [
     {
       "id": "stat",
@@ -97,28 +97,12 @@
       "snippet": "Cuts to Medicare physician payment rates for certain same-day services could impact some specialists more than others."
     },
     {
-      "title": "DeepHealth wins FDA clearance for AI tool that predicts cancer risk",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOUItajNXSTdFb05yVkJaWjBzc1pFbURJNlYxZUQ3WkNNX2hmdWQtampVQTJEemtVN3duRV9IdmR1S2lmckJ4dm1rZjJJakd0a0R2V0JUT1hPOXVzMkxYR3BpZzFQMDdldzNYZ1Q3eDN5SlYwWkViRGNlVGpUekMyUjQ1UmFITXNkMUU2NVpuNEc4d1ZHc1FMZURB?oc=5",
-      "source": "MobiHealthNews",
-      "sourceId": "mobi",
-      "date": "2026-11-25T21:22:41.000Z",
-      "snippet": ""
-    },
-    {
       "title": "STAT+: FDA approves Cogent’s drug for rare stomach cancer",
       "link": "https://www.statnews.com/2026/11/25/biotech-news-fda-approves-cogents-drug-for-rare-stomach-cancer/?utm_campaign=rss",
       "source": "STAT News",
       "sourceId": "stat",
       "date": "2026-11-25T20:44:15.000Z",
       "snippet": "Cogent Biosciences won FDA clearance for its stomach cancer treatment, in combination with a much older drug from Pfizer called Sutent."
-    },
-    {
-      "title": "Q&A: Jonathan Bush on the evolution of digital health and the future of EHRs",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONUFQbjI1clJzSW5pdGpldlIyLVZGRVUxRFFWZWV4d0kzY3dJZE9XM0tFcGNuR2dSSmxUaGtfNGI4X3k5RHY0bjVabE9sVkdDN3pINkFtNUE5VXJEdTA3VS10YXlTVXpXenJWN0hVdkphWjVzeXhEcWdHQmtoTkxvcmtCSVFPZFF2UUFyUmNaSEFuaDhxNE9PMA?oc=5",
-      "source": "MobiHealthNews",
-      "sourceId": "mobi",
-      "date": "2026-11-25T17:39:28.000Z",
-      "snippet": ""
     },
     {
       "title": "As AI spend shifts toward clinical care, IT decision-makers take their time",
@@ -433,6 +417,14 @@
       "snippet": ""
     },
     {
+      "title": "AHA, West Health team up with BD to drive hospital innovation",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQekR3RnU3aXBQRlVzdTBaWHdtcUtFaFdLUV9YS3ZPallsTDlCQkxnOF9oZng5TElDSVRMRU94RFozTjNXa1NWZVJBQkFYWVQ4VlFGY1BTa1Q2Q2RHOU55TXVFSzBRYnljWEtLaGQ5M1hjelhNRE9TbVdOY2s2WGxYajI4Y0NVVm1MV2lLMDdaVTk?oc=5",
+      "source": "Healthcare IT News",
+      "sourceId": "hitn",
+      "date": "2026-11-23T16:30:00.000Z",
+      "snippet": ""
+    },
+    {
       "title": "Advocates are central to mental health care",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRWZwLXplcWNDZWY2eURORW1Lb0lFSGJwQWVJcnZlT2dBZEM5U2QteTFaV2d5aVp0eE1ZeHVXNS1MSWgzX21Yck96NlhCblZxU0ptQXpIXzB0M00yMGdDdEM5eHNDM0tQeFE4Z0pCSnZ1cmRMZFd1RGZBdlBOSzFfS042aw?oc=5",
       "source": "MobiHealthNews",
@@ -471,14 +463,6 @@
       "sourceId": "medcity",
       "date": "2026-11-23T14:09:00.000Z",
       "snippet": "At times, the need to move faster and have appropriate context are fighting against each other, leaving clinicians with the responsibility to determine for themselves how much AI to use or trust. The post Finding Focus in the Noise: Key Opp…"
-    },
-    {
-      "title": "Exclusive: Apricity raises $16.1M for ultrasound robotics",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZFdKSkFCSVZLTGVtOXhWRmZBY3V6c1J2ZFZFbUUzeFR3RGR3SEt1S1U2bGp5OTFfZVVHYU1GTkNqcS1lYzFqa3dCTzNGZ081S1luT1dRWExyUFFjc0RaR1lZOVFTdldBWjM0M09rVnZiMDhkd1JuM2pHcEJTQ2I2TnFJRTFBeXlSYXJLWG01aw?oc=5",
-      "source": "MobiHealthNews",
-      "sourceId": "mobi",
-      "date": "2026-11-23T13:00:00.000Z",
-      "snippet": ""
     },
     {
       "title": "How Biotech Upstart Beren Turned a Pharma Failure Into a First-in-Class FDA Approval",
@@ -657,46 +641,6 @@
       "snippet": "Sanofi’s Infilbray is now approved for treating Gaucher disease type 3. The brain-penetrating small molecule is the first FDA-approved therapy for the neurological symptoms of this rare enzyme deficiency. The post FDA Approval for Sanofi Dr…"
     },
     {
-      "title": "Vera Health adds diabetes guidance to platform",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeXI5T1U3WlpEVHAwQnFad1hld21JcnItOWFiQ2d0a2FvOUNQM1hUOUtKMEFMbWppUmdNck1RWVRTYTZ5MVZRa2NNUlBmd1ZpbEV0UjFCWFZ3NlJsbGw2WEVEZ3R0LXR2SGl0UkxJUzgzUjdTUXhQZ21kMXBtN0tEMlQzb0tVUQ?oc=5",
-      "source": "MobiHealthNews",
-      "sourceId": "mobi",
-      "date": "2026-11-19T21:30:48.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "Science Corporation garners $400M and more funding news",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRXRGTmRBMFRwcllVMktoZUVMR1VWQXZkVVJXaGVfYkVVSDRkcHNLMWczVlhaTTFwbENocjRwU1Izd0s2eVdPeFZaNU1ZWFRqNFBIM0xrR3RmS3lOaVFKRV9jVTdzdmtrU25VSE5kdG9RblNkcHZjMmVFcUhqVHVKa3lZOU1DWG4tUFNrTDA0WW90Nm1v?oc=5",
-      "source": "MobiHealthNews",
-      "sourceId": "mobi",
-      "date": "2026-11-19T21:01:55.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "Tennr, OpenAI to test AI agents for prior authorization",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdGVHSkRUSWNwMTBxUVhkZHNIYkYyYlk5b3FoSW15V1B2LUdPMlFxSnlnUTRaYkpid25aQUdvNDlRUDlvOFdXdkVENWw5Q0RPWEZwLTVxRTFzbTRNQnprTHhJZDNDTjI5Q1p6OGdDdVNKV240RDIwS0xfUGxwZ19vMGlHU1pmUlVMWHZ3?oc=5",
-      "source": "MobiHealthNews",
-      "sourceId": "mobi",
-      "date": "2026-11-19T17:35:50.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "Why ambient AI notes need more than a sign-off",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WNThSdHJ4ZExCWjZzNGRpZlh5NjN2UVVGUDQ4NDBqZ1RSb3RTSnItb21EbUs4ZTlBMk5mTUJNcXlYVzBGZ0dRNmFaZHM0d1hwTERtV1RobVBlOUVHbUFUNW51WWV6cVR0cDFNMENVX1pEaWxLT2RPVHJFMDhTUQ?oc=5",
-      "source": "Healthcare IT News",
-      "sourceId": "hitn",
-      "date": "2026-11-19T17:12:12.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "VA and Oracle leaders face Senate grilling on EHRM cost increases, safety issues",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVkdyQUhxUHRJR0drOG1yUWpkUV9ram9ielNmVEY3SnVZV1Q3bXNoUmh1MlVtVXJMbE42VW5GV0NURjZ6NUppRTZCcUN0TXBRTDRZZzVqZlI4djJwVTdJR0J5TXVpZTZ6VWZIZ2VZZXpCdy1qMmFhcEFVVGo0dTM1VENmR2h3OFFOd0VUZWdVeU5aV1cxNWRsVWVic0FFOFRiQWpFZEVKcXdJNE0wZG1jLXBtQng?oc=5",
-      "source": "Healthcare IT News",
-      "sourceId": "hitn",
-      "date": "2026-11-19T16:00:00.000Z",
-      "snippet": ""
-    },
-    {
       "title": "Targeted outreach encourages patients to return for care",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORmVwTGN2bVA2X28xOXdYY0Joc2lHVm9Fdmx1U295ZHNzS2VfRlo1Wlk0UEJaM1E3TmtXS2puaG9LZlhIbTdDUXZtR1d3Z3o1Q3JmQzQtbDlGMFF4V2cwRnkxTWU1M0psVk1qUGJ0NHZ0b1M3T3RIQ3V6eEJia2pBWjlxa2ZUWlB0WWJaTjl0TQ?oc=5",
       "source": "MobiHealthNews",
@@ -718,6 +662,46 @@
       "source": "Healthcare IT News",
       "sourceId": "hitn",
       "date": "2026-11-19T14:16:00.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "VA and Oracle leaders face Senate grilling on EHRM cost increases, safety issues",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVkdyQUhxUHRJR0drOG1yUWpkUV9ram9ielNmVEY3SnVZV1Q3bXNoUmh1MlVtVXJMbE42VW5GV0NURjZ6NUppRTZCcUN0TXBRTDRZZzVqZlI4djJwVTdJR0J5TXVpZTZ6VWZIZ2VZZXpCdy1qMmFhcEFVVGo0dTM1VENmR2h3OFFOd0VUZWdVeU5aV1cxNWRsVWVic0FFOFRiQWpFZEVKcXdJNE0wZG1jLXBtQng?oc=5",
+      "source": "Healthcare IT News",
+      "sourceId": "hitn",
+      "date": "2026-11-19T08:00:00.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "Why ambient AI notes need more than a sign-off",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WNThSdHJ4ZExCWjZzNGRpZlh5NjN2UVVGUDQ4NDBqZ1RSb3RTSnItb21EbUs4ZTlBMk5mTUJNcXlYVzBGZ0dRNmFaZHM0d1hwTERtV1RobVBlOUVHbUFUNW51WWV6cVR0cDFNMENVX1pEaWxLT2RPVHJFMDhTUQ?oc=5",
+      "source": "Healthcare IT News",
+      "sourceId": "hitn",
+      "date": "2026-11-19T08:00:00.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "Tennr, OpenAI to test AI agents for prior authorization",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdGVHSkRUSWNwMTBxUVhkZHNIYkYyYlk5b3FoSW15V1B2LUdPMlFxSnlnUTRaYkpid25aQUdvNDlRUDlvOFdXdkVENWw5Q0RPWEZwLTVxRTFzbTRNQnprTHhJZDNDTjI5Q1p6OGdDdVNKV240RDIwS0xfUGxwZ19vMGlHU1pmUlVMWHZ3?oc=5",
+      "source": "MobiHealthNews",
+      "sourceId": "mobi",
+      "date": "2026-11-19T08:00:00.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "Science Corporation garners $400M and more funding news",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRXRGTmRBMFRwcllVMktoZUVMR1VWQXZkVVJXaGVfYkVVSDRkcHNLMWczVlhaTTFwbENocjRwU1Izd0s2eVdPeFZaNU1ZWFRqNFBIM0xrR3RmS3lOaVFKRV9jVTdzdmtrU25VSE5kdG9RblNkcHZjMmVFcUhqVHVKa3lZOU1DWG4tUFNrTDA0WW90Nm1v?oc=5",
+      "source": "MobiHealthNews",
+      "sourceId": "mobi",
+      "date": "2026-11-19T08:00:00.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "Vera Health adds diabetes guidance to platform",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeXI5T1U3WlpEVHAwQnFad1hld21JcnItOWFiQ2d0a2FvOUNQM1hUOUtKMEFMbWppUmdNck1RWVRTYTZ5MVZRa2NNUlBmd1ZpbEV0UjFCWFZ3NlJsbGw2WEVEZ3R0LXR2SGl0UkxJUzgzUjdTUXhQZ21kMXBtN0tEMlQzb0tVUQ?oc=5",
+      "source": "MobiHealthNews",
+      "sourceId": "mobi",
+      "date": "2026-11-19T08:00:00.000Z",
       "snippet": ""
     },
     {
@@ -953,16 +937,16 @@
       "snippet": ""
     },
     {
-      "title": "Noom unveils Noom Band and more digital health news",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTk9zRi1LdWdzZ0Y5TWRRNUFrNWJmbktnRVBJNHhWcjRSRzRxN1FKcU5VNXBtTzF5MDFfWDFadUJCbFRUa2tIX0xrUW9sVDd5azVQaXAtS1BraW85TnJsNGF0MlNDcHRNQ2FHNWFkcDZuQ1pyOEpBZlNmRDBlcEJZc1llRWZuQzFXZHdTZnJBaWk?oc=5",
+      "title": "Apple launches research study with OpenEvidence",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRTBEOGhPWnowYXBJd0Y2RnBZR0hPLWxGX0JoQWFPWjZCWEFsSnZjd0kwR01WQ3ZQLWJISDA5aXRJZUgtdXdkcU9hNTdibm5GRnl3WmdQTmF3aVJOM3dXelA2NEVMMWxVeDBtc1hoaU5fTVFRaUY3NWFXY2FyS1M2am9YQ2U?oc=5",
       "source": "MobiHealthNews",
       "sourceId": "mobi",
       "date": "2026-11-16T08:00:00.000Z",
       "snippet": ""
     },
     {
-      "title": "Apple launches research study with OpenEvidence",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRTBEOGhPWnowYXBJd0Y2RnBZR0hPLWxGX0JoQWFPWjZCWEFsSnZjd0kwR01WQ3ZQLWJISDA5aXRJZUgtdXdkcU9hNTdibm5GRnl3WmdQTmF3aVJOM3dXelA2NEVMMWxVeDBtc1hoaU5fTVFRaUY3NWFXY2FyS1M2am9YQ2U?oc=5",
+      "title": "Noom unveils Noom Band and more digital health news",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTk9zRi1LdWdzZ0Y5TWRRNUFrNWJmbktnRVBJNHhWcjRSRzRxN1FKcU5VNXBtTzF5MDFfWDFadUJCbFRUa2tIX0xrUW9sVDd5azVQaXAtS1BraW85TnJsNGF0MlNDcHRNQ2FHNWFkcDZuQ1pyOEpBZlNmRDBlcEJZc1llRWZuQzFXZHdTZnJBaWk?oc=5",
       "source": "MobiHealthNews",
       "sourceId": "mobi",
       "date": "2026-11-16T08:00:00.000Z",
@@ -977,11 +961,27 @@
       "snippet": ""
     },
     {
-      "title": "$15M for preventive health tech in India and more briefs",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMXhKTzBJNEpKcDlZS1AwMTdNRXFyajZSbmQ4UlhqOE01M1hDeTEzSmF6eTFIRVY4UW1xOVlQLW51VGlMb0RrdWQ4Zkx5NFlBdDE4N3EzQnY4NlR1N0JuMF82blJjSC15MXc0M0RYN0p2WXZWd2hkNnpQVEh6c3hZLU9zWjh5dmttc0doWnVKRFVDNVU?oc=5",
-      "source": "MobiHealthNews",
-      "sourceId": "mobi",
-      "date": "2026-11-16T00:43:23.000Z",
+      "title": "Fullerton Health IT breach exposes 140,000 worker records",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU05xMWs0Nlp6UVgxc05GWjk0ZlNkUUVRdHZ3VkQxY2R0TE5OVHZGLXlGbTVFc2x4clZXWHR0cEhaWnphcjRZY3E5UHFuUVZRZDRFRjlSek05MktKcFl0OGhCUGFfeHAzMFlMUFp3QU5pSy1oSmN4N0diMV9uc0VRMnBmdHlldDMtUFBwbUdHZk9ESzc2elo5QU9JaWVJelB5?oc=5",
+      "source": "Healthcare IT News",
+      "sourceId": "hitn",
+      "date": "2026-11-15T08:00:00.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "Hong Kong prepares to make medical device regulation mandatory",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT0lpTHMxLTlnOGNwWGpGMFVSNzZ2NVZRWHQtYjcxWHJQeEF6emtudlI0bDE1RVROcEhtSm56cjFMNXZIN0dac3V4N1RieDk5ZUxGLUd6UGV5NmxYX3VxbUZ0M0R4dHo5Q3N4SjgtMVM4dEstLThObTlVckEycjFIRnhORlB4M2JnSXpyazBXZjdnNHJUd3RQcWJ1MFZ6ckdETUhsaA?oc=5",
+      "source": "Healthcare IT News",
+      "sourceId": "hitn",
+      "date": "2026-11-15T08:00:00.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "Southern Cross Care streamlines records access and more briefs",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUHVzUkxXM1VhUjVTTTFvSXM5TVZYX1pIc0x4R2QtNkNaMXl0OG1kR2I4d0gwQjdYVVRDRV82ZkYyQ1lTeVI1aERIS1U3c0ZuV0pWa1ktQ2o0WTZ1ZXl5OHVCZ1E1SWVySEhtSVY5RklROG1qdkE5cXYtSlQ0WF8zV3R5RnhSalBkaVVScTNSTWthV2hLNmgxelhxVU0yZTE0Q29nMUN2dw?oc=5",
+      "source": "Healthcare IT News",
+      "sourceId": "hitn",
+      "date": "2026-11-15T08:00:00.000Z",
       "snippet": ""
     }
   ]

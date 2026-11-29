@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T01:55:17.333Z",
+  "mode": "ai",
+  "model": "claude-haiku-4-5",
+  "newCount": 4,
+  "sources": {
+    "Healthcare IT News": 4
+  },
+  "summary": "Healthcare organizations are pursuing innovation initiatives while facing mounting security pressures. The American Hospital Association and West Health partnered with Becton Dickinson to advance hospital innovation efforts, signaling continued industry focus on modernization. However, a significant breach at Fullerton Health IT exposed personal records for 140,000 workers, underscoring persistent cybersecurity vulnerabilities across the sector. On the regulatory front, Hong Kong is moving toward mandatory medical device regulation, reflecting a global trend toward stricter compliance requirements. Meanwhile, Southern Cross Care is implementing streamlined records access systems, part of broader efforts by healthcare providers to improve operational efficiency and data accessibility.",
+  "items": [
+    {
+      "title": "AHA, West Health team up with BD to drive hospital innovation",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQekR3RnU3aXBQRlVzdTBaWHdtcUtFaFdLUV9YS3ZPallsTDlCQkxnOF9oZng5TElDSVRMRU94RFozTjNXa1NWZVJBQkFYWVQ4VlFGY1BTa1Q2Q2RHOU55TXVFSzBRYnljWEtLaGQ5M1hjelhNRE9TbVdOY2s2WGxYajI4Y0NVVm1MV2lLMDdaVTk?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-11-23T16:30:00.000Z"
+    },
+    {
+      "title": "Fullerton Health IT breach exposes 140,000 worker records",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU05xMWs0Nlp6UVgxc05GWjk0ZlNkUUVRdHZ3VkQxY2R0TE5OVHZGLXlGbTVFc2x4clZXWHR0cEhaWnphcjRZY3E5UHFuUVZRZDRFRjlSek05MktKcFl0OGhCUGFfeHAzMFlMUFp3QU5pSy1oSmN4N0diMV9uc0VRMnBmdHlldDMtUFBwbUdHZk9ESzc2elo5QU9JaWVJelB5?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-11-15T08:00:00.000Z"
+    },
+    {
+      "title": "Hong Kong prepares to make medical device regulation mandatory",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT0lpTHMxLTlnOGNwWGpGMFVSNzZ2NVZRWHQtYjcxWHJQeEF6emtudlI0bDE1RVROcEhtSm56cjFMNXZIN0dac3V4N1RieDk5ZUxGLUd6UGV5NmxYX3VxbUZ0M0R4dHo5Q3N4SjgtMVM4dEstLThObTlVckEycjFIRnhORlB4M2JnSXpyazBXZjdnNHJUd3RQcWJ1MFZ6ckdETUhsaA?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-11-15T08:00:00.000Z"
+    },
+    {
+      "title": "Southern Cross Care streamlines records access and more briefs",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUHVzUkxXM1VhUjVTTTFvSXM5TVZYX1pIc0x4R2QtNkNaMXl0OG1kR2I4d0gwQjdYVVRDRV82ZkYyQ1lTeVI1aERIS1U3c0ZuV0pWa1ktQ2o0WTZ1ZXl5OHVCZ1E1SWVySEhtSVY5RklROG1qdkE5cXYtSlQ0WF8zV3R5RnhSalBkaVVScTNSTWthV2hLNmgxelhxVU0yZTE0Q29nMUN2dw?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-11-15T08:00:00.000Z"
+    }
+  ]
+}
