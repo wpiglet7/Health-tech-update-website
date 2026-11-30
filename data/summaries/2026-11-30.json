@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T02:32:46.370Z",
+  "mode": "ai",
+  "model": "claude-haiku-4-5",
+  "newCount": 13,
+  "sources": {
+    "MobiHealthNews": 7,
+    "MedCity News": 4,
+    "Healthcare IT News": 2
+  },
+  "summary": "Health technology is advancing rapidly across multiple domains this week. Device innovation continues with an RMIT spinoff pursuing FDA clearance for a gel-free ECG patch, while DeepHealth secured FDA approval for an AI tool predicting cancer risk, demonstrating progress in both hardware and software solutions. On the AI front, healthcare organizations are increasingly deploying voice-enabled systems—Innovaccer has integrated Grok Voice into its Gravity Voice AI platform to automate patient engagement workflows, and Ant Group released open-weight medical AI models, though Australian healthcare workers report lacking adequate AI guidance for implementation. Regulatory developments are emerging globally, with Korea revising its healthcare data use guidelines to cover large language models, signaling growing policy attention to generative AI in healthcare. The sector continues attracting investment, with notable funding announcements in November, while analyst projections suggest healthcare services and technology revenue will surpass $500 billion by 2030, indicating sustained momentum and market expansion ahead.",
+  "items": [
+    {
+      "title": "RMIT spinoff targets US nod for gel-free ECG patch",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd3FvRGs2cndLZEVBeTcxY1JjcHVkaFFuSWNMLXZHNjVYVXRZMTR3LXdtOHpqSFkyb29PelQtbnF0Q2ZkdUY3RzZrS3FIZTAyMk5zUk9tUWk0S2hsazJPbGhYcGVINnN3RHotRDh2VnpFX1lnaU5uRzY4VEJQNV9aQm9xdXBkZWNxOG9iUnN3Yw?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-11-30T01:29:39.000Z"
+    },
+    {
+      "title": "Innovaccer Integrates Grok Voice Into AI Agents to Automate Patient Engagement Workflows",
+      "link": "https://medcitynews.com/2026/11/innovaccer-integrates-grok-voice-into-ai-agents-to-automate-patient-engagement-workflows/",
+      "source": "MedCity News",
+      "date": "2026-11-30T01:20:25.000Z"
+    },
+    {
+      "title": "Ant Group unveils open-weight medical AI models and more briefs",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSjIzaWlxUy1FUmQtUHZkQlRLbzlqaXliUHJMLTBsOUlva3I0dFphQVFNcmI1WnpJRjdxQVZ4b0dKWU0zMkJJNDNIS2JxTThZaTU2ZTZ0eFpmbU5NblBDbnBkY055NWJmNldVck5YQ04ySU8wVDZFWXcwM2NlM0VjNGxDZC1fN1R1am1yV1I3QTJ5YmFwSFFGMFZuZlJsdnRiVW1vQ3J3UQ?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-11-30T00:23:20.000Z"
+    },
+    {
+      "title": "Australian healthcare workers lack AI guidance and more briefs",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUGRtMFhnNGptTVhFeUVFQnQ0djRlZnQteEFxVTVUSTRnYVAwdEJrc1JoMGk1dzNuMzZUUnBXbFRDUWZqN1RjUlk1VkRiRHZzYTg4a2lmcUt4WG4ySU1qLUF5N25idDJoZEJrMHo1cXlubU85UUtUS2ZYcWdsMEVDenpmeWVhWnpkS3A5dEFMd1NuQmtQVnBoSVA2eUlYalNRYmQ4SzMzVQ?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-11-30T00:13:15.000Z"
+    },
+    {
+      "title": "Korea to cover LLMs in revised healthcare data use guide and more briefs",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWTFuZ19fSDl2cEJmbTVCN1pyLWRMaHd2cGVpTDRZWDRvSjhkX3BfeXhEUnUxTDB4cVMwWWJFN0NUc3FlVEJEd01vVDMtWGs0VmZWV2h0Y09iU0tyUkJzd2x1OG9aWl8xdHZKZHUwVUpvQXdJNmRuNkpJNTRUWVlLM2FjemlvTjNqR1lsb1h3WVY0SjlPVndScGF0WHJoa0FMb0k2bUhPNm1XQ2tvN0E?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-11-29T23:53:25.000Z"
+    },
+    {
+      "title": "4 Notable Health Tech Funding Announcements in November",
+      "link": "https://medcitynews.com/2026/11/4-notable-health-tech-funding-announcements-in-november-2/",
+      "source": "MedCity News",
+      "date": "2026-11-29T16:08:00.000Z"
+    },
+    {
+      "title": "Age Is More Than a Number — And Blood Vessels May Prove It",
+      "link": "https://medcitynews.com/2026/11/age-is-more-than-a-number-and-blood-vessels-may-prove-it/",
+      "source": "MedCity News",
+      "date": "2026-11-29T14:25:08.000Z"
+    },
+    {
+      "title": "Do We Have a Choice But to Ensure the Success of VBC? Part 2",
+      "link": "https://medcitynews.com/2026/11/do-we-have-a-choice-but-to-ensure-the-success-of-vbc-part-2/",
+      "source": "MedCity News",
+      "date": "2026-11-29T13:30:00.000Z"
+    },
+    {
+      "title": "Consumer",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVTNERU96ZEM1UGx3UVI3ZXlUUnpYUXg2Rk02TGlSZV9FY0VkNnViQmwyUVNjVWl5U2t4bXNCX0JETzFPckJ0cU82aTdCcGQwMmJsSEpkdldzZHAyQWl5eHhXZUR4a0d6a2E1NGRQMHNET2JYbzBlTFVmUlhnNlFyZUM5NkVXdWwzaGJLNVlfRU16UFllU3VR?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-11-26T09:51:06.000Z"
+    },
+    {
+      "title": "DeepHealth wins FDA clearance for AI tool that predicts cancer risk",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOUItajNXSTdFb05yVkJaWjBzc1pFbURJNlYxZUQ3WkNNX2hmdWQtampVQTJEemtVN3duRV9IdmR1S2lmckJ4dm1rZjJJakd0a0R2V0JUT1hPOXVzMkxYR3BpZzFQMDdldzNYZ1Q3eDN5SlYwWkViRGNlVGpUekMyUjQ1UmFITXNkMUU2NVpuNEc4d1ZHc1FMZURB?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-11-25T21:22:41.000Z"
+    },
+    {
+      "title": "Healthcare services, technology revenue will top $500B by 2030: McKinsey",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRXAwWkRJSTR2dmZlaGQ0NkJWd0s5TmNCU1FkYWNJclBlY0JLSlg2UlJULUtLeEYtN0ZRVGNHWWhUSWVHZ1hDYXFBR2lsNmZDQm9yckdSRmNpQ2V5czZ5blpOOEJaR2M2dzJnRlI1czA2YVlDVUlteGJYSUZsNTFfWXhJWHRCYjFuYUF2bl9NUWF3Ym9KVUJKS2l1VVlrM3VqLTZFZA?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-11-25T18:05:30.000Z"
+    },
+    {
+      "title": "Q&A: Jonathan Bush on the evolution of digital health and the future of EHRs",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONUFQbjI1clJzSW5pdGpldlIyLVZGRVUxRFFWZWV4d0kzY3dJZE9XM0tFcGNuR2dSSmxUaGtfNGI4X3k5RHY0bjVabE9sVkdDN3pINkFtNUE5VXJEdTA3VS10YXlTVXpXenJWN0hVdkphWjVzeXhEcWdHQmtoTkxvcmtCSVFPZFF2UUFyUmNaSEFuaDhxNE9PMA?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-11-25T17:39:28.000Z"
+    },
+    {
+      "title": "Jessica Hagen",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1La1hDUzJfMDlzaExpSFhUMElXMjFkbG9BTFVhWDNuM2EyRDgzcFRWajRidW5pdVpmbVRHOHc1SkxrWXY0d0J6ZGlCWURaVjRTZWpzVHNNcHhvcUZKdDE2VQ?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2022-09-20T17:54:47.000Z"
+    }
+  ]
+}
