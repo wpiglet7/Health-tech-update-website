@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T09:46:24.793Z",
+  "mode": "ai",
+  "model": "claude-haiku-4-5",
+  "newCount": 27,
+  "sources": {
+    "STAT News": 16,
+    "MobiHealthNews": 6,
+    "MedCity News": 5
+  },
+  "summary": "Health technology and policy developments today reflect significant tension between innovation momentum and regulatory scrutiny. The FDA's leadership transition, with Sara Brenner appointed as acting commissioner, signals potential shifts in regulatory approach as the Trump administration emphasizes faster clinical trials and pharmaceutical pricing pressure. Meanwhile, AI adoption is accelerating across healthcare—from Great Ormond Street's agentic AI hospital program to FDA clearances for GE HealthCare's MRI software and Johnson & Johnson's AFib platform—though questions persist about whether AI is currently reducing or inflating costs, with one expert warning it prioritizes revenue over patient health. The Medicare Advantage industry faces mounting regulatory pressure and potential tens of billions in annual budget cuts, while primary care access deteriorates despite policy support and clinical trial participation remains hampered by patient trust concerns. On the drug development front, BioNTech's recruitment of GSK's top oncology researcher underscores the biotech sector's pivot toward cancer therapy, and Summit Therapeutics' lung cancer drug showed superiority to Keytruda in a head-to-head trial. Legal challenges to health systems' AI training practices also emerged, raising patient consent and privacy concerns when recorded conversations are shared with outside entities.",
+  "items": [
+    {
+      "title": "Opinion: Doctors in training have to get out of the classroom and into the living room",
+      "link": "https://www.statnews.com/2026/12/01/community-engaged-medical-education-training/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-01T09:30:00.000Z"
+    },
+    {
+      "title": "STAT+: Epic Systems is the house that Judy Faulkner built. She intends to defend it",
+      "link": "https://www.statnews.com/2026/12/01/judy-faulkner-epic-systems-power-control-conflict/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-01T09:30:00.000Z"
+    },
+    {
+      "title": "Their loved one changed, and they didn’t know why. A chance meeting at a bar gave them closure",
+      "link": "https://www.statnews.com/2026/12/01/cte-study-boston-university-diagnosis-living-people/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-01T09:30:00.000Z"
+    },
+    {
+      "title": "Provider",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mSHhvemxHM3R5S3VuQUxYWVl0SVpHQXc0UmttUTl6dEFhbXlHaG04UjVQQTNOazNzV09rM0xKVi1tUk9fTlFoeC1UMHg1TUF1SnBZZDZlYk03THMzazZ2LXNGUjF6TTN2allF?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-01T07:16:14.000Z"
+    },
+    {
+      "title": "STAT+: MAHA ally Sara Brenner named acting commissioner of the FDA",
+      "link": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-01T00:37:14.000Z"
+    },
+    {
+      "title": "How NHS in the UK is Leveraging Agentic AI",
+      "link": "https://medcitynews.com/2026/11/how-nhs-in-the-uk-is-leveraging-agentic-ai/",
+      "source": "MedCity News",
+      "date": "2026-11-30T23:24:06.000Z"
+    },
+    {
+      "title": "AI Has Potential to Be Deflationary, But Is Currently Inflationary, Expert Says",
+      "link": "https://medcitynews.com/2026/11/ai-has-potential-to-be-deflationary-but-is-currently-inflationary-expert-says/",
+      "source": "MedCity News",
+      "date": "2026-11-30T23:08:16.000Z"
+    },
+    {
+      "title": "STAT+: RSNA 2026: AI draft reporting, more breast cancer prediction, and PowerScribe shakeups",
+      "link": "https://www.statnews.com/2026/11/30/rsna-in-30-seconds-ai-draft-reporting-breast-cancer-prediction-powerscribe/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-11-30T22:55:00.000Z"
+    },
+    {
+      "title": "Johnson & Johnson gains FDA approval for AFib platform",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd012RFpUaWY2YWFLNkp3Y25zWVAtVnRXZ2RXWUN3R2R4YmdUZW9CVlRQQU90LXo4MGswWTRrZUFRc3pMang5OHQzZFVDaHlMdllyU1I4MFBjaVRLaXM4TWZLQmZpVVN5dEVoUGhXZ3pSbXByTTVucFAyX3BDV3ZGWEJOT0FZX3RTLVByQQ?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-11-30T20:41:27.000Z"
+    },
+    {
+      "title": "STAT+: Medicare Advantage threats, and ‘shocking’ employer costs",
+      "link": "https://www.statnews.com/2026/11/30/medicare-advantage-2027-outlook-unitedhealth-optum-new-york-clinics/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-11-30T18:07:18.000Z"
+    },
+    {
+      "title": "GE HealthCare receives FDA clearance for AI software for 2D MRI",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQak96T2VsWDZHakVrck9fcHZFeXlIVVUzVS1OeEczUW13alNiaXlQOU5EZmlyX0pyT19ndnVyNTVwd3B1TXVmNF9VajB5NS1FT29qUWFvMFp5WmpFWnRiWFdXRno3NHMxanN6UC1PRjQyblRjZy1wRi1TMEdSemJFX0s5QldDX2swMXZreVZzSkpzQ3NuV2c?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-11-30T17:36:15.000Z"
+    },
+    {
+      "title": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
+      "link": "https://www.statnews.com/2026/11/30/ebola-outbreak-congo-6000-deaths-health-worker-attacks/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-11-30T16:30:16.000Z"
+    },
+    {
+      "title": "Building relationships improves chronic care management",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeS1TcVk5RFhVdGhEb3E3ME1iZ3BURjR4a1JhZFVkX0hraUI3SGx0UVh4RVRtX0hjTFM3dVhMVFRPajR6S3VocEZvT0ZkVk9SdGJDZDZUUnRBS0I5VTM0VlpnT2N4LXdnVHN0ay1PSGxmWTlodWNBVE5RZDlDQnhoSFkzbGZpc2ZrMDA2LUNsWHdVTWNwaGFr?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-11-30T15:11:16.000Z"
+    },
+    {
+      "title": "STAT+: BioNTech hires GSK’s top oncology researcher as it tightens focus on cancer drugs",
+      "link": "https://www.statnews.com/2026/11/30/biontech-hires-gsk-top-oncology-researcher-focus-on-cancer/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-11-30T15:05:28.000Z"
+    },
+    {
+      "title": "STAT+: Particle accelerator sales on the rise",
+      "link": "https://www.statnews.com/2026/11/30/biotech-news-particle-accelerator-sales-on-the-rise/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-11-30T14:41:07.000Z"
+    },
+    {
+      "title": "STAT+: Pharmalittle: We’re reading about trust in clinical trials, Democrats and Trump’s MFN plan, and more",
+      "link": "https://www.statnews.com/pharmalot/2026/11/30/clinical-trials-trump-democrats-drug-pricing-mfn/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-11-30T14:30:26.000Z"
+    },
+    {
+      "title": "Health Systems Are Facing Legal Challenges In Training AI Models",
+      "link": "https://medcitynews.com/2026/11/health-systems-are-facing-legal-challenges-in-training-ai-models/",
+      "source": "MedCity News",
+      "date": "2026-11-30T14:01:00.000Z"
+    },
+    {
+      "title": "Why it’s harder than ever to see a primary care doctor",
+      "link": "https://www.statnews.com/2026/11/30/health-news-why-its-so-hard-to-see-a-primary-care-doctor/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-11-30T13:18:30.000Z"
+    },
+    {
+      "title": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
+      "link": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-11-30T13:05:02.000Z"
+    },
+    {
+      "title": "Imagine360 CEO: Alternative Health Plans Can  Bend the Cost Curve by Addressing Unit Costs",
+      "link": "https://medcitynews.com/2026/11/imagine360-ceo-alternative-health-plans-can-bend-the-cost-curve-by-addressing-unit-costs/",
+      "source": "MedCity News",
+      "date": "2026-11-30T12:45:00.000Z"
+    },
+    {
+      "title": "This Medicare Advantage Plan Combines Western Medicine and Eastern Wellness",
+      "link": "https://medcitynews.com/2026/11/this-medicare-advantage-plan-combines-western-medicine-and-eastern-wellness/",
+      "source": "MedCity News",
+      "date": "2026-11-30T12:30:00.000Z"
+    },
+    {
+      "title": "STAT+: The U.S. wants faster clinical trials. But first, it needs more willing patients",
+      "link": "https://www.statnews.com/2026/11/30/faster-clinical-trials-act-operation-trialblazer-increase-patient-trust/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-11-30T09:30:00.000Z"
+    },
+    {
+      "title": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community",
+      "link": "https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-11-30T09:30:00.000Z"
+    },
+    {
+      "title": "Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead",
+      "link": "https://www.statnews.com/2026/11/30/california-ai-doctor-ban-research-doctronic-utah/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-11-30T09:30:00.000Z"
+    },
+    {
+      "title": "STAT+: From slashed quality scores to ‘Medicare for All,’ Medicare Advantage faces regulatory tidal wave",
+      "link": "https://www.statnews.com/2026/11/30/medicare-advantage-2027-forecast-audits-cuts-political-pressure/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-11-30T09:30:00.000Z"
+    },
+    {
+      "title": "AI finds patterns in care, but can it be trusted?",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ0lPcDkydmlkNmRVTUV4T3pjMmpJN0hIRXY1WmxnY2p2TWtWUlAzc3ZqOS1hNUZJR2hYbjhrNnZEd2lUUERBMGphNXRKdDFlV2dybkFVbVRsaGlKVWVVd01zb3ZKV1N4ajJKeVlfQmZ0VHpzZnNFQlFqSkxkSWtGQ2h4NHpXeDg?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-11-30T07:13:42.000Z"
+    },
+    {
+      "title": "ASIA",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5IeDZzTDUxRUdid25tSjVkVmNsMnFFTUdsOF9iTzFoMV9SU2ZNSFhnbjJPeUVSTmRWM2NYZ3R2V3A4V2FxRjhobEpBMA?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2021-08-31T07:13:56.000Z"
+    }
+  ]
+}
