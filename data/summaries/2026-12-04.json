@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-03T20:55:24.725Z",
+  "mode": "ai",
+  "model": "claude-haiku-4-5",
+  "newCount": 38,
+  "sources": {
+    "MedCity News": 6,
+    "STAT News": 20,
+    "MobiHealthNews": 6,
+    "Healthcare IT News": 6
+  },
+  "summary": "Today's health-tech news reflects several urgent industry pressures. A key shareholder rebellion is mounting against pharmaceutical companies, with major investors demanding transparency on how drugmakers justify R&D spending relative to high drug prices, while Biogen's lupus drug failure in systemic cases underscores ongoing clinical trial challenges. On the access front, roughly one-third of Americans are skipping needed medical care due to costs, and states face implementation uncertainty around new Medicaid work requirements set to take effect in weeks. The hospital sector is rapidly adopting generative AI tools—including novel applications like Epic's new system to verify AI-generated clinical summaries—though reliability and cybersecurity remain focal concerns heading into 2027. In less encouraging developments, unproven exosome treatments are proliferating through cosmetic clinics despite FDA warnings, and medical residency training in substance use disorders is being scaled back despite decades of advocacy for addiction competencies.",
+  "items": [
+    {
+      "title": "Biogen Lupus Drug Fails 2 Pivotal Trials, But Could Still Become a Blockbuster Seller",
+      "link": "https://medcitynews.com/2026/12/biogen-lupus-litifilimab-bdca2-immunology-inflammation-cle-sle-biib/",
+      "source": "MedCity News",
+      "date": "2026-12-03T20:30:32.000Z"
+    },
+    {
+      "title": "STAT+: Pharma companies say R&D spending justifies high drug prices. Shareholders are pressing to see the evidence",
+      "link": "https://www.statnews.com/pharmalot/2026/12/03/pharma-companies-face-shareholder-proposals-to-disclose-rnd-spending-for-justifying-prices/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-03T19:38:50.000Z"
+    },
+    {
+      "title": "Blackbird Health secures $32M for hybrid youth mental health",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTTlyTlNFa055U3pKZWt5YWphYTQ2akFMdjgzV2Q1dXFiQmxnN3JuUFZqMEtQaU1kM1hWdUxTVEJmTjNnZDFiUHZzelFCSVU1NXRBQm93OGtkQVlYcXZkZnJGamtmX2V1UnI4MVVKX1hxTXVVemVhMXloSEFlb1dqbmRUUEtUV3V4MW5YVmxuSXZVVGN4UVE?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-03T18:59:30.000Z"
+    },
+    {
+      "title": "Reliability takes center stage in 2027, a Kaiser Permanente IT leader says",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVkIyOHJjYjFraGJNdkxnSnU2X0JqWnFWSnQ1OGd5eWRxTEhmRWFtcHlnSXF2YWszVXpSQnRqRUoyejZwSHROQXAtbGQydXVKd3RVTnNvbVN5RldoMDl3bE9uWjBsc0VjR3RXQ2NDci10SkJBVjNfOXpkSGU1SlluWTQ5QkxYbHc2MkZ2WFBrOG43SVVDVEM3bkhlZUp1MFFrcVJXSkw4NTIyZw?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-03T18:36:22.000Z"
+    },
+    {
+      "title": "UW Health, Epic develop AI tool to check accuracy of AI clinical summaries",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMFNxbWo2b2JwZXBVQTNGYmpJVlU5SElSeERVOUpTWkYyN1VrZmk2azdwY3Y1ZENvTnplYUY3aHZ5V0VtTUlsNHVUdVRDYTdkaFRoOFYtVHZ0UURKMzkzcHZlNUw3SnI3SFJWWHZlMFR1NUlVT0VRX2hRWTROaWZReGNvaEVOdmxvT3NuNS02WE1QZWZKeXhXSk1YOW1RbHY0N0dncTI2SXo?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-03T17:01:42.000Z"
+    },
+    {
+      "title": "STAT+: Hospital use of generative AI explodes, data show",
+      "link": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-03T16:25:47.000Z"
+    },
+    {
+      "title": "STAT+: Anti-aging exosome treatments are booming, despite FDA warnings and a lack of scientific backing",
+      "link": "https://www.statnews.com/2026/12/03/exosome-treatments-boom-unapproved-therapy-market-growth/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-03T16:00:00.000Z"
+    },
+    {
+      "title": "k health",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJdFJHME5sbms2Nk9xNWU0VDY2cWFOZHdkN29Vb0p0UUNnOWtTcWhmQk56azNydUFQUENuc011cF9XTUs0RXFGaDR1V0ZrNVJrME12ZU5pTGpBa1kzeTRv?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-03T15:45:00.000Z"
+    },
+    {
+      "title": "About 1 in 3 Americans skipped medical care in recent months because of costs, new poll finds",
+      "link": "https://www.statnews.com/2026/12/03/americans-skipped-medical-care-because-of-cost-new-poll/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-03T15:37:17.000Z"
+    },
+    {
+      "title": "STAT+: Will states delay enforcement of Medicaid work requirements?",
+      "link": "https://www.statnews.com/2026/12/03/medicaid-work-requirements-loom-measles-outbreak-vaccines-dc-diagnosis/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-03T15:35:51.000Z"
+    },
+    {
+      "title": "Device visibility is critical for managing cyber risk",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSDBaRUVremhUTXpiX3ktb1A0MlYxN1VKQ1NuTkVZRFEtX09oNndGRndUWENiUnhZbGk1bVQyaGIxRmpuNUV2ZTZSNVlzbGdTajR5eDNoX3Z3VGlNa1BsRmhZQUh6NXpqWERuUFg3ZlhLdnNyNkFBMHFCZVI2bjlEQWFTMHQwRFZqdkM0?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-03T15:16:16.000Z"
+    },
+    {
+      "title": "Digital Health Is Growing Up — It’s Time To Prove It Can Be Trusted",
+      "link": "https://medcitynews.com/2026/12/digital-health-is-growing-up-its-time-to-prove-it-can-be-trusted/",
+      "source": "MedCity News",
+      "date": "2026-12-03T14:38:00.000Z"
+    },
+    {
+      "title": "What to think about with the HIPAA Security update",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUEFDMjYzeWh4S1JFcDdDTS1waE10bWdyWDk0Z0FYR3RpQUNnRHpfM3NkUEFwSTk4TXhzWDB4QUNtb2lKMjZsWmFFSnAxSEJlX0VuYzY0dXIzSmJDU1h2eEpTdnBDWENJWjlWaVRIQkZLNzcwWjdfOUtYWTEza1dBT1J2OA?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-03T14:33:00.000Z"
+    },
+    {
+      "title": "STAT+: Pharmalittle: We’re reading about a Biogen drug’s mixed results, FDA approval of higher-dose Ozempic, and more",
+      "link": "https://www.statnews.com/pharmalot/2026/12/03/biogen-lupus-studies-mixed-results-trump-drug-rebate-pilot/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-03T14:19:30.000Z"
+    },
+    {
+      "title": "STAT+: GSK tests Shingrix in heart attack, stroke trial",
+      "link": "https://www.statnews.com/2026/12/03/biotech-news-gsk-tests-shingrix-in-heart-attack-stroke-trial/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-03T13:15:43.000Z"
+    },
+    {
+      "title": "Rising health care costs are not affecting states equally",
+      "link": "https://www.statnews.com/2026/12/03/health-news-rising-health-care-costs-are-not-affecting-states-equally/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-03T13:05:02.000Z"
+    },
+    {
+      "title": "How to Eliminate Administrative Burden from Primary Care Practices",
+      "link": "https://medcitynews.com/2026/12/how-to-eliminate-administrative-burden-from-primary-care-practices/",
+      "source": "MedCity News",
+      "date": "2026-12-03T12:45:00.000Z"
+    },
+    {
+      "title": "Providers Need a Tool to Better Project Operational Costs Through Multiple Data Sources",
+      "link": "https://medcitynews.com/2026/12/providers-need-a-tool-to-better-project-operational-costs-through-multiple-data-sources/",
+      "source": "MedCity News",
+      "date": "2026-12-03T12:30:00.000Z"
+    },
+    {
+      "title": "STAT+: Biogen reports mixed outcomes from trials of lupus drug",
+      "link": "https://www.statnews.com/2026/12/03/biogen-lupus-drug-litifilimab-trial-mixed-results/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-03T11:55:00.000Z"
+    },
+    {
+      "title": "STAT+: The fragility of ImmunityBio’s brain tumor survival data",
+      "link": "https://www.statnews.com/2026/12/03/immunitybio-patrick-soon-shiong-cancer-therapy-trial/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-03T11:30:00.000Z"
+    },
+    {
+      "title": "STAT+: Fiji, measles, and vaccines: the investigations Democrats are launching into RFK Jr.",
+      "link": "https://www.statnews.com/2026/12/03/democrats-probe-rfk-jr-ethics-vaccines-measles/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-03T09:30:00.000Z"
+    },
+    {
+      "title": "Opinion: It’s too early to declare victory against the Trump administration’s war on science",
+      "link": "https://www.statnews.com/2026/12/03/war-on-science-biomedical-research-budgets-politics/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-03T09:30:00.000Z"
+    },
+    {
+      "title": "Opinion: Medical schools must build climate change into the curriculum",
+      "link": "https://www.statnews.com/2026/12/03/medical-school-climate-change-planetary-health-curriculum/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-03T09:30:00.000Z"
+    },
+    {
+      "title": "STAT+: As Medicaid work requirements loom, states face uncertainty about how to proceed",
+      "link": "https://www.statnews.com/2026/12/03/medicaid-work-requirements-states-uncertain-hold-harmless-option/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-03T09:30:00.000Z"
+    },
+    {
+      "title": "STAT+: Men popularized longevity. Women may be the first to benefit",
+      "link": "https://www.statnews.com/2026/12/03/longevity-science-delaying-menopause-ovarian-aging/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-03T09:30:00.000Z"
+    },
+    {
+      "title": "Required training in pain and addiction treatment is being dropped for medical residents",
+      "link": "https://www.statnews.com/2026/12/03/acgme-medical-residents-pain-management-addiction-training-dropped/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-03T09:30:00.000Z"
+    },
+    {
+      "title": "Can Care Orchestration Do For Ambience Healthcare What Ambient Scribing Couldn’t?",
+      "link": "https://medcitynews.com/2026/12/can-care-orchestration-do-for-ambience-healthcare-what-ambient-scribing-couldnt/",
+      "source": "MedCity News",
+      "date": "2026-12-03T00:31:05.000Z"
+    },
+    {
+      "title": "CDC director says agency will release plan to regain U.S. measles elimination status",
+      "link": "https://www.statnews.com/2026/12/02/cdc-director-measles-elimination-status-remarks/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-02T22:59:42.000Z"
+    },
+    {
+      "title": "Startup Raises $3.3M to Expand Access to Health Benefits for Hospitality Workers",
+      "link": "https://medcitynews.com/2026/12/startup-raises-3-3m-to-expand-access-to-health-benefits-for-hospitality-workers/",
+      "source": "MedCity News",
+      "date": "2026-12-02T22:46:23.000Z"
+    },
+    {
+      "title": "Kennedy’s definition of ultra-processed foods is here at last",
+      "link": "https://www.statnews.com/2026/12/02/ultra-processed-food-definition-maha-movement-rfk-jr/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-02T22:08:36.000Z"
+    },
+    {
+      "title": "Legion Health raises $17M for virtual psychiatry",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUkluMDRqUVh3UzhwYWxNdVFxZENXZTN0OVVPQ1daeFJCOFVITVRpRDgzSFJ5M042SXphUjFoQml5NzhtV0xwak82SVh4eXhreVV6NEFwZTI1NmFaVVNiaWRyZnpMc08ya3lqZjByem84OUhfZDkxWmlQZFFDeVFfSnpQaGZ3QQ?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-02T21:01:41.000Z"
+    },
+    {
+      "title": "STAT+: RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety",
+      "link": "https://www.statnews.com/2026/12/02/rsna-fda-generative-ai-radiology-liability-whole-body-mri-anxiety/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-02T20:23:44.000Z"
+    },
+    {
+      "title": "How STAT got inside Epic Systems",
+      "link": "https://www.statnews.com/2026/12/02/stat-epic-systems-investigation-inside-look/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-02T18:00:34.000Z"
+    },
+    {
+      "title": "AI is changing healthcare's digital front door – can hospitals keep up?",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNEVuZ3hyVUFVM3pIZEhvWWowOGxlR0dPZjhIVE1raFJwNjB0bUJ5Ui1Td3BaOUk5czZnbTFWZnJIbW9HVmhOSFlRZTUzd1FrOUQ0cmhpZG1zTGFwcDVENUkzYmMwaTN1S1k2RGxjOXlRQjdXQ1BvNUtnTVhMdXc5MUJSaU5MMGRHbmpZY0pBbktZZExhc0h6bUhUdWxGbjNx?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-02T17:02:49.000Z"
+    },
+    {
+      "title": "Warren Buffett dies at 96, leaving a legacy in healthcare and philanthropy",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDdmUzNIWGtSbVNmOUVfQ1RXaVU4bmJiS3Z1bWtOZTVHRVRGTHJvRDFGblVfWlFtZkhoajhocnpmN3VUMVh0QVlwMlVjcERWNjdicFRKWS1rZDhIdGtLdFdYeXV4Y2xEaWxfNy1NUG14bVB3SWVUM29DUXl3dk5zVmtuV1VuWFI0djBuQU9pYk9DZElkQlg2NDFfSDEzdXh0WWl3?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-02T16:54:22.000Z"
+    },
+    {
+      "title": "DEA issues final rule on telehealth controlled substance prescribing",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX2VPSFdsNGhKRGgwb3ZwREdCSElMd19YSW45QWc0MEtOeG02V3VGc3JHZDZ2eFZUaHVrNXAyZk9qSlZDNFI5TVBQQXI4LUtkaVYweTVjRkVwUFlFMThzYVZXMU94Vjl2SlpxTW13WXJPWDFOZmRVclB3QUZSR3poWkpLSEZFejhrYlZPWU5YVTB2M2wwd3N4QU45dWIteTB3VGNUSGd3?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-02T15:30:00.000Z"
+    },
+    {
+      "title": "Consumer",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVTNERU96ZEM1UGx3UVI3ZXlUUnpYUXg2Rk02TGlSZV9FY0VkNnViQmwyUVNjVWl5U2t4bXNCX0JETzFPckJ0cU82aTdCcGQwMmJsSEpkdldzZHAyQWl5eHhXZUR4a0d6a2E1NGRQMHNET2JYbzBlTFVmUlhnNlFyZUM5NkVXdWwzaGJLNVlfRU16UFllU3VR?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-11-26T09:51:06.000Z"
+    },
+    {
+      "title": "Women's brain health market could reach $210B by 2030",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVmQtRWlZX1docHFJb3ZMcDBnU1BzSHlXLVRrNlh2Nno5X3dadURIVHdDUVp0YnFFSndUdkxjbjNnWnhQLURHLWFmazZ2cjlFendSeGI5THdUQ2VsdUFfbmMtY3owdW5saFd6blV3UzV6OFFsUWlRcGpTWXJSZGF4ekI2ZnhTcEtNMFFabw?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-11-24T08:00:00.000Z"
+    }
+  ]
+}
