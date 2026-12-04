@@ -1,17 +1,101 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-03T20:55:24.725Z",
+  "generatedAt": "2026-12-04T10:33:37.085Z",
   "mode": "ai",
   "model": "claude-haiku-4-5",
-  "newCount": 38,
+  "newCount": 54,
   "sources": {
-    "MedCity News": 6,
-    "STAT News": 20,
-    "MobiHealthNews": 6,
-    "Healthcare IT News": 6
+    "Healthcare IT News": 11,
+    "STAT News": 26,
+    "MobiHealthNews": 9,
+    "MedCity News": 8
   },
-  "summary": "Today's health-tech news reflects several urgent industry pressures. A key shareholder rebellion is mounting against pharmaceutical companies, with major investors demanding transparency on how drugmakers justify R&D spending relative to high drug prices, while Biogen's lupus drug failure in systemic cases underscores ongoing clinical trial challenges. On the access front, roughly one-third of Americans are skipping needed medical care due to costs, and states face implementation uncertainty around new Medicaid work requirements set to take effect in weeks. The hospital sector is rapidly adopting generative AI tools—including novel applications like Epic's new system to verify AI-generated clinical summaries—though reliability and cybersecurity remain focal concerns heading into 2027. In less encouraging developments, unproven exosome treatments are proliferating through cosmetic clinics despite FDA warnings, and medical residency training in substance use disorders is being scaled back despite decades of advocacy for addiction competencies.",
+  "summary": "The health-tech landscape today reflects several converging pressures reshaping how care is delivered and paid for. Administrative burden remains a persistent challenge across the sector, with multiple stories addressing unnecessary emergency department visits, operational cost projections, and primary care practice efficiency, while simultaneously, artificial intelligence adoption in clinical settings is accelerating—from Epic's new AI tools verifying clinical summaries to hospitals rapidly deploying generative AI applications, though IT leaders emphasize that reliability and measurable outcomes must accompany these implementations. Financial access continues deteriorating: about one in three Americans are now skipping medical care due to costs, and uncertainty around Medicaid work requirements leaves states grappling with enforcement timelines and their budgetary implications. International health systems are meanwhile advancing integrated care infrastructure, particularly in Asia-Pacific with shared EMR implementations and unified public health apps, while simultaneously facing cyber threats that disrupted Hong Kong hospital services. Regulatory and policy questions linger around emerging treatments, including psychedelic therapies potentially entering FDA approval pathways, anti-aging exosome products proliferating despite lacking scientific backing, and ongoing scrutiny of pharmaceutical pricing justifications and clinical trial outcomes. The sector is also confronting workforce and education gaps, including dropped residency training requirements in pain and addiction treatment alongside measles elimination challenges.",
   "items": [
+    {
+      "title": "Epic to deliver shared EMR for Grampians Health, St Vincent's",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaVhMSjR3eEl0OWxEVzRhcWI2ZG5TaVNmYTNDelZIM3BnenVRWTJXN3hrTUw4Tk9nZXB3c0pLemZwYU13VmpkQUZnRmxOMHBoTlMtTHNvMWIyenpCaU5VVmkzLTBvNlh2b1g2YjVzbFpYd3ROc3hTOFNaYUVvN3dRYWJuVXB4OWM5ZWJkV3FycnhEMUNKeHQwbjZR?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-04T10:09:48.000Z"
+    },
+    {
+      "title": "STAT+: Science advocates step up efforts to halt rule giving White House more say over research grants",
+      "link": "https://www.statnews.com/2026/12/04/omb-uniform-guidance-science-advocates-lobby-against-political-control/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-04T09:30:00.000Z"
+    },
+    {
+      "title": "Opinion: Congress could make it easier for physicians to work with tribal patients — then cut funding",
+      "link": "https://www.statnews.com/2026/12/04/indian-health-service-tribal-patients-doctors/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-04T09:30:00.000Z"
+    },
+    {
+      "title": "Opinion: I’m an ICU physician. This flu season is particularly devastating",
+      "link": "https://www.statnews.com/2026/12/04/flu-season-influenza-a-h1n1-vaccination-icu-doctor/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-04T09:30:00.000Z"
+    },
+    {
+      "title": "STAT+: Why food policy experts are side-eying Kennedy’s big ultra-processed foods announcement",
+      "link": "https://www.statnews.com/2026/12/04/school-lunch-rules-upf-definition-analysis-new-regulations-impact/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-04T09:30:00.000Z"
+    },
+    {
+      "title": "Deaths of two young marathoners raise new research questions about rhabdomyolysis",
+      "link": "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-04T09:30:00.000Z"
+    },
+    {
+      "title": "STAT+: Psychedelic treatments could tip the U.S. health care system into uncharted territory",
+      "link": "https://www.statnews.com/2026/12/04/psychedelic-therapy-insurance-infrastructure-questions-fda-approval/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-04T09:30:00.000Z"
+    },
+    {
+      "title": "National Cancer Centre Singapore bridges oncology, TCM through shared records",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTnREVmVWMC0xYTE2cS1uOGF4aTFoTUx0dFo1d2lQdXZVak9QQTlMemgxSW9NYzFNTVUwM3B1Vk1FNHlVbjlrZ1dpTlp0VmVpSDFzd0JITTFhU1F2dXMtV2UwSmZSQXgxUm45Vl9Lejk4dXZqb2pNTG5kYVdLa3ZieHVKNUVUQWdmcU90RW4wNXhKZi1rRnpIVzRNMVNqbUNETHgxMnNsdHcxM2VKUnF6aTJQUEhNSEo5SXVz?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-04T09:01:35.000Z"
+    },
+    {
+      "title": "Singapore unifies public healthcare apps",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX2l4VmduUXBTTWMxcDN6Nmdkc3JWS0dic0ZTTEdpQ0M0S0dfMDFGYVNiUVZuMnJWbHN3SjNlNXRvY3BRV04xMV9BZ1FvUjZVeWdsWTBSb2tZMXBkNll1dEZDU1J2ZE9rR3RQaHNYN3FQdlhFNVRLWm9Oc0Z4d1BTcXBZRDBjV0Jm?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-04T08:02:07.000Z"
+    },
+    {
+      "title": "Cyber incidents disrupt Hong Kong hospitals' eHealth access",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTkFrd2FfTmNSb3JzUk0zazItRGdVWnh0bFBxdHlfSmNNbGpFb2w0bTJPNDBUU2pvS0pRdUVJSWtRUmRYLUZUM3pCQk1tUVlyVl9qVENQSnlSNkg5OF9qZmxnd0cxYmU4SjZNUmgzMkljell6R0JSbEUzWFBJQ0YzMXNmNEZwWktCQ1BwdW5xczg1ajhUU0h5amZ0MHJ1RVVNeXln?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-04T03:36:06.000Z"
+    },
+    {
+      "title": "Thrive Mobile, MD Ally Partner to Offer a One-Tap Alternative to the ER",
+      "link": "https://medcitynews.com/2026/12/thrive-mobile-md-ally-partner-to-offer-a-one-tap-alternative-to-the-er/",
+      "source": "MedCity News",
+      "date": "2026-12-04T00:22:43.000Z"
+    },
+    {
+      "title": "Flo Health Acquires Elektra Health, Partners with Hello Alpha",
+      "link": "https://medcitynews.com/2026/12/flo-health-acquires-elektra-health-partners-with-hello-alpha/",
+      "source": "MedCity News",
+      "date": "2026-12-03T22:50:42.000Z"
+    },
+    {
+      "title": "Elsevier adds ADA guidance to ClinicalKey AI",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd3hPT29XVUs2RnY0M0cyV0FRYlUzaWxhVDk4LWtMTndRbFJGOGR1ZnRDd0RGM1FFZFlVLTJRSDlMY3B5THU2OVlxNlJvb1hRcjNqdGRBMUt4TUlUWU9NdEVwek5GLU1DQnBIYzltdjRDbXFxellWd0ZTWGZ5RnhPdW1TSQ?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-03T21:39:41.000Z"
+    },
+    {
+      "title": "How CIOs can turn AI time savings into measurable results",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDdRMTdNZk15dDBWTldNbmhDcFBwS0VaazlUcmVraFp2T2hTaVQxZEl2VllLQzhTdzFMZk5VYUZhR1ZrRkhhS0pndUJubUlBU3BwbGR2RG45aW01Q1JSNlB5cW5ja2FodU5CSVVRMXZ2NWZsMm9kaXlnMDUwdGtBdVBMRDFEMVRzNVBLWlJ2R2RuMm1L?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-03T20:58:23.000Z"
+    },
     {
       "title": "Biogen Lupus Drug Fails 2 Pivotal Trials, But Could Still Become a Blockbuster Seller",
       "link": "https://medcitynews.com/2026/12/biogen-lupus-litifilimab-bdca2-immunology-inflammation-cle-sle-biib/",
@@ -53,6 +137,12 @@
       "link": "https://www.statnews.com/2026/12/03/exosome-treatments-boom-unapproved-therapy-market-growth/?utm_campaign=rss",
       "source": "STAT News",
       "date": "2026-12-03T16:00:00.000Z"
+    },
+    {
+      "title": "Connect the care journey with an intelligent digital front door",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSlY4V09KdjBYaC1KZXdId2JKMkFuY1pMb2lOWXNFTmNhb0hWTEpKUWgtaDJKWVYyaHFDSGFaM2RVYk9sbVY3Ry0tck5ldnBYMzhNdzNrVVE3cWJYNnhTdnpkODRqM0U0cVJGWlV3dk5fS1NOXzE2ZDJzQTJKdjNJQ2c1MjFMZkJGRk5QSW9yazRDN2RVWUYw?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-03T15:45:00.000Z"
     },
     {
       "title": "k health",
@@ -239,6 +329,12 @@
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVmQtRWlZX1docHFJb3ZMcDBnU1BzSHlXLVRrNlh2Nno5X3dadURIVHdDUVp0YnFFSndUdkxjbjNnWnhQLURHLWFmazZ2cjlFendSeGI5THdUQ2VsdUFfbmMtY3owdW5saFd6blV3UzV6OFFsUWlRcGpTWXJSZGF4ekI2ZnhTcEtNMFFabw?oc=5",
       "source": "MobiHealthNews",
       "date": "2026-11-24T08:00:00.000Z"
+    },
+    {
+      "title": "Home | MobiHealthNews",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1fQ0R1R2xjRHJtRFd1NnpiblJseHBfWFQ3TUtuQ2x2VkZmRkp2Y0xXWHBEcUI3NEQ1NklNSUdwTHU1V1pXN1E?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2016-01-23T09:05:10.000Z"
     }
   ]
 }
