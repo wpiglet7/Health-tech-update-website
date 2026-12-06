@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T02:09:52.964Z",
+  "mode": "ai",
+  "model": "claude-haiku-4-5",
+  "newCount": 3,
+  "sources": {
+    "MobiHealthNews": 2,
+    "Healthcare IT News": 1
+  },
+  "summary": "Paradromics is partnering with NVIDIA to advance brain-computer interface technology, signaling growing momentum in the neurotech sector as major tech players invest in medical applications. Meanwhile, mental health care continues to evolve with advocates increasingly recognized as central to treatment delivery and patient outcomes. Privacy and security remain critical concerns across the health-tech landscape, though the specific developments in today's coverage warrant attention as organizations balance innovation with regulatory compliance and data protection.",
+  "items": [
+    {
+      "title": "Paradromics partners with NVIDIA on brain interfaces",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTF8tWFh5SEZLbmpCcFp3REQ0a0drQjlBMUdwbnVGSnA0N2dRQzFiTDJXczdaYktGWktPOFA4MlRBM0tzblVqcUZadEkwRUtGdEd4TWZ4SFRnS0s0aTlZWnZvOURTMnA3RkszaDVQS19ObXZfM19kTW9JdlptSktlcFR5YklYc2s?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-11-23T21:20:09.000Z"
+    },
+    {
+      "title": "Advocates are central to mental health care",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRWZwLXplcWNDZWY2eURORW1Lb0lFSGJwQWVJcnZlT2dBZEM5U2QteTFaV2d5aVp0eE1ZeHVXNS1MSWgzX21Yck96NlhCblZxU0ptQXpIXzB0M00yMGdDdEM5eHNDM0tQeFE4Z0pCSnZ1cmRMZFd1RGZBdlBOSzFfS042aw?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-11-23T08:00:00.000Z"
+    },
+    {
+      "title": "Privacy & Security",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxalF0OGFKUEE4VkRSNkZjNHdwUzEtNmRjYlZwd0hMVldOT0ZhVXZmMlY3R2dGNE8yTm1mTlUtMi1tRU5hb2NoUXFLT21tazRPYUpCekpfZHo0RlB3MWlyQXhYdXFmNmc?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2025-07-09T13:57:51.000Z"
+    }
+  ]
+}
