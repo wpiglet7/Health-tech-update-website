@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T02:21:07.636Z",
+  "mode": "ai",
+  "model": "claude-haiku-4-5",
+  "newCount": 9,
+  "sources": {
+    "MobiHealthNews": 2,
+    "Healthcare IT News": 2,
+    "STAT News": 2,
+    "MedCity News": 3
+  },
+  "summary": "Today's health-tech news reflects three distinct priorities: artificial intelligence expansion in clinical settings, infrastructure modernization for future healthcare delivery, and ongoing structural reforms in healthcare economics. Australia and Singapore are advancing AI applications for frontline care, with La Trobe University testing AI for rural wound assessment and NHG Polyclinics piloting skin cancer detection, while the National University Health System Singapore is establishing the world's first 6G healthcare AI center to support next-generation clinical capabilities. On the business side, employers are pushing back against pharmaceutical supply chain opacity through a new PBM contract toolkit from the National Alliance of Healthcare Purchaser Coalitions, and CatalYm secured €140 million to accelerate development of a novel cancer cachexia treatment, visugromab. The day's coverage also highlighted emerging leadership challenges as AI tools proliferate—executives will need strong critical thinking skills to validate algorithmic recommendations rather than simply adopt them. Outside the core health-tech sphere, the news included Ebola relief operations disrupted by armed conflict in Congo and continued coverage of the UnitedHealthcare CEO incident.",
+  "items": [
+    {
+      "title": "La Trobe tests AI for rural wound care",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nNFRhUDFUMjRwWldFNU5IZmd1R2xQREpBRk9sTHkyakdTbXV5VGM5UnplNFBHWU9ERDBWQnVRQ2h5TnFKLTMtRkVOdnpfcXgzNDgxTnVMR2RzVHhGbG9wbktqU2YtQlBwTlBDQ1hMdzlWSjVuY0txMzdLTmMxWDA?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-07T01:17:01.000Z"
+    },
+    {
+      "title": "NHG Polyclinics tests skin cancer AI app",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWlBQZzdlWjkwVlFRbjU4QV82SENycG1mb3JUUjFaRDZaZU4zLXFRN1FrZnN6Z29KV0lkRUl5a3Y3d3gzVVJXMUpFaEh3bXlUUE8wOXRseTd0ekZmZEJIVWp5WnJncTZILUJ1aWh3Z2x0bWVqR1hlLUxOX1B2Z21Zd1VsOWRuQlN6?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-07T01:05:31.000Z"
+    },
+    {
+      "title": "NUHS to launch world's first 6G healthcare AI centre",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbm0zeU1GYXU0TU5HeWVoZkx0d0xpM0RGZHlqWG12T2FTd3Q3TTlaNkdWTjRHQ2M3THhZMTRERTVJRDFhdjFIWmdaTm53RkpSRmRwMlc4clo0bmhQUDN0NzdSczhxUHJSaHZLeEZaNnNiVEJiaWM2U0UxNTdkTk1uSlJRQmZYWmVDd2djdVd3T09XSkZkLWc?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-07T01:05:14.000Z"
+    },
+    {
+      "title": "Ebola relief supply workers killed in Congo armed attack, WHO chief says",
+      "link": "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-06T18:46:57.000Z"
+    },
+    {
+      "title": "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO",
+      "link": "https://www.statnews.com/2026/12/06/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-06T18:39:07.000Z"
+    },
+    {
+      "title": "Employer Group Releases New Toolkit to Strengthen PBM Contracts",
+      "link": "https://medcitynews.com/2026/12/employer-group-releases-new-toolkit-to-strengthen-pbm-contracts/",
+      "source": "MedCity News",
+      "date": "2026-12-06T15:43:00.000Z"
+    },
+    {
+      "title": "CatalYm Collects €140M to Keep Pace With Pfizer in Race for First Cancer Cachexia Drug",
+      "link": "https://medcitynews.com/2026/12/cancer-cachexia-catalym-gdf-15-visugromab/",
+      "source": "MedCity News",
+      "date": "2026-12-06T15:11:28.000Z"
+    },
+    {
+      "title": "The AI Era Calls for New Leadership Competencies",
+      "link": "https://medcitynews.com/2026/12/the-ai-era-calls-for-new-leadership-competencies/",
+      "source": "MedCity News",
+      "date": "2026-12-06T14:44:00.000Z"
+    },
+    {
+      "title": "How online prescribing platforms shape clinical decisions",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdm1SNFlMYkFvWTRLcVg5dFdnLVllNDAwOGVHelRSOG5sWVpkeUhxdlRaenAzRXA2TkhFVjFzUWVSUlVkeXhmZnE0aEVjUWR2SlBHMk4yYlk3SkpOUm5iOVQxNkY3c2I4Uy1lR0w1aVMteHl3M0hOYVJMR3hsR2FMc3VBeDd0UmFLV1dzSHNoVkVHUTFYdGhaZ2JrTkRERDRN?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-11-25T00:19:43.000Z"
+    }
+  ]
+}

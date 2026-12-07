@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T02:09:51.152Z",
+  "generatedAt": "2026-12-07T02:21:03.895Z",
   "sources": [
     {
       "id": "stat",
@@ -22,8 +22,72 @@
       "url": "https://www.mobihealthnews.com/feed"
     }
   ],
-  "count": 101,
+  "count": 99,
   "items": [
+    {
+      "title": "La Trobe tests AI for rural wound care",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nNFRhUDFUMjRwWldFNU5IZmd1R2xQREpBRk9sTHkyakdTbXV5VGM5UnplNFBHWU9ERDBWQnVRQ2h5TnFKLTMtRkVOdnpfcXgzNDgxTnVMR2RzVHhGbG9wbktqU2YtQlBwTlBDQ1hMdzlWSjVuY0txMzdLTmMxWDA?oc=5",
+      "source": "MobiHealthNews",
+      "sourceId": "mobi",
+      "date": "2026-12-07T01:17:01.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "NHG Polyclinics tests skin cancer AI app",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWlBQZzdlWjkwVlFRbjU4QV82SENycG1mb3JUUjFaRDZaZU4zLXFRN1FrZnN6Z29KV0lkRUl5a3Y3d3gzVVJXMUpFaEh3bXlUUE8wOXRseTd0ekZmZEJIVWp5WnJncTZILUJ1aWh3Z2x0bWVqR1hlLUxOX1B2Z21Zd1VsOWRuQlN6?oc=5",
+      "source": "MobiHealthNews",
+      "sourceId": "mobi",
+      "date": "2026-12-07T01:05:31.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "NUHS to launch world's first 6G healthcare AI centre",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbm0zeU1GYXU0TU5HeWVoZkx0d0xpM0RGZHlqWG12T2FTd3Q3TTlaNkdWTjRHQ2M3THhZMTRERTVJRDFhdjFIWmdaTm53RkpSRmRwMlc4clo0bmhQUDN0NzdSczhxUHJSaHZLeEZaNnNiVEJiaWM2U0UxNTdkTk1uSlJRQmZYWmVDd2djdVd3T09XSkZkLWc?oc=5",
+      "source": "Healthcare IT News",
+      "sourceId": "hitn",
+      "date": "2026-12-07T01:05:14.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "Ebola relief supply workers killed in Congo armed attack, WHO chief says",
+      "link": "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/?utm_campaign=rss",
+      "source": "STAT News",
+      "sourceId": "stat",
+      "date": "2026-12-06T18:46:57.000Z",
+      "snippet": "Two men transporting Ebola response supplies were killed in an armed attack in Congo, the WHO director-general said Sunday."
+    },
+    {
+      "title": "Luigi Mangione says he’s ‘not a hero,’ apologizes for killing UnitedHealthcare CEO",
+      "link": "https://www.statnews.com/2026/12/06/luigi-mangione-apologizes-for-killing-unitedhealthcare-ceo/?utm_campaign=rss",
+      "source": "STAT News",
+      "sourceId": "stat",
+      "date": "2026-12-06T18:39:07.000Z",
+      "snippet": "Luigi Mangione has apologized for killing UnitedHealthcare CEO Brian Thompson, saying in a court filing that he's \"not a hero.\""
+    },
+    {
+      "title": "Employer Group Releases New Toolkit to Strengthen PBM Contracts",
+      "link": "https://medcitynews.com/2026/12/employer-group-releases-new-toolkit-to-strengthen-pbm-contracts/",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-06T15:43:00.000Z",
+      "snippet": "The National Alliance of Healthcare Purchaser Coalitions released a toolkit to help employers evaluate PBMs and demand transparency. The post Employer Group Releases New Toolkit to Strengthen PBM Contracts appeared first on MedCity News."
+    },
+    {
+      "title": "CatalYm Collects €140M to Keep Pace With Pfizer in Race for First Cancer Cachexia Drug",
+      "link": "https://medcitynews.com/2026/12/cancer-cachexia-catalym-gdf-15-visugromab/",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-06T15:11:28.000Z",
+      "snippet": "Cancer drug developer CatalYm plans multiple mid-stage studies for its cachexia drug candidate, visugromab. The antibody is designed to neutralize GDF-15, a protein that suppresses the immune system and drives the severe weight loss charact…"
+    },
+    {
+      "title": "The AI Era Calls for New Leadership Competencies",
+      "link": "https://medcitynews.com/2026/12/the-ai-era-calls-for-new-leadership-competencies/",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-06T14:44:00.000Z",
+      "snippet": "AI will give leaders access to more information and answers than any generation before them. That makes the capacity to question those answers – not merely generate them – a core leadership competency. The post The AI Era Calls for New Lead…"
+    },
     {
       "title": "Deciphera, Ono Pharma Drug Becomes First FDA-Approved Therapy for Rare Brain Cancer",
       "link": "https://medcitynews.com/2026/12/deciphera-ono-brain-cancer-fda-approval-velexbru-tirabrutinib-btk-inhibitor-ophly/",
@@ -361,22 +425,6 @@
       "snippet": ""
     },
     {
-      "title": "About 1 in 3 Americans skipped medical care in recent months because of costs, new poll finds",
-      "link": "https://www.statnews.com/2026/12/03/americans-skipped-medical-care-because-of-cost-new-poll/?utm_campaign=rss",
-      "source": "STAT News",
-      "sourceId": "stat",
-      "date": "2026-12-03T15:37:17.000Z",
-      "snippet": "Roughly one-third of U.S. adults reported in a new poll that they or someone in their household didn't seek needed medical treatment in the past three months due to the…"
-    },
-    {
-      "title": "STAT+: Will states delay enforcement of Medicaid work requirements?",
-      "link": "https://www.statnews.com/2026/12/03/medicaid-work-requirements-loom-measles-outbreak-vaccines-dc-diagnosis/?utm_campaign=rss",
-      "source": "STAT News",
-      "sourceId": "stat",
-      "date": "2026-12-03T15:35:51.000Z",
-      "snippet": "States are struggling with new Medicaid rules, and how to curb the measles crisis."
-    },
-    {
       "title": "Device visibility is critical for managing cyber risk",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSDBaRUVremhUTXpiX3ktb1A0MlYxN1VKQ1NuTkVZRFEtX09oNndGRndUWENiUnhZbGk1bVQyaGIxRmpuNUV2ZTZSNVlzbGdTajR5eDNoX3Z3VGlNa1BsRmhZQUh6NXpqWERuUFg3ZlhLdnNyNkFBMHFCZVI2bjlEQWFTMHQwRFZqdkM0?oc=5",
       "source": "MobiHealthNews",
@@ -569,14 +617,6 @@
       "snippet": ""
     },
     {
-      "title": "Digestive intelligence platform FoodMarble raises $8.9M",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNzV6RlZWSmhDTjh6Wk1ocVVZZElLVzUtT1VOakhENWlUTTl6MVY0SDVQNHFpbVRVRm9vR3dwZGJBTXVJRDhiNmJLMDJsMDJvNW80dnByWEhNZ1BIQ045TjFEUkJ2akdfS2dxWjJ1YnUwQUdXQmdLUW1TOGpOMTAwX2N5U1JrMVJ5TUJpcFBFcXlqOWc?oc=5",
-      "source": "MobiHealthNews",
-      "sourceId": "mobi",
-      "date": "2026-12-01T19:10:21.000Z",
-      "snippet": ""
-    },
-    {
       "title": "With AI getting smarter, healthcare networks need to get more useful",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTk1JUnlia1lLSms4YUpNNlFQVXFKWnYweFI2d2puMkl0WTlUR0FKVW5oMzJOM1pfN3RRMFpJZkM0VElrNnlKcG14YWxqelNlREkwa20wWVFLSnRsdmVheEkxVkY1YzJVeEJCckxYQlFvSHpCeVdTZU5TdlBYYzFmMVJQVS1ENjFNYlhaODJUYm1KNHIwUDlZSXFwTjMxQQ?oc=5",
       "source": "Healthcare IT News",
@@ -649,14 +689,6 @@
       "snippet": "AI could lower healthcare costs but is currently contributing to inflation by prioritizing revenue over patient health, according to one expert at the HLTH conference. The post AI Has Potential to Be Deflationary, But Is Currently Inflation…"
     },
     {
-      "title": "Johnson & Johnson gains FDA approval for AFib platform",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd012RFpUaWY2YWFLNkp3Y25zWVAtVnRXZ2RXWUN3R2R4YmdUZW9CVlRQQU90LXo4MGswWTRrZUFRc3pMang5OHQzZFVDaHlMdllyU1I4MFBjaVRLaXM4TWZLQmZpVVN5dEVoUGhXZ3pSbXByTTVucFAyX3BDV3ZGWEJOT0FZX3RTLVByQQ?oc=5",
-      "source": "MobiHealthNews",
-      "sourceId": "mobi",
-      "date": "2026-11-30T20:41:27.000Z",
-      "snippet": ""
-    },
-    {
       "title": "GE HealthCare receives FDA clearance for AI software for 2D MRI",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQak96T2VsWDZHakVrck9fcHZFeXlIVVUzVS1OeEczUW13alNiaXlQOU5EZmlyX0pyT19ndnVyNTVwd3B1TXVmNF9VajB5NS1FT29qUWFvMFp5WmpFWnRiWFdXRno3NHMxanN6UC1PRjQyblRjZy1wRi1TMEdSemJFX0s5QldDX2swMXZreVZzSkpzQ3NuV2c?oc=5",
       "source": "MobiHealthNews",
@@ -697,38 +729,6 @@
       "snippet": ""
     },
     {
-      "title": "Imagine360 CEO: Alternative Health Plans Can  Bend the Cost Curve by Addressing Unit Costs",
-      "link": "https://medcitynews.com/2026/11/imagine360-ceo-alternative-health-plans-can-bend-the-cost-curve-by-addressing-unit-costs/",
-      "source": "MedCity News",
-      "sourceId": "medcity",
-      "date": "2026-11-30T12:45:00.000Z",
-      "snippet": "[Sponsored] In an interview with MedCity News Reporter Marissa Plescia, Imagine360 CEO Jeff Bak talked about the company’s advisory service to help self-insured employers with healthcare purchase options. The post Imagine360 CEO: Alternativ…"
-    },
-    {
-      "title": "This Medicare Advantage Plan Combines Western Medicine and Eastern Wellness",
-      "link": "https://medcitynews.com/2026/11/this-medicare-advantage-plan-combines-western-medicine-and-eastern-wellness/",
-      "source": "MedCity News",
-      "sourceId": "medcity",
-      "date": "2026-11-30T12:30:00.000Z",
-      "snippet": "[Sponsored] In an interview at HLTH, Clever Care Health Plan Chief Medical and Innovation Officer Dr. Magda Lenartowicz said the plan wants to provide culturally attuned care. The post This Medicare Advantage Plan Combines Western Medicine…"
-    },
-    {
-      "title": "AI finds patterns in care, but can it be trusted?",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ0lPcDkydmlkNmRVTUV4T3pjMmpJN0hIRXY1WmxnY2p2TWtWUlAzc3ZqOS1hNUZJR2hYbjhrNnZEd2lUUERBMGphNXRKdDFlV2dybkFVbVRsaGlKVWVVd01zb3ZKV1N4ajJKeVlfQmZ0VHpzZnNFQlFqSkxkSWtGQ2h4NHpXeDg?oc=5",
-      "source": "MobiHealthNews",
-      "sourceId": "mobi",
-      "date": "2026-11-30T07:13:42.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "Innovaccer Integrates Grok Voice Into AI Agents to Automate Patient Engagement Workflows",
-      "link": "https://medcitynews.com/2026/11/innovaccer-integrates-grok-voice-into-ai-agents-to-automate-patient-engagement-workflows/",
-      "source": "MedCity News",
-      "sourceId": "medcity",
-      "date": "2026-11-30T01:20:25.000Z",
-      "snippet": "AI voice agents are increasingly being incorporated into healthcare workflows. Now, Innovaccer has announced the integration of its Gravity Voice AI with SpaceXSI’s Grok Voice, with the aim of doing more than just fielding calls and schedul…"
-    },
-    {
       "title": "Australian healthcare workers lack AI guidance and more briefs",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUGRtMFhnNGptTVhFeUVFQnQ0djRlZnQteEFxVTVUSTRnYVAwdEJrc1JoMGk1dzNuMzZUUnBXbFRDUWZqN1RjUlk1VkRiRHZzYTg4a2lmcUt4WG4ySU1qLUF5N25idDJoZEJrMHo1cXlubU85UUtUS2ZYcWdsMEVDenpmeWVhWnpkS3A5dEFMd1NuQmtQVnBoSVA2eUlYalNRYmQ4SzMzVQ?oc=5",
       "source": "Healthcare IT News",
@@ -753,27 +753,27 @@
       "snippet": ""
     },
     {
-      "title": "Healthcare AI needs universal safety standards",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOUY4OVZBbVVySGpuVEExRVQ0NkVhX2NmSS02LWJWTXpFdFNtSXVtUEh0akdfTzlXV0hydWkzR0dtQ29fNC1RZ3oyU1g5cnQwc19Sb0ZxWEJhSlFIb3QwWkVkWk9UMUVUMEFNVUJLX20zNm1RTjY4cDZhSmZuaGllTFVteWxFQXk3ZHJZ?oc=5",
-      "source": "MobiHealthNews",
-      "sourceId": "mobi",
-      "date": "2026-11-25T15:31:48.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "When it comes AI regulation, the public has an important voice",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMGVFYklIZHRxcU5aZFprR2NvaTNOUmREb0hmUnpMRGdqX0E3VVVfSlhXcUtXR2o0Vm81X3FmYU5Dc0RESFhQellZNnVtYXc4Z2dLc1BpeDRkbGJ2dGJ1cFhHYVY2aHF4Uk1GNWVCOVVjS21CaEFTbXJDWV9pTTlVUlotcWgyVmZYSXJEcUZmTnNuODRBQ3ZfUw?oc=5",
-      "source": "Healthcare IT News",
-      "sourceId": "hitn",
-      "date": "2026-11-25T14:19:00.000Z",
-      "snippet": ""
-    },
-    {
       "title": "Neuralink receives FDA approval to launch pivotal brain implant trial for ALS",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV3c3N252YjdzdTZpR3hXWkN6WnpuVUJ3Q0pmOHRnWjAxT1dXRUZCeC0wbnFpNEY5MWZHc3JPcTdDMUx4UHpVZWk5WmU2YUYyRzR6a2FsQldiSW5fUjlBU3VuTXI5WkJQNHBBN2JXUjlRT1pjUnROckNoRkFvZ1JoaDBsdnpGT3RjU210M0RYSjd0VlFiNWtuSHVYanhvYlNRcTQwbUdxY3BDdw?oc=5",
       "source": "MobiHealthNews",
       "sourceId": "mobi",
       "date": "2026-11-25T08:00:00.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "Healthcare AI needs universal safety standards",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOUY4OVZBbVVySGpuVEExRVQ0NkVhX2NmSS02LWJWTXpFdFNtSXVtUEh0akdfTzlXV0hydWkzR0dtQ29fNC1RZ3oyU1g5cnQwc19Sb0ZxWEJhSlFIb3QwWkVkWk9UMUVUMEFNVUJLX20zNm1RTjY4cDZhSmZuaGllTFVteWxFQXk3ZHJZ?oc=5",
+      "source": "MobiHealthNews",
+      "sourceId": "mobi",
+      "date": "2026-11-25T08:00:00.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "How online prescribing platforms shape clinical decisions",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdm1SNFlMYkFvWTRLcVg5dFdnLVllNDAwOGVHelRSOG5sWVpkeUhxdlRaenAzRXA2TkhFVjFzUWVSUlVkeXhmZnE0aEVjUWR2SlBHMk4yYlk3SkpOUm5iOVQxNkY3c2I4Uy1lR0w1aVMteHl3M0hOYVJMR3hsR2FMc3VBeDd0UmFLV1dzSHNoVkVHUTFYdGhaZ2JrTkRERDRN?oc=5",
+      "source": "Healthcare IT News",
+      "sourceId": "hitn",
+      "date": "2026-11-25T00:19:43.000Z",
       "snippet": ""
     },
     {
@@ -798,22 +798,6 @@
       "source": "MobiHealthNews",
       "sourceId": "mobi",
       "date": "2026-11-24T08:00:00.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "Paradromics partners with NVIDIA on brain interfaces",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTF8tWFh5SEZLbmpCcFp3REQ0a0drQjlBMUdwbnVGSnA0N2dRQzFiTDJXczdaYktGWktPOFA4MlRBM0tzblVqcUZadEkwRUtGdEd4TWZ4SFRnS0s0aTlZWnZvOURTMnA3RkszaDVQS19ObXZfM19kTW9JdlptSktlcFR5YklYc2s?oc=5",
-      "source": "MobiHealthNews",
-      "sourceId": "mobi",
-      "date": "2026-11-23T21:20:09.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "Advocates are central to mental health care",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRWZwLXplcWNDZWY2eURORW1Lb0lFSGJwQWVJcnZlT2dBZEM5U2QteTFaV2d5aVp0eE1ZeHVXNS1MSWgzX21Yck96NlhCblZxU0ptQXpIXzB0M00yMGdDdEM5eHNDM0tQeFE4Z0pCSnZ1cmRMZFd1RGZBdlBOSzFfS042aw?oc=5",
-      "source": "MobiHealthNews",
-      "sourceId": "mobi",
-      "date": "2026-11-23T08:00:00.000Z",
       "snippet": ""
     },
     {
