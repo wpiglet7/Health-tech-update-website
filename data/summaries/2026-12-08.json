@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T07:00:57.073Z",
+  "mode": "ai",
+  "model": "claude-haiku-4-5",
+  "newCount": 22,
+  "sources": {
+    "STAT News": 10,
+    "MedCity News": 6,
+    "MobiHealthNews": 6
+  },
+  "summary": "Healthcare executives should focus on three major themes emerging from today's coverage. First, obesity treatment innovation continues accelerating, with Eli Lilly advancing a monthly weight loss drug to late-stage trials and demonstrating that its retatrutide candidate outperformed Zepbound in head-to-head comparison, signaling intensifying competition in the GLP-1 space. Second, the rapid adoption of AI across healthcare—from medical coding to actuarial services to physician practice workflows—is creating urgent questions about implementation, workforce training, and clinical oversight, particularly as younger adults increasingly rely on AI chatbots for health advice despite gaps in guidance about when to seek professional care. Third, there are growing concerns about clinical standards in telehealth, with STAT reporting that GLP-1 companies like Ro and Weight Watchers are cutting costs and loosening protocols, while broader public health challenges persist around measles definitions and coverage gaps like diaper access through Medicaid. Additionally, venture funding remains robust, with Antidote Health raising $200 million at a $1.2 billion valuation and FoodMarble securing $8.9 million, suggesting strong investor confidence in health-tech solutions despite economic pressures.",
+  "items": [
+    {
+      "title": "STAT+: Public health leaders approve new definition for measles-associated deaths",
+      "link": "https://www.statnews.com/2026/12/07/new-definition-measles-associated-death-council-state-territorial-epidemiologists/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-08T01:10:34.000Z"
+    },
+    {
+      "title": "The Trends Employers Should Watch in 2027, Per Business Group on Health",
+      "link": "https://medcitynews.com/2026/12/the-trends-employers-should-watch-in-2027-per-business-group-on-health/",
+      "source": "MedCity News",
+      "date": "2026-12-07T22:41:46.000Z"
+    },
+    {
+      "title": "New Research Shows that Younger Adults Lean on AI for Health Advice",
+      "link": "https://medcitynews.com/2026/12/new-research-shows-that-younger-adults-lean-on-ai-for-health-advice/",
+      "source": "MedCity News",
+      "date": "2026-12-07T21:43:41.000Z"
+    },
+    {
+      "title": "Antidote Health secures $200M at $1.2B valuation",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc1RsQ2cyUXpTdlRNa1U1d0ticjJzNkxreGpzZTNISWpIa0ZDNFhfd192TkY0ajczZ2psUlpfV2NrUFN0c2p0OG5JdnNUWE1IYUdtdTZpcHBYYmJXdjhpcklhS0pKdkNxMnByRGRrVzk4YW8ycFJNd3dGTXIxUnI4ckZTYVk?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-07T20:35:21.000Z"
+    },
+    {
+      "title": "Denali Plans FDA Filing for Brain-Penetrating Drug Based on Results in Rare Neuro Disease",
+      "link": "https://medcitynews.com/2026/12/denali-therapeutics-sanfilippo-mps-iii-enzyme-replacement-blood-brain-barrier-dnli/",
+      "source": "MedCity News",
+      "date": "2026-12-07T20:16:17.000Z"
+    },
+    {
+      "title": "STAT+: Eli Lilly to advance monthly obesity drug to late-stage trials",
+      "link": "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-07T19:44:35.000Z"
+    },
+    {
+      "title": "Health executives on what stood out in 2026, Part 1",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQmh1TlJfNHJKTkhLZGppbW1rZjNWVC1pYXBuUkpOaXZ1cVJGTWVGRllMVHN6TTZfSjZiMlhSR25tWEZWYllDOHBjcURVOWpiclpHVTFueDdkeEs3SDZyM0JsR2FacU4xZk4yMlY0cTc0bVNIc2JWTzR6OERRdTNYdy15U2lCeTg?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-07T19:08:33.000Z"
+    },
+    {
+      "title": "Point-of-care automated breast imaging",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWZWdtTXNFVEJEOW5Sd0J4LTFXOWhUZUlmVElIeGw2cDhwWHRVdWgzU0REb3FkblFEU3dsZk9vem93RktXVlhLdTJmdXhIc1d0QjBLMjVITWMtaXpwNTlYVFpQNGhiNlBDQktWdGZhb0VBWlBrNi1iclVxUWw?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-07T15:37:58.000Z"
+    },
+    {
+      "title": "STAT+: Lilly’s triple-G drug beats Zepbound head-to-head",
+      "link": "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-07T15:07:50.000Z"
+    },
+    {
+      "title": "What Medical Coding Teaches Every Health System About AI Adoption",
+      "link": "https://medcitynews.com/2026/12/what-medical-coding-teaches-every-health-system-about-ai-adoption/",
+      "source": "MedCity News",
+      "date": "2026-12-07T14:51:00.000Z"
+    },
+    {
+      "title": "STAT+: Pharmalittle: We’re reading about Sanofi ‘lagging,’ GLP-1 telehealth firms cutting corners, and more",
+      "link": "https://www.statnews.com/pharmalot/2026/12/07/sanofi-is-lagging-glp1-telehealth-firms-cutting-corners/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-07T14:00:12.000Z"
+    },
+    {
+      "title": "DEA limits kratom derivatives nationally",
+      "link": "https://www.statnews.com/2026/12/07/health-news-dea-limits-kratom-derivatives-nationally/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-07T13:07:22.000Z"
+    },
+    {
+      "title": "Applying AI to Actuarial Services in Healthcare",
+      "link": "https://medcitynews.com/2026/12/applying-ai-to-actuarial-services-in-healthcare/",
+      "source": "MedCity News",
+      "date": "2026-12-07T12:45:00.000Z"
+    },
+    {
+      "title": "Healthcare Startup Develops Autonomous Care Delivery Tool for Physician Practices",
+      "link": "https://medcitynews.com/2026/12/healthcare-startup-develops-autonomous-care-delivery-tool-for-physician-practices/",
+      "source": "MedCity News",
+      "date": "2026-12-07T12:30:00.000Z"
+    },
+    {
+      "title": "Opinion: Six governors: ‘The federal government has abdicated its responsibility’ on measles",
+      "link": "https://www.statnews.com/2026/12/07/measles-outbreaks-response-governors-california-connecticut-new-jersey-north-carolina-delaware/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-07T09:30:00.000Z"
+    },
+    {
+      "title": "Opinion: Baby diapers are preventive care. Medicaid should cover them",
+      "link": "https://www.statnews.com/2026/12/07/medicaid-baby-diapers-coverage-preventive-care/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-07T09:30:00.000Z"
+    },
+    {
+      "title": "Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors",
+      "link": "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-07T09:30:00.000Z"
+    },
+    {
+      "title": "STAT+: Inside Ro and Weight Watchers, race for profits is putting patients at risk, clinicians say",
+      "link": "https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-07T09:30:00.000Z"
+    },
+    {
+      "title": "STAT+: Sanofi races to reinvent itself — and win back investor confidence — as patent cliff looms",
+      "link": "https://www.statnews.com/2026/12/07/sanofi-research-development-chief-paulo-fontoura-interview/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-07T09:30:00.000Z"
+    },
+    {
+      "title": "News",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pZGRjbVBrdl9wNXFuQTFTTEdCNFhEb3BwLV9ydlA1cGtkNktpemJqRUowd1FsVU12cmM3dC1Na25YT1ZRZTFMRnhnSVFPY2pmZzRpei1xdk0?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-07T02:51:06.000Z"
+    },
+    {
+      "title": "Digestive intelligence platform FoodMarble raises $8.9M",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNzV6RlZWSmhDTjh6Wk1ocVVZZElLVzUtT1VOakhENWlUTTl6MVY0SDVQNHFpbVRVRm9vR3dwZGJBTXVJRDhiNmJLMDJsMDJvNW80dnByWEhNZ1BIQ045TjFEUkJ2akdfS2dxWjJ1YnUwQUdXQmdLUW1TOGpOMTAwX2N5U1JrMVJ5TUJpcFBFcXlqOWc?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-01T19:10:21.000Z"
+    },
+    {
+      "title": "Mike Miliard",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0teHhOdnNPMkd6YXFqV1lLSi1VWHhWR3J5U013ZlBVanYzVmFJUUtlbVpCbE4xV2lTVlptVGc2alAtWm85MDVDbXVwb1UtRVphUS1icjVCeHNMSzUxc1VV?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2016-10-02T03:25:17.000Z"
+    }
+  ]
+}
