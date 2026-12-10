@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T09:16:14.419Z",
+  "mode": "ai",
+  "model": "claude-haiku-4-5",
+  "newCount": 20,
+  "sources": {
+    "MedCity News": 5,
+    "STAT News": 15
+  },
+  "summary": "Today's health-tech news reflects emerging regulatory challenges and significant shifts in AI integration, drug development, and industry consolidation. The most pressing theme is regulatory uncertainty around health AI, as federal and state officials openly acknowledge confusion over oversight responsibilities while the FDA appoints its first technology deputy commissioner to manage growing AI regulation efforts. Separately, AI continues advancing clinical applications—with new studies showing AI can identify heart failure risk from routine scans and partnerships like Zocdoc-OpenAI expanding AI-powered appointment booking—yet some experts warn the field may be moving too quickly without sufficient safeguards. On the political front, the Trump administration is challenging Oregon's drug pricing transparency law on First Amendment grounds while Democrats prepare to push Medicare for All as they gain power, signaling intensifying healthcare policy debates. In pharma and biotech, Sanofi is restructuring around immunology and rare diseases while divesting cancer and neurology assets, Novartis faces scrutiny over CAR-T therapy deaths, and Inventiva's MASH drug program stalled due to data reliability issues. Finally, operational priorities are shifting as health systems increasingly recognize the need to involve pharmacy leadership earlier in enterprise growth strategies to better manage costs and clinical outcomes.",
+  "items": [
+    {
+      "title": "AI Analysis of Routine Heart Scans Could Help Spot Patients at Risk for Heart Failure, Study Finds",
+      "link": "https://medcitynews.com/2026/12/ai-analysis-of-routine-heart-scans-could-help-spot-patients-at-risk-for-heart-failure-study-finds/",
+      "source": "MedCity News",
+      "date": "2026-12-10T01:26:18.000Z"
+    },
+    {
+      "title": "Zocdoc Teams Up with OpenAI to Support Real-Time Appointment Booking",
+      "link": "https://medcitynews.com/2026/12/zocdoc-teams-up-with-openai-to-support-real-time-appointment-booking/",
+      "source": "MedCity News",
+      "date": "2026-12-10T00:49:34.000Z"
+    },
+    {
+      "title": "STAT+: Trump administration wants the Supreme Court to review Oregon drug pricing transparency law",
+      "link": "https://www.statnews.com/pharmalot/2026/12/09/trump-administration-wants-supreme-court-to-review-oregon-drug-pricing-transparency-law/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-09T19:49:21.000Z"
+    },
+    {
+      "title": "STAT+: White House, FDA, and state officials wrestle with ‘puzzle’ of health AI oversight",
+      "link": "https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-09T19:41:20.000Z"
+    },
+    {
+      "title": "Sanofi Cuts Cancer and Neuro R&D as CEO Garijo Plots New Course for Growth",
+      "link": "https://medcitynews.com/2026/12/sanofi-patent-cliff-belen-garijo-immunology-dupixent-san-sny/",
+      "source": "MedCity News",
+      "date": "2026-12-09T19:40:15.000Z"
+    },
+    {
+      "title": "STAT+: Democrats plan to highlight health insurers’ flaws as they press for ‘Medicare for All’",
+      "link": "https://www.statnews.com/2026/12/09/sanders-wyden-medicare-for-all-hearings-insurance-ceo/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-09T19:06:21.000Z"
+    },
+    {
+      "title": "STAT+: Novartis CEO believes deaths in CAR-T trials unlikely due to drug manufacturing process",
+      "link": "https://www.statnews.com/2026/12/09/novartis-ceo-vas-narasimhan-interview-cart/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-09T18:51:57.000Z"
+    },
+    {
+      "title": "STAT+: NIH director says he would step down if political pressure derailed agency’s mission",
+      "link": "https://www.statnews.com/2026/12/09/nih-director-jay-bhattacharya-would-resign-over-political-interference/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-09T18:29:01.000Z"
+    },
+    {
+      "title": "STAT+: Data issues thwart plans for closely watched MASH drug",
+      "link": "https://www.statnews.com/2026/12/09/biotech-news-data-issues-thwart-plans-for-closely-watched-mash-drug/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-09T16:00:27.000Z"
+    },
+    {
+      "title": "Earlier measles vaccination recommended for infants traveling near outbreaks",
+      "link": "https://www.statnews.com/2026/12/09/early-measles-vaccine-infants-new-recommendation-aap/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-09T16:00:00.000Z"
+    },
+    {
+      "title": "STAT+: The case for slowing down health AI, and other takeaways from the Machine Learning for Health symposium",
+      "link": "https://www.statnews.com/2026/12/09/machine-learning-conferences-neurips-ml4h-ai-prognosis/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-09T15:15:58.000Z"
+    },
+    {
+      "title": "STAT+: Pharmalittle: We’re reading about a Tennessee PBM law, Swedish pushback against Trump, and more",
+      "link": "https://www.statnews.com/pharmalot/2026/12/09/pbm-law-in-tennessee-swedish-pushback-against-trump-policy/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-09T14:24:27.000Z"
+    },
+    {
+      "title": "Health Systems Should Bring Pharmacy into Growth Decisions Earlier",
+      "link": "https://medcitynews.com/2026/12/health-systems-should-bring-pharmacy-into-growth-decisions-earlier/",
+      "source": "MedCity News",
+      "date": "2026-12-09T13:32:00.000Z"
+    },
+    {
+      "title": "Journal editors: Diabetes Association CEO must go",
+      "link": "https://www.statnews.com/2026/12/09/health-news-journal-editors-say-diabetes-association-ceo-must-go/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-09T12:48:49.000Z"
+    },
+    {
+      "title": "STAT+: The FDA’s new technology chief sees AI, other tools as ‘supporting our experts’",
+      "link": "https://www.statnews.com/2026/12/09/fda-technology-chief-jared-seehafer-interview/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-09T09:30:00.000Z"
+    },
+    {
+      "title": "The NIH wants to mandate preprints. Will the policy erode trust in federally funded research?",
+      "link": "https://www.statnews.com/2026/12/09/nih-preprint-policy-change-experts-see-proposed-mandate-as-speed-vs-trust/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-09T09:30:00.000Z"
+    },
+    {
+      "title": "Opinion: Cancer patients don’t have time for treatments that don’t work",
+      "link": "https://www.statnews.com/2026/12/09/predictive-diagnostic-tests-cancer-treatment-which-will-work/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-09T09:30:00.000Z"
+    },
+    {
+      "title": "Opinion: I tried to use AI to organize my way out of postpartum anxiety",
+      "link": "https://www.statnews.com/2026/12/09/postpartum-anxiety-ai-organization-mental-health/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-09T09:30:00.000Z"
+    },
+    {
+      "title": "STAT+: Oura joins ARPA-H’s heart failure AI moonshot",
+      "link": "https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-09T09:30:00.000Z"
+    },
+    {
+      "title": "How Sure Can You Be About Healthcare Payments? UnitedHealthcare Thinks It Can be “Surest”",
+      "link": "https://medcitynews.com/2026/12/how-sure-can-you-be-about-healthcare-payments-unitedhealthcare-thinks-it-can-be-surest/",
+      "source": "MedCity News",
+      "date": "2026-12-09T07:08:23.000Z"
+    }
+  ]
+}
