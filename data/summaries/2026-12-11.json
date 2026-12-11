@@ -1,0 +1,496 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T10:48:56.607Z",
+  "mode": "ai",
+  "model": "claude-haiku-4-5",
+  "newCount": 80,
+  "sources": {
+    "STAT News": 19,
+    "MedCity News": 3,
+    "MobiHealthNews": 30,
+    "Healthcare IT News": 28
+  },
+  "summary": "Health care costs and executive compensation remain flashpoints for scrutiny as regulators and lawmakers intensify pressure on the industry. Massachusetts regulators are demanding that major insurers and hospital systems rein in spending, while Democratic lawmakers plan to hold insurance executives accountable in hearings, reflecting growing frustration with the sector's economics. Health care CEO pay jumped 19% this year with six executives earning over $100 million each, a figure that underscores the sector's wealth concentration even as costs remain a drag on the broader economy.\n\nArtificial intelligence is rapidly expanding across clinical and operational healthcare, though significant gaps remain in governance and liability frameworks. Labcorp has integrated lab results with ChatGPT, Medscape is adding an AI feature to help doctors navigate uncertain clinical evidence, and multiple health systems are testing AI for cancer trial access, wound care, and hospital operations. However, providers and payers remain divided on AI implementation, health systems show inadequate readiness for data risks from agentic AI, and regulatory confusion persists around liability when clinical AI tools fail or cause harm.\n\nClinical developments are advancing on multiple fronts, including the first use of AI and robotics to independently select sperm for IVF, new guidelines emphasizing lifelong heart disease prevention starting before birth, and growing optimism in the Down syndrome community following Alzheimer's drug breakthroughs. Meanwhile, challenges persist in rare disease diagnosis, with physicians pushing back on proposed changes to hypermobile Ehlers-Danlos syndrome classification that they worry could disadvantage patients seeking care.",
+  "items": [
+    {
+      "title": "Scientists are plotting a post-Trump comeback. Can they agree on their own ‘Project 2029’?",
+      "link": "https://www.statnews.com/2026/12/11/project-2029-science-policy-reform-plan-under-development/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-11T09:30:00.000Z"
+    },
+    {
+      "title": "Opinion: Proposed changes to hypermobile Ehlers-Danlos syndrome diagnosis are another slap in the face to patients",
+      "link": "https://www.statnews.com/2026/12/11/hypermobile-ehlers-danlos-syndrome-heds-rename-research-advocacy/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-11T09:30:00.000Z"
+    },
+    {
+      "title": "Opinion: The EPA is abdicating its responsibility to protect children from toxic exposures",
+      "link": "https://www.statnews.com/2026/12/11/epa-childrens-health-parents-pollution-policy/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-11T09:30:00.000Z"
+    },
+    {
+      "title": "STAT+: Average health care CEO pay jumps 19% as execs take home a collective $4.3 billion",
+      "link": "https://www.statnews.com/2026/12/11/health-care-affordability-ceo-compensation-tops-4-billion-dollars/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-11T09:30:00.000Z"
+    },
+    {
+      "title": "The new villain in GTA 6 is health care",
+      "link": "https://www.statnews.com/2026/12/11/gta-6-social-commentary-health-care-status-report-alex-hogan/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-11T09:30:00.000Z"
+    },
+    {
+      "title": "STAT+: Massachusetts watchdog demands UnitedHealth, other firms rein in health spending",
+      "link": "https://www.statnews.com/2026/12/10/massachusetts-health-care-cost-regulator-targets-bcbs-unitedhealthcare/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-10T22:51:21.000Z"
+    },
+    {
+      "title": "Aetna Announces Offerings to Advance Autism Care",
+      "link": "https://medcitynews.com/2026/12/aetna-announces-offerings-to-advance-autism-care/",
+      "source": "MedCity News",
+      "date": "2026-12-10T22:44:03.000Z"
+    },
+    {
+      "title": "Labcorp connects lab results and testing services to ChatGPT",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMThfaVJKRHBkZGtkYlB2S3R6ZldqYXdFN2FYWXVVclN3cFo0R2ktcmh0RmRlTWhCTE9hdGJ3cHRwMFl2TDhmYWx1akJXekh1ZXozRl82Z0djYjZZdFNWNjItQ2JhWnQzdk1DSHlUdThkSWg4SDF5cUtVc01aVWpmU1Zlci0tZFd4NjhFVXFZTk02UDNFQjc2Qw?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-10T22:11:32.000Z"
+    },
+    {
+      "title": "New Medscape AI Feature Would Help Doctors Navigate Uncertain Evidence",
+      "link": "https://medcitynews.com/2026/12/new-medscape-ai-feature-would-help-doctors-navigate-uncertain-evidence/",
+      "source": "MedCity News",
+      "date": "2026-12-10T19:38:13.000Z"
+    },
+    {
+      "title": "Preventing heart disease means acting across a lifetime, guidelines say in a major shift",
+      "link": "https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-10T19:00:00.000Z"
+    },
+    {
+      "title": "STAT+: Warren Buffett called health care an economic ‘tapeworm.’ He couldn’t stop it",
+      "link": "https://www.statnews.com/2026/12/10/warren-buffett-healthcare-costs-joint-project-dimon-bezos-haven/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-10T18:06:54.000Z"
+    },
+    {
+      "title": "Health executives on what stood out in 2026, Part 2",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNVFIRjEySk5uc1k5YmExSG5vNzRDdTdieFl3WUZTQ2JmUUFndGs1dDhLZjI0TnpZQmNRaFhvMHVsT2J4MkZQdjc3Wl9YYTBVSEhBT3ZPdkdFSEw4NzJoT3YwNWNpakRFR2tzZVdlemFtYnVLMDBnZ2hzLW1JLV8ybGtkWm0tNGs?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-10T17:52:30.000Z"
+    },
+    {
+      "title": "An academic perspective on the hidden risks of hospital AI",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNWhrMGZvRFdIWDB3aWpGTU1Sdkd4S295YlhsVXRrM2FDWkc4VDR1RnFocndMVkdwNWQxdXlMUWJ3cWRfUy1HM29KcmtfbV9iR2Y1ZDN2S09tTTEzZUhpR3F1RmR3aExmRWRpM0JSRDZSQllmZUo4SE44cTRWZndrcHYyb2JxWUNzdFk0?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-10T17:24:28.000Z"
+    },
+    {
+      "title": "Epic teams with Wisconsin DHS to build an EHR for its home state",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVk5ya0N6UHVlelVZZGlwSDhiRFp1djJlbmU0cmI0ZWpHMkpVRFJxMjhxYkoweGQzd052V3RlNThCY05PQWNFSGFkVHBKMlFqYjQ0WlRmLTViaXpLcnNHNHRXT2RFUmZxMXVqY3ZUR0VfWkloTjZWLVotZm1oOTA1cF9uSEZYMDBxVTlxVDIyT0U?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-10T16:45:00.000Z"
+    },
+    {
+      "title": "STAT+: Democrats to target insurance execs",
+      "link": "https://www.statnews.com/2026/12/10/democrats-health-insurer-hearings-medicare-for-all-government-shutdown/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-10T15:54:05.000Z"
+    },
+    {
+      "title": "STAT+: Biotech’s year of magical thinking held paradoxes and volatility",
+      "link": "https://www.statnews.com/2026/12/10/biotechs-year-of-magical-thinking-held-paradoxes-and-volatility/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-10T15:30:50.000Z"
+    },
+    {
+      "title": "A hybrid model for rural India’s healthcare",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XY1RrTW4yNXlXanZvTnV5cWJCem1lMDN1cG01MmJlVVhCVzN2WG5OZ25sWmJNMXBSWVp2X2VUSnl4TlU5ZzdORmhEV2pXSzNiS0pxNUItRGJhS0JOejNjdk45VVZNQ0RodkFEc0twWmo2UE9YVFZLbjJzOUlRdw?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-10T15:10:34.000Z"
+    },
+    {
+      "title": "STAT+: Voyager Therapeutics’ Alzheimer’s drug fails amid tau momentum",
+      "link": "https://www.statnews.com/2026/12/10/voyager-therapeutics-alzheimers-drug-fails-amid-tau-momentum/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-10T15:01:32.000Z"
+    },
+    {
+      "title": "Prior Authorization Is Moving Into the Order Screen — Who Owns It There?",
+      "link": "https://medcitynews.com/2026/12/prior-authorization-is-moving-into-the-order-screen-who-owns-it-there/",
+      "source": "MedCity News",
+      "date": "2026-12-10T14:52:00.000Z"
+    },
+    {
+      "title": "STAT+: Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers",
+      "link": "https://www.statnews.com/2026/12/10/ai-regulation-jared-seehafer-interview-glp1-marketing-health-tech/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-10T14:33:40.000Z"
+    },
+    {
+      "title": "STAT+: Pharmalittle: We’re reading about Sanofi R&D cuts, a Novartis CAR-T controversy, and more",
+      "link": "https://www.statnews.com/pharmalot/2026/12/10/sanofi-cutting-research-programs-novartis-car-t-controversy/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-10T14:29:52.000Z"
+    },
+    {
+      "title": "In rural India, efforts to expand access to care",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQ2lwZncwd2pGZTdSU3lYdDRJSWpYdnFjZ0kzSVhnWTNtOFpvUE53X3VXTUVWM3hxNXQwMjBZZFByaWhnWFJOajNpZkdGeFQzbW5TZDBKT0RCaXBYeDM5UXdaM19QaGhyaXJGeU02dENaUzRiY3FIU0JDM0V3anVHbjZ6aw?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-10T14:02:00.000Z"
+    },
+    {
+      "title": "How AI could reshape IVF treatments",
+      "link": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-10T12:46:39.000Z"
+    },
+    {
+      "title": "STAT+: A nontraditional outlook for biotech in 2027",
+      "link": "https://www.statnews.com/2026/12/10/biotech-outlook-2027-clinical-trials-to-watch/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-10T11:30:00.000Z"
+    },
+    {
+      "title": "Opinion: A chronic pain condition upended my life. It also made me lose the plot",
+      "link": "https://www.statnews.com/2026/12/10/why-chronic-pain-is-so-hard-to-talk-about/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-10T09:30:00.000Z"
+    },
+    {
+      "title": "STAT+: Alzheimer’s research success brings ‘hope’ to Down syndrome community",
+      "link": "https://www.statnews.com/2026/12/10/alzheimers-research-success-brings-hope-down-syndrome-community/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-10T09:30:00.000Z"
+    },
+    {
+      "title": "Opinion: STAT+: Combined B.S./M.D. programs trap teenagers who aren’t ready to commit to medicine",
+      "link": "https://www.statnews.com/2026/12/10/combined-bs-md-programs-commitment-medicine-mistake/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-10T09:30:00.000Z"
+    },
+    {
+      "title": "STAT+: In a first, mouse embryos were grown entirely outside the womb until organs began forming",
+      "link": "https://www.statnews.com/2026/12/10/lab-grown-mouse-embryos-organ-development-scientific-first/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-10T09:30:00.000Z"
+    },
+    {
+      "title": "Sensitive patient data copied from Monash IVF",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQnUwVmJJVkY3SlNudjFEREhnM05XZlZmWUhGdTZ1a2FFMllfTFpZZXZFMWlwUUlRUUVyWWx0ckt6WVRNaDY0XzJ1dEkyQnZJWllQTVhmSDdISUxLcWRmX05oUGNSakNjc0pPQVRtNVBnTENyTk1mcU8xa1BBakY2VE5SS1JYeUIzNkE?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-10T08:32:39.000Z"
+    },
+    {
+      "title": "Paradigm, Sanford Health partner to expand cancer trial access",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQXdPUkxraFg4ZlJsenduTmZMZmN6bjNJN1hDVUZjNlF5aHpBVm9JdlN2OXNwbThxYUoyOERHeXhfb2JFeWllVTR1OFJhQmxrQ2dFWWpNRkk2MjdCR0dzMzZPMkt5Uy1ac0t2QUNUTE8wRTZRRkZici0wTS15cXBEMi1pUHNiTVJfRXg0TUZSeVJRalpEcWVSd2x3?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-09T21:25:04.000Z"
+    },
+    {
+      "title": "Exclusive: Happy Hearts launches with free heart health services for Medicare participants",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOUdSakxzOFNsdVRFSW16a2pISm5uR0tZZWs0cnNjbzg5Tk51M3RCd1lvdkdNOWhEZFJ5TUktTU5oSFVqLUw0Y2p6UnhzR3JYb3l6dENDSDd6d1laTXlFQ3ZnSmVlNDIwaldrcERrdU80RVllQ2R6QU5ySEIwUmVNcnhkNnhrV2ZDcXVVMlJpLVdneHNSTFFVTDZnTjUwLWp0QjJjcVpka3BMMnVCT1FvdzJxN21rZGc?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-09T17:01:40.000Z"
+    },
+    {
+      "title": "Clinical AI faces a test beyond medical knowledge",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRzU3elNJZEw5cERaYUNzOEQ5eXFJb0dSOFFFQ2ZxcldXcHU1ZDM5azBmYXZGOUMyOXotcDYySUpQTl9rZ2xSeEtORXVNTEdOa3V4WTJTb05Ld1VIV2lhV01LUnowcHh4MzNkekNKb0IzR2RMUnJxOUJnay1yY3dGQVJCUk1kWFk5ZS1EOEhn?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-09T16:00:04.000Z"
+    },
+    {
+      "title": "ONC sees ongoing progress on hospital interoperability nationwide",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTjFibEtuV1FwZXJZWFM0RUs5MllLUndjU2RSZzM3SUFYLW4wUGhDX1FKY2hiaXJpVC1feldYX2JNVGNxSGstV3QyS1B0cWJNWEp5VWhxeEpvVTdoekhOYXZGeElpcnJ6VEY5ZWpPZ3U5eFlsX3YwSWdDZ0lHNEN4YTVtc0V4c1c0N0lEelRwUlFYbEk1dnRKVWUwX2FvX04yb1E?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-09T15:30:00.000Z"
+    },
+    {
+      "title": "How a triple-tiered governance structure helps AI scale",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV1RlOU5CWkRKYjZZR0ljdTQ4dy1GRVpZbjJIVlcxd25zMDF2UXFsVUo4c0o4X3ROMDd4bDhSMnVJRWdqOEVsN3pZOE1adjM2MzBJSDBjZGJZUWtxSGNNcEtMTUNBekNYeklNNDFfOEVqZ1p1Z2NiQ0lDRHVwcUlSams1TWpta2J1RGIwTDBMNlhOSGtF?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-09T14:54:46.000Z"
+    },
+    {
+      "title": "Good governance needed when scaling AI projects",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU1RjQldub0xfTXhBd0tPSnUyelM2RWp2b2piS0psUmVIZXg3MTNkVEZLSEdMLUZua2hjUExWR0tNT0I2a3JrZlVJTmNyMTBtZS1nUnhTY2xVRjRIVnN4bGNldGVCbURjT0dHZlhiZlpacFd5MXkzRXdVd1drQUQzVERXM2ZWa3VXbDFJX1JhRQ?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-09T14:14:00.000Z"
+    },
+    {
+      "title": "Opmed raises $30M to expand AI hospital operations platform",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWlY0U0dsSjgzY3Z3Wk9qM1JWSmdjQkFsUl9odTVWeF9FNklCeWR5UFB5U3JJMXhWQWUyNkhaVFc5Vjg4QmJvQzduRHQ1SFFWMVZzZGFpWlVpVEo0cDA3bzRsZWlkQ1Q1U1MzQzRZbklUNFA4ZFAwVk44MEdwZnhxd04wczBoNUg1T3o1Q19Ebno0amprSXc?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-08T20:30:28.000Z"
+    },
+    {
+      "title": "WellSpan launches institute to test emerging healthcare technology",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZTZqRU5iQm5WVm1fS1EyV3FMRXdXT3pfWDhSWG1HWFBUeDVueEtjWnlDY0EzLVNZRU9PeVp2TEJfVTJCS29mNEpKejlvcWRUdnpJZXUzZGEyazNtaW1iUzRWSk9rTy1LTVhxZWdWOERLQmNvNGR3SmoxcGxVbE1MNzd5MGlOdGRMRlI4WmNnYVNYN0RUNURMNm9fQUVuOG9l?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-08T18:52:27.000Z"
+    },
+    {
+      "title": "How telemedicine could reshape chronic care in 2027",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQemZ3RlFhUFRlNWxsekRDb2djOEJzcFFHNTJsWVNtcUlVOG1Fal9tRk93NS1xVEFxbTEtOGpROHNYM2VFeTdGRERlbWxHVjE1OEpnUEdPX1RsWnU0clpudlA1VFNIUUNSUWYtbjNEczRhYUh0U1k1YU9KR01EeXV1S1Z0ckNGOG1kc0lsaTJPRQ?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-08T18:01:40.000Z"
+    },
+    {
+      "title": "Health systems underprepared for agentic AI data risks, report shows",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUHhhS3RnanhnVmNZdFVmdTM2SzZicTZDY0RISHZ6Yzl0a2p6dlFKcXZRRG9ONW5EUWtJOXVKWjNIOFprdmZIRV9kc1lydXp6MzI1OF9VS3RpckdfY1pZUGc4enlkUmlwVEdXUHhBQ0NGWFBGVEh3VjhLOGtxN3pNNWQ4aUpWakpiMGlzU3huWmp3SzJHcXVjeklTelNmcWF2NWY0?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-08T16:30:00.000Z"
+    },
+    {
+      "title": "Collaboration can bridge the payer-provider divide",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbW9Ua3ZvQjZoR1hralBETFpqUFZpQ2dtMnptR0loMDZPZEVjVEJjcVBPT3k3Uzk4TUJzODZZcWU4R2NJeDc1emxWYlB6QW5lUkhZaUZuUGFVaW1zRWZKV2FhMmZBb3lRdVJld2VhSDBOVF9NRW1xV2xWeHM2enUwSUpUTnZDcFowdmlj?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-08T14:03:24.000Z"
+    },
+    {
+      "title": "Providers and payers face an AI divide",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xUE9nZUVoV0ctajBQMFhVMWhqclhkT1U3SmtYbHBaSXgwUmhnV1o0R1BMb1htUXBQb3VWVGNHUFBpdWN4dG95RXViWUdzV0dyUzZwd3FVb1BOaDlqR0lTZm5vS1NyQ2k1NENzU0tNNHB6eW8zUWhGRW94SEhJcWM?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-08T14:00:00.000Z"
+    },
+    {
+      "title": "Provider",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9HMC1zZThjVXNCTnhrRXdld3JHcm10VzBIdjVzU2gxMEJVWFA1UEJCNkR3UFl5bDB0aTk2Ulo3YkxiVkVlSTRPLVhFR1oxVHJpSjdyejRBamdWczJ5RVE1c0RFenNEa1pQcnEyenJkUnI3eWpvR1packp6Zw?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-08T06:33:53.000Z"
+    },
+    {
+      "title": "Antidote Health secures $200M at $1.2B valuation",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc1RsQ2cyUXpTdlRNa1U1d0ticjJzNkxreGpzZTNISWpIa0ZDNFhfd192TkY0ajczZ2psUlpfV2NrUFN0c2p0OG5JdnNUWE1IYUdtdTZpcHBYYmJXdjhpcklhS0pKdkNxMnByRGRrVzk4YW8ycFJNd3dGTXIxUnI4ckZTYVk?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-07T20:35:21.000Z"
+    },
+    {
+      "title": "Health executives on what stood out in 2026, Part 1",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQmh1TlJfNHJKTkhLZGppbW1rZjNWVC1pYXBuUkpOaXZ1cVJGTWVGRllMVHN6TTZfSjZiMlhSR25tWEZWYllDOHBjcURVOWpiclpHVTFueDdkeEs3SDZyM0JsR2FacU4xZk4yMlY0cTc0bVNIc2JWTzR6OERRdTNYdy15U2lCeTg?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-07T19:08:33.000Z"
+    },
+    {
+      "title": "Who should bear liability when clinical AI goes wrong?",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPejJINGlPTmU0OXU1OElLV2hZUi1zSG1QRlpLQzVmQnduRmhKRUFiQ2Z6di1EcmRkcmMzYTYwcHJmZDhOWURDZVJncldCbENJanpqeEVzZWdnZUp3MFktWkNGeHp1c3dZZHc4U2l6cUE4SFlDelg2elpTYWZPQ2ExUlFfT1BBTTdXbE1Od0liME1UcHpULXc?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-07T16:53:52.000Z"
+    },
+    {
+      "title": "Point-of-care automated breast imaging",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWZWdtTXNFVEJEOW5Sd0J4LTFXOWhUZUlmVElIeGw2cDhwWHRVdWgzU0REb3FkblFEU3dsZk9vem93RktXVlhLdTJmdXhIc1d0QjBLMjVITWMtaXpwNTlYVFpQNGhiNlBDQktWdGZhb0VBWlBrNi1iclVxUWw?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-07T15:37:58.000Z"
+    },
+    {
+      "title": "Breast ultrasound access gets a rethink",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeVJqNS1GVTJfLVF2NjlUX20wYXlRU1ljaVdGRGpMRkV0bnl4RXRFV01NWlA5ckcxSU1neEIyUGpKWjQ1eHhGemFBYXo2aGg5eFZmZzktaWY2bzZYcmpuM2RrMUlrQ3hrTDlMTllQQzAxdmI3T01wOHMxZHV5LTlhMU9R?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-07T14:30:00.000Z"
+    },
+    {
+      "title": "HIMSSCast: How AI accreditation can benefit both developers and end users",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVHlsdUEwalVZS2JMcXNqVS1tLWt2R2U0b2cycGg0TktCcUgxSUNKUXl5QXBSaXJveGh1TU90UDgtMXBmdnRnSE54SXBCSThDM2RxUzRnZmlTamNzaG1reGs2bjFVWkhtdU9WbkV2NGVVSzU0aVdxUHpuNHpLY09mdjM2T2J4YzdHT3UycGNteFRENXRwc2F4UC1SQWZZakZfU091UEloTm5jc3lFc2dmbEpYcw?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-07T12:00:00.000Z"
+    },
+    {
+      "title": "AI wound care",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYQjVtcWZ6X2Q2QTNjRGVVd1oyNEF2eFZzWmRKMVpsNEZWWjE0MmRkcmV1OThubWRnQVFhOE9XMVBfeW1oLUYzTi0zelVfZnlITnBndW9CWEJLSURH?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-07T03:14:16.000Z"
+    },
+    {
+      "title": "La Trobe tests AI for rural wound care",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nNFRhUDFUMjRwWldFNU5IZmd1R2xQREpBRk9sTHkyakdTbXV5VGM5UnplNFBHWU9ERDBWQnVRQ2h5TnFKLTMtRkVOdnpfcXgzNDgxTnVMR2RzVHhGbG9wbktqU2YtQlBwTlBDQ1hMdzlWSjVuY0txMzdLTmMxWDA?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-07T01:17:01.000Z"
+    },
+    {
+      "title": "NHG Polyclinics tests skin cancer AI app",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWlBQZzdlWjkwVlFRbjU4QV82SENycG1mb3JUUjFaRDZaZU4zLXFRN1FrZnN6Z29KV0lkRUl5a3Y3d3gzVVJXMUpFaEh3bXlUUE8wOXRseTd0ekZmZEJIVWp5WnJncTZILUJ1aWh3Z2x0bWVqR1hlLUxOX1B2Z21Zd1VsOWRuQlN6?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-07T01:05:31.000Z"
+    },
+    {
+      "title": "Fabric acquires virtual primary care provider PlushCare",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZFZINHdCeEd0Zm5mWnNRS0QyQ3NZdl9pcFN2dHF0VjhNOVRqcUhrejFVUnpvZkJzeHhudGRWajlWQlZkeS1HMW94Z1N2TFhBUzVyNzNrN3RoUF95VWhvdEg3VUhPMmxXeWZyTHhNU1FYdDZTSnZZYmlVMGV0Q2ZBN2JfTU15Q2F2OGxEcTVkZkg3N1VpMVE?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-04T18:00:44.000Z"
+    },
+    {
+      "title": "Sentara's AI could free up 90,000 case management hours",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM3BLeXpiaktMTTVsbW00RTYwVnJnNzBFWTVjbjZmTml3MG9mQjB4enk0U3NBREdWZndPWWVBS2hDdlh1SWhOVERFZi0tbThMZFhTalBrUGxlSmdWNUxyZG1EOF9lNF8wMW1jU3NJQVZWQURWYlpNY1BsNTBLblJoQjlpQTlYUEJtRXdRZHFVYjdGUQ?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-04T16:49:56.000Z"
+    },
+    {
+      "title": "NSA and CISA warn of cryptographic risks, are echoed by AI giants",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWU5VVDF6Tm5aT2E1UXAtYm5XUHJmXzRqM0wxd2F0aGxlbmxWQ05VV3MxbVFiV0h6bzkxN1duQnRKd2tweHdjOFQwSm9BbV9qc1JvWWlLZm4zOUpSXzd5Z0tKREhVd1BNek0xT2VoU1JjZTZSZE85SHdMYlVCR3BrZ3pFeEVnYjRsTzdUSTNlR3FXX0QtdkFnUGk2czQ?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-04T16:30:00.000Z"
+    },
+    {
+      "title": "Flo Health acquires Elektra Health to expand into telemedicine",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSHhIN05Cd2lSZ3J4aktKeUlVWVNSaW45bXJMa2xsMkdpSmVha1h2cEFlOXpESU5tRXZfT2FSS21tSUpLTndQVU5LZ2JDaUhDNUZYU1JoZHNGNjFCUUM3UDdRdFBwQXlYQ2k1U01JczNxTXMyNlhqUUpFb1FLMlZmTGt2dVo2RnBLOVdFdEdxQkdSUWhZ?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-04T16:27:50.000Z"
+    },
+    {
+      "title": "Driving patient, provider satisfaction with AI",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcVJpTU5WU0dEUUpaQWVER2tkQVpONmpVdTdCdUpWU2xXUy02LWN2MXVWYmM0ajJ5M3RobF9zX3Q2dm93VmRhNGhCSnVyS05PSXVHcWl4RGxyOU5xYXdNUUpxdnJHLXc5VEFrYjhlSjF0ZGdpUVB3TXlvQWkwUm9HMENJREx5aV9uV3c?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-04T14:54:14.000Z"
+    },
+    {
+      "title": "Linking the entire care journey with AI",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04MGUzSmJHdGRBQjhaZi0wQmRhOWVTQnFDNURSWkR1bFlsZllpbzM4UGg5Zmx4Yk1ZX0FTZzJISm1GYURMY1kyMkJmcjRHZ21XVWwza19jbUhBTU5VcTZuV0ZmdmFrNUE0eXZuZkJ2Rl9oWXVxdmVfZG8taTlrT2c?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-04T14:22:00.000Z"
+    },
+    {
+      "title": "Epic to deliver shared EMR for Grampians Health, St Vincent's",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaVhMSjR3eEl0OWxEVzRhcWI2ZG5TaVNmYTNDelZIM3BnenVRWTJXN3hrTUw4Tk9nZXB3c0pLemZwYU13VmpkQUZnRmxOMHBoTlMtTHNvMWIyenpCaU5VVmkzLTBvNlh2b1g2YjVzbFpYd3ROc3hTOFNaYUVvN3dRYWJuVXB4OWM5ZWJkV3FycnhEMUNKeHQwbjZR?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-04T10:09:48.000Z"
+    },
+    {
+      "title": "National Cancer Centre Singapore bridges oncology, TCM through shared records",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTnREVmVWMC0xYTE2cS1uOGF4aTFoTUx0dFo1d2lQdXZVak9QQTlMemgxSW9NYzFNTVUwM3B1Vk1FNHlVbjlrZ1dpTlp0VmVpSDFzd0JITTFhU1F2dXMtV2UwSmZSQXgxUm45Vl9Lejk4dXZqb2pNTG5kYVdLa3ZieHVKNUVUQWdmcU90RW4wNXhKZi1rRnpIVzRNMVNqbUNETHgxMnNsdHcxM2VKUnF6aTJQUEhNSEo5SXVz?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-04T09:01:35.000Z"
+    },
+    {
+      "title": "Singapore unifies public healthcare apps",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX2l4VmduUXBTTWMxcDN6Nmdkc3JWS0dic0ZTTEdpQ0M0S0dfMDFGYVNiUVZuMnJWbHN3SjNlNXRvY3BRV04xMV9BZ1FvUjZVeWdsWTBSb2tZMXBkNll1dEZDU1J2ZE9rR3RQaHNYN3FQdlhFNVRLWm9Oc0Z4d1BTcXBZRDBjV0Jm?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-04T08:02:07.000Z"
+    },
+    {
+      "title": "Reliability takes center stage in 2027, a Kaiser Permanente IT leader says",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVkIyOHJjYjFraGJNdkxnSnU2X0JqWnFWSnQ1OGd5eWRxTEhmRWFtcHlnSXF2YWszVXpSQnRqRUoyejZwSHROQXAtbGQydXVKd3RVTnNvbVN5RldoMDl3bE9uWjBsc0VjR3RXQ2NDci10SkJBVjNfOXpkSGU1SlluWTQ5QkxYbHc2MkZ2WFBrOG43SVVDVEM3bkhlZUp1MFFrcVJXSkw4NTIyZw?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-03T18:36:22.000Z"
+    },
+    {
+      "title": "Connect the care journey with an intelligent digital front door",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSlY4V09KdjBYaC1KZXdId2JKMkFuY1pMb2lOWXNFTmNhb0hWTEpKUWgtaDJKWVYyaHFDSGFaM2RVYk9sbVY3Ry0tck5ldnBYMzhNdzNrVVE3cWJYNnhTdnpkODRqM0U0cVJGWlV3dk5fS1NOXzE2ZDJzQTJKdjNJQ2c1MjFMZkJGRk5QSW9yazRDN2RVWUYw?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-03T15:45:00.000Z"
+    },
+    {
+      "title": "UW Health, Epic develop AI tool to check accuracy of AI clinical summaries",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMFNxbWo2b2JwZXBVQTNGYmpJVlU5SElSeERVOUpTWkYyN1VrZmk2azdwY3Y1ZENvTnplYUY3aHZ5V0VtTUlsNHVUdVRDYTdkaFRoOFYtVHZ0UURKMzkzcHZlNUw3SnI3SFJWWHZlMFR1NUlVT0VRX2hRWTROaWZReGNvaEVOdmxvT3NuNS02WE1QZWZKeXhXSk1YOW1RbHY0N0dncTI2SXo?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-03T14:40:00.000Z"
+    },
+    {
+      "title": "What to think about with the HIPAA Security Rule update",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUEFDMjYzeWh4S1JFcDdDTS1waE10bWdyWDk0Z0FYR3RpQUNnRHpfM3NkUEFwSTk4TXhzWDB4QUNtb2lKMjZsWmFFSnAxSEJlX0VuYzY0dXIzSmJDU1h2eEpTdnBDWENJWjlWaVRIQkZLNzcwWjdfOUtYWTEza1dBT1J2OA?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-03T14:33:00.000Z"
+    },
+    {
+      "title": "Device visibility is critical for managing cyber risk",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSDBaRUVremhUTXpiX3ktb1A0MlYxN1VKQ1NuTkVZRFEtX09oNndGRndUWENiUnhZbGk1bVQyaGIxRmpuNUV2ZTZSNVlzbGdTajR5eDNoX3Z3VGlNa1BsRmhZQUh6NXpqWERuUFg3ZlhLdnNyNkFBMHFCZVI2bjlEQWFTMHQwRFZqdkM0?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "title": "Legion Health raises $17M for virtual psychiatry",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUkluMDRqUVh3UzhwYWxNdVFxZENXZTN0OVVPQ1daeFJCOFVITVRpRDgzSFJ5M042SXphUjFoQml5NzhtV0xwak82SVh4eXhreVV6NEFwZTI1NmFaVVNiaWRyZnpMc08ya3lqZjByem84OUhfZDkxWmlQZFFDeVFfSnpQaGZ3QQ?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-02T21:01:41.000Z"
+    },
+    {
+      "title": "AI is changing healthcare's digital front door – can hospitals keep up?",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNEVuZ3hyVUFVM3pIZEhvWWowOGxlR0dPZjhIVE1raFJwNjB0bUJ5Ui1Td3BaOUk5czZnbTFWZnJIbW9HVmhOSFlRZTUzd1FrOUQ0cmhpZG1zTGFwcDVENUkzYmMwaTN1S1k2RGxjOXlRQjdXQ1BvNUtnTVhMdXc5MUJSaU5MMGRHbmpZY0pBbktZZExhc0h6bUhUdWxGbjNx?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-02T17:02:49.000Z"
+    },
+    {
+      "title": "Warren Buffett dies at 96, leaving a legacy in healthcare and philanthropy",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDdmUzNIWGtSbVNmOUVfQ1RXaVU4bmJiS3Z1bWtOZTVHRVRGTHJvRDFGblVfWlFtZkhoajhocnpmN3VUMVh0QVlwMlVjcERWNjdicFRKWS1rZDhIdGtLdFdYeXV4Y2xEaWxfNy1NUG14bVB3SWVUM29DUXl3dk5zVmtuV1VuWFI0djBuQU9pYk9DZElkQlg2NDFfSDEzdXh0WWl3?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-02T16:54:22.000Z"
+    },
+    {
+      "title": "DEA issues final rule on telehealth controlled substance prescribing",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX2VPSFdsNGhKRGgwb3ZwREdCSElMd19YSW45QWc0MEtOeG02V3VGc3JHZDZ2eFZUaHVrNXAyZk9qSlZDNFI5TVBQQXI4LUtkaVYweTVjRkVwUFlFMThzYVZXMU94Vjl2SlpxTW13WXJPWDFOZmRVclB3QUZSR3poWkpLSEZFejhrYlZPWU5YVTB2M2wwd3N4QU45dWIteTB3VGNUSGd3?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-02T15:30:00.000Z"
+    },
+    {
+      "title": "Healthcare AI governance requires a new playbook",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeHZ0cHp1NWo4SVd4eVIzYkQ2Y3ZMVDNacGpVeEFIazJ3V014SjhrX3Z3YjNqY2FEdkxIeElHcTJudTNiMS1RSTlDU0NaWXZlbVNIQ3FYY3ZVUnJqNmN3Ni10U1lEYWE2UTJjeWxlMFNURTFYV2E0TVNrenJHMzBwMjZ6czBzNDlQNmxn?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-02T08:00:00.000Z"
+    },
+    {
+      "title": "University of Auckland puts AI diabetes coach to trial",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVjJUUzNMODJCQUxWYXVaTkhBMERXMzBlQUhyaktaeVhJT3RSUE4tYXhraE5ZMXA3QnI4ZWNvVVd1RE1rM1hHV3J0YlhOWGhsQVNMWWplZko0bTNYcDhUejg1YTdFV0V5Zks1NmpJYS1IQ01CYS1ZYnZXdFpWSy01aXhJNGpWa0JkQzlLUzc2d0xUdw?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-02T00:59:13.000Z"
+    },
+    {
+      "title": "Cleveland Clinic puts technology at the heart of its new Neurological Institute",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdEtDRXpENEZGLVV2QU5ReHB1TXV6VFJ2ZkFSNF9QYnlhenU4bDdlVnMxZ1dMMmpYTFF5MnhtOHRBdzhYQVBnQWpDdDh6Z3pBU2RHajY1OG91amVacHBzV0kzNk02alVhakxQNDI4dlZWLUdWUUljVmthNnpwVnpNNURMNXY3SG0zcEg0ZV9LZ05RVzhjeGJLSHFFSlVNMEpqSzEtRVI2Xy1tVGs?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-01T17:23:53.000Z"
+    },
+    {
+      "title": "Successful behavioral health AI adoption requires clinician buy-in",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZl9RTTFCRWJqa1k0alpVNVljZW4ybkhYVkI5VkxPNXRCOTVjbGpBVFRKcnVCODZ3RmtndjFsQTNScWQ2QUtXbnhMQ1NKTDg2YlNRWmJuSU04bS00cGxUOElKNTAxeWIydGJvUjVTUUhlcmxjZHVHNm9VVDBaMUpwS0lYTlI1MktpQmxNMms4c1ZFTjF0U1BrbHdWY0w1UkJONEE?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "title": "GE HealthCare receives FDA clearance for AI software for 2D MRI",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQak96T2VsWDZHakVrck9fcHZFeXlIVVUzVS1OeEczUW13alNiaXlQOU5EZmlyX0pyT19ndnVyNTVwd3B1TXVmNF9VajB5NS1FT29qUWFvMFp5WmpFWnRiWFdXRno3NHMxanN6UC1PRjQyblRjZy1wRi1TMEdSemJFX0s5QldDX2swMXZreVZzSkpzQ3NuV2c?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-11-30T17:36:15.000Z"
+    },
+    {
+      "title": "Building relationships improves chronic care management",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeS1TcVk5RFhVdGhEb3E3ME1iZ3BURjR4a1JhZFVkX0hraUI3SGx0UVh4RVRtX0hjTFM3dVhMVFRPajR6S3VocEZvT0ZkVk9SdGJDZDZUUnRBS0I5VTM0VlpnT2N4LXdnVHN0ay1PSGxmWTlodWNBVE5RZDlDQnhoSFkzbGZpc2ZrMDA2LUNsWHdVTWNwaGFr?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-11-30T15:11:16.000Z"
+    },
+    {
+      "title": "Johnson & Johnson gains FDA approval for AFib platform",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd012RFpUaWY2YWFLNkp3Y25zWVAtVnRXZ2RXWUN3R2R4YmdUZW9CVlRQQU90LXo4MGswWTRrZUFRc3pMang5OHQzZFVDaHlMdllyU1I4MFBjaVRLaXM4TWZLQmZpVVN5dEVoUGhXZ3pSbXByTTVucFAyX3BDV3ZGWEJOT0FZX3RTLVByQQ?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-11-30T08:00:00.000Z"
+    },
+    {
+      "title": "Hong Kong study explores population-scale AI-driven molecular screening",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTGlMUkwxY0pUcjJzTlJoSldWblVZc2NQTXdERjRaUWpUMmg2SzQwSEg4d3NrS1FjRk9Ja2o4OWJ6TGhrdnNTMEY1ZERrR1FpUGVQeUo5d0wzUUVYZFFTSzM5S0VmaXM0OGlJdWhaMW5fa3ZEMDVkRFhWSnBMTzl5TDdDV0hlYXFiWk92UU1XNngxQmc2ZUkyR1hlcHR3b0FnZ2FrbWlTX0pCVndqWXlRd3ZpWXA?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-11-30T04:16:14.000Z"
+    },
+    {
+      "title": "Australian healthcare workers lack AI guidance and more briefs",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUGRtMFhnNGptTVhFeUVFQnQ0djRlZnQteEFxVTVUSTRnYVAwdEJrc1JoMGk1dzNuMzZUUnBXbFRDUWZqN1RjUlk1VkRiRHZzYTg4a2lmcUt4WG4ySU1qLUF5N25idDJoZEJrMHo1cXlubU85UUtUS2ZYcWdsMEVDenpmeWVhWnpkS3A5dEFMd1NuQmtQVnBoSVA2eUlYalNRYmQ4SzMzVQ?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-11-29T08:00:00.000Z"
+    },
+    {
+      "title": "Privacy & Security",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxalF0OGFKUEE4VkRSNkZjNHdwUzEtNmRjYlZwd0hMVldOT0ZhVXZmMlY3R2dGNE8yTm1mTlUtMi1tRU5hb2NoUXFLT21tazRPYUpCekpfZHo0RlB3MWlyQXhYdXFmNmc?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2025-07-09T13:57:51.000Z"
+    },
+    {
+      "title": "ASIA",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5IeDZzTDUxRUdid25tSjVkVmNsMnFFTUdsOF9iTzFoMV9SU2ZNSFhnbjJPeUVSTmRWM2NYZ3R2V3A4V2FxRjhobEpBMA?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2021-08-31T07:13:56.000Z"
+    }
+  ]
+}
