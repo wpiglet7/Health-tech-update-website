@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T10:54:26.004Z",
+  "mode": "ai",
+  "model": "claude-haiku-4-5",
+  "newCount": 28,
+  "sources": {
+    "STAT News": 10,
+    "MedCity News": 4,
+    "MobiHealthNews": 8,
+    "Healthcare IT News": 6
+  },
+  "summary": "Congress passed a short-term government funding bill that sidelines a broader health care package, extending expiring Medicare programs for three months while deferring substantive legislative action. The biotech sector showed continued activity with Pinnacle Medicines merging with Artiva Biosciences and raising $190 million for oral peptide development, while Niroda Therapeutics launched with $195 million to pursue non-opioid pain treatments as a competitor to Vertex's offerings. The FDA and health agencies continued reshaping policy on multiple fronts: CMS delayed a contentious rule on gender-affirming care for minors to December 2027, the CDC acknowledged all measles deaths reported by states, and the NIH announced plans to study Novo Nordisk's semaglutide for long Covid inflammation. Data governance and AI oversight emerged as major themes, with HHS implementing a new HIPAA rule to make patient data more easily shareable while raising privacy questions, and health systems calling for stricter hospital AI oversight as agentic AI platforms gain traction. Multiple myeloma researchers reported progress toward defining cure as achievable, marking a significant shift in clinical thinking, while mental health digital tools continued expanding with Blackbird Health securing $32 million for hybrid youth services.",
+  "items": [
+    {
+      "title": "STAT+: Myeloma researchers are grappling with a word that once felt unreachable: cure",
+      "link": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-12T09:30:00.000Z"
+    },
+    {
+      "title": "STAT+: Congress passes stopgap funding bill with ‘skinny’ health package. Here’s what’s in it",
+      "link": "https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-12T02:04:17.000Z"
+    },
+    {
+      "title": "Pinnacle Medicines Takes Its Oral Peptide Push Public in Reverse Merger With Artiva",
+      "link": "https://medcitynews.com/2026/12/pinnacle-medicines-artiva-reverse-merger-oral-peptide-macrocyclic-tslp-asthma-copd-artv/",
+      "source": "MedCity News",
+      "date": "2026-12-12T01:11:54.000Z"
+    },
+    {
+      "title": "New HIPAA Rule Makes Data Easily Shareable, But Will it Keep it Safe?",
+      "link": "https://medcitynews.com/2026/12/new-hipaa-rule-makes-data-easily-shareable-but-will-it-keep-it-safe/",
+      "source": "MedCity News",
+      "date": "2026-12-11T23:55:50.000Z"
+    },
+    {
+      "title": "Stellarus Launches Marketplace to Connect Health Plans to Care Solutions",
+      "link": "https://medcitynews.com/2026/12/stellarus-launches-marketplace-to-connect-health-plans-to-care-solutions/",
+      "source": "MedCity News",
+      "date": "2026-12-11T23:34:04.000Z"
+    },
+    {
+      "title": "Building a sustainable digital health ecosystem",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY24zUEpwNFUyR3hrUFhTMXBjQ3NTaVljdEdHYWQxaS05YjRta0Fzdy1lanQ1YkRxOG01YWFmMTVGc2xwbHUzeVYteGpmNmlpSDNGOFhyRmZ2M3BsUjloMXV0MHhRcVpwV1VMSFY2Rmg4UUxUNm9YS3BGUmpUcUNhaHpCNXhKeGg1cldfdmRPSmE?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-11T22:51:24.000Z"
+    },
+    {
+      "title": "Inha University Hospital gets real with its digital posture",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM2ZCeHRTd1FsTTRkQTIxdmY5MUVTMXRZTzh5WFNfWXJLZnlvLVJiLWFyQW9jY3U1YWV5N0ZMMUNHY0hsV1lzN0hIZ0UtcTBIMEdRcHpSbVVHWm9ERkc3STdfQmdRRWUzbU5zWXNoUG5VRG53T3YtNXptekRRVFhmeE1VQTZUWE5Xc0JGMURmc2szTXpVYlZ6S1hFYXowXzQ?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-11T22:22:00.000Z"
+    },
+    {
+      "title": "Ascertain raises $24M to expand agentic AI platform",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZTdsT2tsaDZvNDBpWHc4SGtYWnk5RnlRbDF4U25vN3dlRmpzVjhQUnM1SHcwXzdVZmJFMG9ITUp3bGxRa3p5Yll0XzdNMDNtdGhNZ3BHMkhsZjFWdG9VV01QMkdVN0VzMUtlYzlyTFVfWExrNnFsMlNDbmdCREx5bnhJb3dmMEVuRTZB?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-11T20:19:32.000Z"
+    },
+    {
+      "title": "CDC measles death tally now matches what’s been reported by states",
+      "link": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-11T19:36:43.000Z"
+    },
+    {
+      "title": "STAT+: NIH to study Ozempic as long Covid treatment",
+      "link": "https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-11T18:36:08.000Z"
+    },
+    {
+      "title": "WebMD Ignite brings ChatGPT ads to health systems",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNa0llVkVWN1piV3B5WTUtRGt1UTU0NWRHMzZOSWYzT0ZfVXJIV19TQ0V4amMtS3p6b3pEOVVlb1hiNlVVVVV3V0pCaUF4d1VMbkw1anFXMkFqdFd3anhERDk2dlU2OWszalR0UnVkZ0JfZGwxZC1zOGtXalZxck1vbHlKLXpYUy1TX0xiRg?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-11T18:02:30.000Z"
+    },
+    {
+      "title": "AMC leaders make the case for tougher hospital AI oversight",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNTF5SWUxZk9NbGNTVzlpWFlWbUEtMWFQOTVKQjJUN0RKck9GWlFUN0ZXNmNQaGZ6Vy1OQTlURU1vaDJsSm83RlhqNWxOelVpQjJxa0F1MGlpR0lDYS1BLWh5b3ZRNzFBOEIwbHhHZS12SE5LS2RIRnpiVTJaVVRZVzhXVjA5RXNERlRrQ0dkQkswT28?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-11T17:50:40.000Z"
+    },
+    {
+      "title": "Oracle's Larry Ellison testifies before House VA Committee",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY2I3VDdvaDdpUmZZU3dJRHVYYTFkZWhDeVhZbHZKc1AtRzlqSEZYLW1OVkRVbjVjekNYNzRnMlV3SVllTWtqY3FDRkd4a29oMmNNaU9GcWZ6aVFUMlA1NUJTUWNDM0lzdTNsR1BlQWpZUm54enFidUZ6SFVrRVZzVDNXQ09Lb25SQkRaZnJtMTJRUQ?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-11T16:19:00.000Z"
+    },
+    {
+      "title": "Q&A: Wolters Kluwer Health on AI in healthcare in 2027",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTW8yWUpuczRXUXR6OVZGYndGenpQR01PdFlCUWRqanl4OFRWWDE3LVptSHByQnJTM2hOTi0zSmZMZmxlbEtrNlFKUlBWWV9BOExOSmJVd1YyYV80RDNoanlaMUhZX3NmTkJFTmh1ekJfVnJCMHJjcXFBQ2RxN1JVQWhUcmxzdw?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-11T16:09:45.000Z"
+    },
+    {
+      "title": "STAT+: BioNTech’s deal with founders’ new startup falls apart",
+      "link": "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-11T15:39:10.000Z"
+    },
+    {
+      "title": "AI governance can help increase health equity",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOamJpVmYycTVPRm0yVmFXSEhJY0IwcnFQeGk3aU95UXF6emFVZ1l1OXlKeTZ4WTRoUERldG5XOVd3Q1FMaTQ5WkNwTWNZN04wY0RTeVJmNnJwTjVOdUhEa3cxUUVlQUV4VVppZDhaaHBZNHFST0RaajhsRFM2OEJRYm8yclF4THh2SWc?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-11T15:04:22.000Z"
+    },
+    {
+      "title": "STAT+: Up and down the ladder: The latest comings and goings",
+      "link": "https://www.statnews.com/pharmalot/2026/12/11/pharma-biotech-up-down-the-ladder-jobs/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-11T14:53:36.000Z"
+    },
+    {
+      "title": "The $80 Billion Epidemic of Senior Falls Requires an Urgent Legislative Cure",
+      "link": "https://medcitynews.com/2026/12/the-80-billion-epidemic-of-senior-falls-requires-an-urgent-legislative-cure/",
+      "source": "MedCity News",
+      "date": "2026-12-11T14:43:00.000Z"
+    },
+    {
+      "title": "STAT+: Pharmalittle: We’re reading about U.K. pharma rebates, Novo Nordisk leadership changes, and more",
+      "link": "https://www.statnews.com/pharmalot/2026/12/11/uk-pharma-rebates-novo-nordisk-leadership-changes/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-11T14:19:58.000Z"
+    },
+    {
+      "title": "AI agents may be at an inflection point in healthcare",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONVV0a2x3bnZWRl8xbGNXVlprdEdsVVFaM1hScnZNM3NsUEVSM09la09CUlh3NTFtbng4aXR1WkdDZGg5TWNRbzVfRnFGaFhRWHZ6cUkzM091MkxaN2RRNkhiUzdaQ3FiQ001R08zMW1uWldSNHBsc200YWNtOXpmME5WZ0lzM1AyN3JV?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-11T14:16:00.000Z"
+    },
+    {
+      "title": "A conversation with Novartis CEO Vas Narasimhan on AI and the pharma giant’s future",
+      "link": "https://www.statnews.com/2026/12/11/novartis-ceo-vas-narasimhan-interview-readout-loud-podcast/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-11T14:00:00.000Z"
+    },
+    {
+      "title": "CMS delays consequential rule on trans youth care",
+      "link": "https://www.statnews.com/2026/12/11/health-news-cms-delays-consequential-medicaid-rule-on-trans-youth-care/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-11T12:47:37.000Z"
+    },
+    {
+      "title": "STAT+: Niroda Therapeutics launches with $195 million to rival Vertex’s Journavx with new pain drugs",
+      "link": "https://www.statnews.com/2026/12/11/niroda-therapeutics-non-opioid-pain-drugs-rival-vertex-journavx/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-11T11:30:00.000Z"
+    },
+    {
+      "title": "Elsevier adds ADA guidance to ClinicalKey AI",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd3hPT29XVUs2RnY0M0cyV0FRYlUzaWxhVDk4LWtMTndRbFJGOGR1ZnRDd0RGM1FFZFlVLTJRSDlMY3B5THU2OVlxNlJvb1hRcjNqdGRBMUt4TUlUWU9NdEVwek5GLU1DQnBIYzltdjRDbXFxellWd0ZTWGZ5RnhPdW1TSQ?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-03T21:39:41.000Z"
+    },
+    {
+      "title": "Blackbird Health secures $32M for hybrid youth mental health",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTTlyTlNFa055U3pKZWt5YWphYTQ2akFMdjgzV2Q1dXFiQmxnN3JuUFZqMEtQaU1kM1hWdUxTVEJmTjNnZDFiUHZzelFCSVU1NXRBQm93OGtkQVlYcXZkZnJGamtmX2V1UnI4MVVKX1hxTXVVemVhMXloSEFlb1dqbmRUUEtUV3V4MW5YVmxuSXZVVGN4UVE?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-03T18:59:30.000Z"
+    },
+    {
+      "title": "Advice for adding AI to mental health workflows",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaTZ3S25lTkVIZnRiZTk3TUFkd0R4NkwwckNFMndTVXJUcFp2a0FsZnd4TjcybWctLVdpQ0Z1XzVpYVMxcldTRFlmR0U3NTlWRWFKeEwtc1l2WF9TXzMtWmJFZklMSVB3d01BazM1RHpvblo4QmFmWlFJLTdydkREY0hxYlFvZw?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-01T14:30:00.000Z"
+    },
+    {
+      "title": "Consumer",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtU0hVV2hqYTZ4cERzMXNDaDMyQWpHaHctZkVrblhsWDBpTUZoS1o0dTM5Q1gyU3hOQUJYbFNia0pGWHQ5R3pPc242THB5SEVFU3dodDdSTktOZm85TzhNZmFqSklVNHo4SkxzLWYzdFI1akg3RUE?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-01T05:25:32.000Z"
+    },
+    {
+      "title": "Ant Group unveils open-weight medical AI models and more briefs",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSjIzaWlxUy1FUmQtUHZkQlRLbzlqaXliUHJMLTBsOUlva3I0dFphQVFNcmI1WnpJRjdxQVZ4b0dKWU0zMkJJNDNIS2JxTThZaTU2ZTZ0eFpmbU5NblBDbnBkY055NWJmNldVck5YQ04ySU8wVDZFWXcwM2NlM0VjNGxDZC1fN1R1am1yV1I3QTJ5YmFwSFFGMFZuZlJsdnRiVW1vQ3J3UQ?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-11-29T08:00:00.000Z"
+    }
+  ]
+}
