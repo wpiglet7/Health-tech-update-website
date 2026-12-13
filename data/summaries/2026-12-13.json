@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T09:00:02.556Z",
+  "mode": "ai",
+  "model": "claude-haiku-4-5",
+  "newCount": 3,
+  "sources": {
+    "STAT News": 2,
+    "MobiHealthNews": 1
+  },
+  "summary": "Gene therapy dominated today's health-tech conversation, with Beam Therapeutics' CRISPR-based sickle cell therapy emerging as a major highlight at the ASH conference after demonstrating the ability to eliminate severe pain episodes in patients. The one-time treatment represents a significant advance in sickle cell disease management and generated substantial industry enthusiasm. Meanwhile, the same conference featured progress in multiple myeloma treatment, with researchers debating whether the condition might now be considered curable. On a broader note, the sector is grappling with an ongoing tension around artificial intelligence in healthcare: while AI continues to uncover valuable patterns in patient care, questions persist about its trustworthiness and reliability in clinical settings.",
+  "items": [
+    {
+      "title": "STAT+: At ASH, excitement over Beam’s sickle cell candidate and advances in multiple myeloma",
+      "link": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-12T22:49:42.000Z"
+    },
+    {
+      "title": "STAT+: Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
+      "link": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-12T15:00:00.000Z"
+    },
+    {
+      "title": "AI finds patterns in care, but can it be trusted?",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ0lPcDkydmlkNmRVTUV4T3pjMmpJN0hIRXY1WmxnY2p2TWtWUlAzc3ZqOS1hNUZJR2hYbjhrNnZEd2lUUERBMGphNXRKdDFlV2dybkFVbVRsaGlKVWVVd01zb3ZKV1N4ajJKeVlfQmZ0VHpzZnNFQlFqSkxkSWtGQ2h4NHpXeDg?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-11-30T07:13:42.000Z"
+    }
+  ]
+}
