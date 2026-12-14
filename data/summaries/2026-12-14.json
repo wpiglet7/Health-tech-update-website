@@ -1,0 +1,334 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T09:24:35.648Z",
+  "mode": "ai",
+  "model": "claude-haiku-4-5",
+  "newCount": 53,
+  "sources": {
+    "MedCity News": 48,
+    "MobiHealthNews": 2,
+    "Healthcare IT News": 1,
+    "STAT News": 2
+  },
+  "summary": "The day's health-tech news highlights several significant policy and clinical developments. The DEA has established a permanent pathway for telemedicine providers to prescribe controlled substances, addressing a long-standing advocacy priority and potentially reshaping how addiction and pain management services are delivered remotely. Separately, new HIPAA rules are making patient data more shareable across systems, though questions remain about whether these changes adequately protect privacy. At the American Society of Hematology meeting, several treatment advances gained attention, including promising data on Incyte's drug for myelofibrosis and evidence that fecal microbiota capsules may reduce severe complications in blood cell transplant patients. On the AI front, healthcare organizations are increasingly deploying machine learning tools—from analyzing heart scans to predict heart failure risk to helping physicians navigate uncertain clinical evidence—while also grappling with how to develop leadership competencies for the AI era. Healthcare IT infrastructure continues evolving, with FHIR standards expanding to Australian aged care services and companies like Zocdoc integrating OpenAI capabilities for real-time appointment booking.",
+  "items": [
+    {
+      "title": "Is This the DEA Rule that Telemedicine Advocates Have Been Waiting For?",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWTlFSkp5X21jU3B5UlNYLTFjWHBSazQtZ1ZJaDlManZLY3NBVkVxU2ZabHRYRnVZSTBmYmFpRFlhQmtUcmlyeDZMZHpFTC1SQ2g3aWJKZHJjRGJxc25OLWVTX1hSWlZoR2hoejh2SEM3VmU3Q3doTGkwVHdjLW5BVktUei1qdUdzUlRmM2x6TGp5RDl0NFlvMGt1MWFvbkJzcmFHVXhB?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-14T03:00:44.000Z"
+    },
+    {
+      "title": "NUS researchers turn clothing into wireless steth",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd0dQMjdqZDdHMGF1ZE95QWRCVjJEM2pyMWd2d1ZwaF9yZ3plX1B2TTFGdjRkUEhaQ05rZ3FIOUdFQ2gxMmt3clVQcmQ3ZUJheTh4bVl4dzE1NXFuaVlRVmFHRTlRYmxwWXl0MW9qM0hqb0dhZDZCSDg5NF9qd0psVkF1Ymx0S3ZEWkRpZlJR?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-14T01:29:05.000Z"
+    },
+    {
+      "title": "FHIR coming to QLD, Vic aged care services",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQkFYZEhsQ0lzZU1mdDVQdGktVFE3SEx6akNlX3k5NHM5SHQ1aGZjSVk5Y0oycm9DcHdRM0s3bUtzNEViR01RLUNBcjZFTVh5MnNZWk5pQUdLV01MZ09ZcEgySlNibXo3RV92YzlTLVFpZnkyejFKMDgxS0oyRFlzQl9RbW80V3c?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-14T00:59:39.000Z"
+    },
+    {
+      "title": "What's next for mental health AI in Hong Kong?",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdFVMQVhzMnRwa3VPcWhRMzhubE5vLU44eC03T0Q2RDctdW9kS2ZCN0N5T1NtSG9RLW5rUS1CYkwzNkdFWnF5bFpmbDZuU0RWZXNOSV8wbVg5VXFtMEdDM1pxakdNQnlqUkxwZ2d3d2s0bThQaG5SV3hGaXM1VWF2Mnc1SHA?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-14T00:35:37.000Z"
+    },
+    {
+      "title": "STAT+: ASH highlights: Incyte’s ‘989 shows promise, fecal transplants surprise, and Francis Collins speaks",
+      "link": "https://www.statnews.com/2026/12/13/ash-myelofibrosis-incyte-989-jakafi-francis-collins-research-funding/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-13T22:03:48.000Z"
+    },
+    {
+      "title": "At ASH, Beam Therapy Builds Case to Become Sickle Cell Disease’s Next Genetic Med",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR05RRzRrMjlUb3Y5OWMtX1B3d1YtUjlXNTh6S1lqbHZCR1VfRHhpWWREMVRJUTJOTGxOdmhWbkI2NnZ0TkJmampHenVYX3Q4cXBnWnFINlpHQmpaZmd3QlM4dmk1a25wOVJqc2RGRmVONFdGdVFBQ2R1NGxRd3A2ZjdQUHZVSXdZYWllRUVseXpNdF9ZZmE5LXdCa1JXOWhVQmd6OFA3ZXFjRXVFdXh0Nw?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-13T21:41:35.000Z"
+    },
+    {
+      "title": "In Consumer Telehealth, the Most Important Line Is One Patients Never See",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTzZpRHB2b0ZVZ3A1NTVVWjBjTTR4VEJseDk0cWQ1U244cDdwOXRhSTRVb3BhS3dTanRGWUJ3NVVHRmRiVnBYWnVVVk03dUN6WDFmdXYwa2V1Y0lYdkV2QnVpUl9WcGJaVnBPMjNnNmZhY0lHTDZ3OFNKdVczS3ppTVA1M3BrV29QVVRHNU0wM2E1UXdkLWtuNEhEbV9wN2IxSk1ISFhBalY?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-13T14:56:35.000Z"
+    },
+    {
+      "title": "A.J. McGunigal",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MZGVQTm8zMnduYnBQQTEwNC05MW4tN29ocXRQYlNOb0luWUNIV3BUX2E3bmFRU2dpdWpCbjhTWFY0al9NY1FjQ3c2YU1SaTkwSkZ5QjlR?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-13T14:56:35.000Z"
+    },
+    {
+      "title": "The High Patient Price of Medicare’s Push to Cut Costs",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNmpaMWkwaXA0WnZBTzFnNklHMnhlNWIwZldzNmowc2lqT3kwYzJtRjJBNXBrWF9JcFlRVk5hTGVUTFZXR0I5SjYyeHNJU0FiR1daalZodGVEcmxqWm9LLVJRZVk4M0p3dF9qR09TRlNFUEc1SWw2QmxGMzVqNlNzTjJaX3h4NkJHMldPNlhNYw?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-13T14:26:34.000Z"
+    },
+    {
+      "title": "Dr. Jerome Adams",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNZDM5Z2JkVmlNcGNlNU1EXzNiRW1WOW5jRkZ1OGZBang2SUZKa0ZoYXdhMHNRWXNVclBsSUJVa2dEMTc3Wnp6b0p5bTVJb1ZWcHc?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-13T14:12:50.000Z"
+    },
+    {
+      "title": "MedCity Pivot: A Conversation about Moral Vision in Healthcare",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOak04cmplOUJleEJ2UlRLSnZjNUo1dTNVMzRMTWd3Mng5TS1Tc2MzWEM1aU1wdkRSSWlfRi1HWjBQbWVvQWJIRUR2WnRQTmhLNGVSM09qOU1BdmZmMnAwV2pUbDFxUWxFOTQzM2ptQ2JkLXVzWTBFQUYyOFlZQW1XeGpUTzV3VTRXYnpNcXVOSGZndGZsbV9URDRB?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-13T13:38:12.000Z"
+    },
+    {
+      "title": "STAT+: Fecal microbiota capsules may cut risk of complications in blood cancer treatment",
+      "link": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-13T12:00:00.000Z"
+    },
+    {
+      "title": "Jerry DiMaso",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BcTlzNVNaMFBRdlEyQkkwWWpELWF4SWNNT1FXWmx0dUNHa3ZqSklOcnBnQ2VhbUVCMDBydzY3Ukx0azQ2UG1RYjlGX1BaNThl?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-12T09:53:02.000Z"
+    },
+    {
+      "title": "Camber Coverage",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mbHU2Wkc0dS13bGVQZmxHWGtpd0c1X0pmdGhSa0FlNzZGOTYwcV82NW5ldVpUNzBZYS1uQk5zeUNJMDJTR2x3a05SOA?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-12T02:15:19.000Z"
+    },
+    {
+      "title": "LainaHealth Coverage",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xeWJmUUJPN3ZHRWhhMml2QTZKZTlIdjFSRWZ4Ry1LZE5XR3M3VngyYlhteks4bVczUkVyTkxlNjlwNk9VM2h1ZlRzRU9rZzJ4NEE?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-12T02:15:18.000Z"
+    },
+    {
+      "title": "data safety Coverage",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCcDNtTU14bkNqa0NEUXByZDladl9fdU1UTVNoMEE4YWlmM3FaVExFVFlfUkg3bEt0djR1T0xpQXkwYUN6aFBRRnpyWDlZT3A3NHc?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-12T02:15:18.000Z"
+    },
+    {
+      "title": "Stellarus Coverage",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1LRHplUWNsdWtJaUJDMHJrdzJCaGRkVjhuY21Wc2ZIbzdqV3JUS1JiOVRaYlhnNk00aG5vSzFLTlJjdDM5T2FpMlF2TEYxUEU?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-12T02:15:17.000Z"
+    },
+    {
+      "title": "Pinnacle Medicines Takes Its Oral Peptide Push Public in Reverse Merger With Artiva",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaEthY1FDS252LWFzUUFDOFhwVFJMdmRRN20tZG1lSERhV1dDdGhER2wyOWJPOXBwVWRmRENnUEd6S19GQ0tvQkhoOFBuenVLdEg1XzJDdndDTmgyN3JiVUxuT3l4ZzFrNVJFb195MldzMkhOc1l6aVhkV09NZFNxZ051WDViZXRSSXZabHdxMlFTcUhsYXFqN0ZsM3h0MHlLSHZDX001eTFZbWE3aV9HdWUzTEtpaVJXSEVVcw?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-12T01:29:44.000Z"
+    },
+    {
+      "title": "New HIPAA Rule Makes Data Easily Shareable, But Will it Keep it Safe?",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaXpGU0tFaGlMUWFFQzVzNm8wWEt5ZzJmT3hQZjRkY3JHM3VnazNacUtjZ0hVRGl2YnplazFHb2hKX3FGdnNOcEhyWFhSS25WLURWa1k4cHBuVlJaMjZlQkdnZEgxN3djS19lZDFURlVwQnlLQUlQTUpEcV9oWXRXMmlCMFJVREg3cWxTVGd6Vm1yTi1tVzJQNFRzYTMyOWc4MWc?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-12T00:04:49.000Z"
+    },
+    {
+      "title": "Stellarus Launches Marketplace to Connect Health Plans to Care Solutions",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS1hzNlNuUHdocU5nUnllWjJzV3FzU09qN1I1cWJCajlXT25TVDhJZGNRMDlCWENwOXNjeEhkM2psa3ZicVFHeThtY0RTRmhhUkJ4RFVoanltZkZQT0o3M2xrT0VJTVVPNXFxZ2drUmotZkZpb0FDUmtzNkJ0Y0pzM2VIRFBFOHk2bGx0bW9XbmtTUkFaWlEwWnpjVk5OdWN0RXZrUkttZ1c?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-11T23:39:35.000Z"
+    },
+    {
+      "title": "The $80 Billion Epidemic of Senior Falls Requires an Urgent Legislative Cure",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbk1MMUhDMENqV2xIclpoWVpSaDRrbFRyX2tZb2daSHNjNGFWbnhLaTdWRF9tVElxODBIVDNWbjZxc0ZORUVjdDJaQm5aa0k5ZloxM3YxcXBhVlhYSk5rcm8wRnZQNTJaSFpDaFpfTHp6bFQ3bEd5R2JmX0Vob2FhRnZScXhpamZtZXRlRTMxWlBsNkt5X3dQU0ZlRkhUVHdPdlNrajRHaGFoZV9f?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-11T14:57:24.000Z"
+    },
+    {
+      "title": "John Gallucci, Jr.",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XLTJjV1N5N0JJaEZmU1pfQ0t5dW15MHNlWkVsUDhHQWtGdWFRNzYyb2hjUDVpUHZxbXR3cTZaQ0htdUc5X0ZmZU0zM0kteXRja3o2U1RR?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-11T14:47:32.000Z"
+    },
+    {
+      "title": "Aetna Announces Offerings to Advance Autism Care",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSVYtd1FfU2VUWW9xZnRRYzBIbVhCbkN5NlFXUWRGOVBYaDBnSmt6U00wbmlvdFdBQzluaGFoUjBBUUFULXNUMjQyT3hyZUw5OVQ4TkcxVnR3R0d4WlY4ajdNcE5UMkZlV2RyN0hCMC1EeVVYQ3dvVmNLRXp0UmZ4c3hfSFNmRmM3?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-10T22:46:27.000Z"
+    },
+    {
+      "title": "New Medscape AI Feature Would Help Doctors Navigate Uncertain Evidence",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeElsOWxBVnJZMkRZdU0zR1JxakQ1c2hKSWRTN2VJQmIySU9sb2JDenlLMTlWZ1FUdU9EZ1JuZ013NFc5VG92SnNNOFVyLTNSMGxPTXJScUR0VGI4Z0hFcTBNdTR4dzhITlpaREN1dFEtOEo4QWt1Vk5TdFNFdmlYcjd0MkV0cy1oc0xNbHUyTGc2bnFIdmZHVnhxaC13ZEJhNV8wNmhR?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-10T19:41:27.000Z"
+    },
+    {
+      "title": "Karthikeya Rekulapalli",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvZEVJZlJKU1pJZENmdGJZUXl0cDJDZEhFUk9xUXlRZFlqNnpDeS1TVURpVlZIV2xIWm9EYUp0blRXZW1zTG11cExnVnMwQ1Bmb0RLdG1XSQ?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-10T14:57:09.000Z"
+    },
+    {
+      "title": "Prior Authorization Is Moving Into the Order Screen — Who Owns It There?",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVk9XNFhzRDN1cEYzVW4wdVFocE5XQ3d1TngxT0w1cUlEcDRuOVNaY1FES3oyQUZLbi1hSnIxeVhkdERwVjdCbi1xN0dLWERpaDhHSlQzMTVhNUpZbzY3SXprX2RtdVJHN1NKWEgxNmtjVEVkQ1Fic3F6QVY3R1N3TlJYTENEeWh0WU9oRjRaVDF3T0RnWnBWVDB1Z1V5ZkdHd2JTZg?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-10T14:56:27.000Z"
+    },
+    {
+      "title": "AI Analysis of Routine Heart Scans Could Help Spot Patients at Risk for Heart Failure, Study Finds",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU3k2SmVzQUhqQ2h2bHRrRlRiSzJwMWNhNkg5aDBhd29yTTk5UTlVb0RMMUJWQmljNHVFT09jV1cwU1hUU25zWWhwdk0zZEFFd0d3NEVKWWJmOGNzWi1iRWhHWXdidmxQTjZkdk5BeHEtaF85Q3lBSjVuMDlNNG5zTTZTd3l6MkVfOGw5ZjlWQzA0c04xZEx2ZU5nTTdNS2JncnVHS3FPazBLZmt4MHpNd19kd3dtX1RqLXlzZF80RHVCb1h2S2NHMERn?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-10T01:32:25.000Z"
+    },
+    {
+      "title": "Zocdoc Teams Up with OpenAI to Support Real-Time Appointment Booking",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVzNLSHMxT3lrcWpzRE41VmpaYVdOUzJ5ZEdiZmd4MGVtMWtObjJSTXhydVZuemM3ZEd2OGxkUElaNE80Sm5XU1F5VkhxVGp4c0hrQ1o1RVk3RE1CVlJ5ZFlwQXYwMzhyNjlKV0Fjbkp5eEVwV05BTVZ1REhfaHZlZFV5S29nRkZvQ0RTbF9JVVQzUEVPLW9JSEVNaXpRZlVSR19r?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-10T00:57:20.000Z"
+    },
+    {
+      "title": "Sanofi Cuts Cancer and Neuro R&D as CEO Garijo Plots New Course for Growth",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb0lXeVp4MXlvWG1qRk5ia3pxUUdPUzh3YTY1NzlqU2NNY21MNlN3Qnh1N2oxTHJDYnlkdlZCdFVpVjg1QWFyNmZ5bWxfNmJGS09pOU02ZnNIdUVuaFdseEVzZGdZem9ycUJpeDVVREtuTGVmaU5teFlOOTlFMmxtdmhhRlYzNmtGc2piS0JpZThlcE1tWXRzag?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-09T19:51:50.000Z"
+    },
+    {
+      "title": "Nnamdi Njoku",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5YMHZoOHRPNno2R3FYYzFNQzZNOUVzRGFscTZDVFBCQUtyVWZNTFBIQmpSYkpGT0FjaVh0YlV5NFFCdllmem1DZkVFUW12cXM?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-09T13:35:15.000Z"
+    },
+    {
+      "title": "Health Systems Should Bring Pharmacy into Growth Decisions Earlier",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTGx1MDJRRnpLZHp5QXZTVU5IRWNvd0ZoVkhCeThsQmtmaldnbkxoc3lUenJyNUJLM2hLeEdvejlCTXUteHpsUFRuTkt1VTllX1ZTdlROOTNxOE1MNWRBT3V2aFhKZGZWV01Pd1dKYXJ5ZzRnMEFwaFRMLXFFOTBiM1loN0xCNkE0ZUcyYTBjQ1Z2Qk1FWEFXSUpmaG9MUm1o?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-09T13:34:10.000Z"
+    },
+    {
+      "title": "How Sure Can You Be About Healthcare Payments? UnitedHealthcare Thinks It Can be \"Surest\"",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNU5HMVZiQlNabkpWd3N2LWRGUTFhSmZ0WS0yUTRxZ1Jfbm5veFR6T2dOdF9oZW15NXU3aERLaWsxaTI4T3Y2LUZ1ckdDbmluczdtN1RyT3hjZVpfbENnSGZhMTF3SVlZOUlBc1o3R3NXa09jclBVQml1ZkpwazhXaW51SzdWNmZMQmIxa005aGhSWXJBRVdOT3lLenVMUlVaT1pnSEx3dGZXbXNIWTdjeTZXczhvamNuNVlz?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-09T07:22:27.000Z"
+    },
+    {
+      "title": "PCMA Rebrands Amid a Changing PBM Landscape",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNGhMeDlWdWJ3dkRMWjh2eDhBR0FoMmo5eWtUeGg1dG9EaEhfUnNUMi1WcEN5UjM2cTJFSi1KbzFtQUdKUmMwZFBEWU5qSGRXd3dpdUxpcEN3emdpNlpKVTlPVWR2anVfMGRueTlGdzNpcExPQWUwLUExY1BwQmhpQlR3?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-08T23:20:37.000Z"
+    },
+    {
+      "title": "Startup Epana Emerges With $118M to Fuel Search for Autoimmune Disease Cures",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQajdwVWlJODc0RngyblBBeXgyVXJkcXh6SjdnYndVZ0lGTTEtVDlHR0RfV0t4VFEyeHd6VkZmaXJvUU1lWVk3WDV3S04wNktkZEFYYmJrblFkRHZERU1RWk9aXzlicUo3b2lpSHhtcDM3bXVMZ0pGVGhJaHhiM25YT2J5bkhab1BrOUJXUzllcnZEazZ4SG1DSks5d3BwSXphdnlzTg?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-08T21:10:37.000Z"
+    },
+    {
+      "title": "New DEA Telemedicine Rule Creates Permanent Pathway for Controlled Substance Prescribing",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeTZlc2JJeUFKN0hJT1VwR0dhVi1VVG53eDhtMS1sbUFIcHFhVm9tVi1BWUUtbVF6YXBkemM1UGdhcldjSUoyR0FqVTdhQ3RPX1ZZa3ZMSlBHUzhWOC1UV0VETGZkX0pkbWN3OVlITlp2anpIZEQtTy0tYkQyU0VZTzBVSi0zY0tzazUyc0VpVklQNFgtOHVxLU5TbHZsWGNja01sMUtQTGJ3WWFDMldfUm04X1N4QjZYOU90bEZ3?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-08T16:45:36.000Z"
+    },
+    {
+      "title": "Drug Price Transparency Will Force PBMs to Earn Their Fees",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORWt1ZEVVWXk1U09lVkhuZzlPS1lMMFh5ZGlhdHRydXBwV1V3b3NxdFVTRXBRM1dFbFA0RWdMRUJ1dHlMdFFyOGc3dWQxWnFRRkJlTUVNTzdGdGJ3UVdWcW9ENmhUbGIwRGVsaC1JWFhHUlhoNWQxZzhzMUtIYW1odzVDT1dSRldEenBFR2dIdkFaNWNUUFE?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-08T15:04:31.000Z"
+    },
+    {
+      "title": "The Rebirth of a Health Plan Service Provider",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPa2w1VGkyeV90TkF0YkZpVlc4bFZHbWFUWlNWRWtubkNBOEtjaVRraWFFNF9RSnRCU3RLZ3VpSEtoU3NTYlQwQXdzVnlJbFlIaXp4ZldNVGdGMmlrcGplS2VWQnZfZDhleEhJVExXczlJWlY5V0J4R0pHeV9DMGlDeFBYSlk?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-08T13:00:00.000Z"
+    },
+    {
+      "title": "Availity Offers AI Tools to Spur Problem Solving in Healthcare",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaWpXdUl0RUsyOHByOWtUd29MejFtQnRaRlgyN0NDbkI2LVpfNk9oLXFzX2w0cTFveUFNMmZJelUzNnFUZUhMVWtJQzJjeUtObkk5YlpER3lVQ2VrYzQxWFhWY01HYWFpX1BBNWRYNFc3Q1hZc0hodk92Z2ZHUkowN3laaUZjbWZTUEVYZHZPNHdzTFoxNklyZk1xWQ?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-08T12:37:59.000Z"
+    },
+    {
+      "title": "The Trends Employers Should Watch in 2027, Per Business Group on Health",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcXRqSURWSDhPaVNVMnpPWkpBT3Vlcng1UllMMndvUEJxRUNLenBRX2NuazE4U0xKVWRzLUtndG41cGhHcC1sV05ORHNCZS1DUEtoTmhpWlloWUdJcm5yRWlqWmJGaHlXWjNkdHU5dEFqYTdjUi1vdlQxWUVTcnhleWZFOFIxaTJlNmpucWZCTnAwMmhXUy1nWXNOeXZibTRFMWhwaFlB?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-07T22:45:31.000Z"
+    },
+    {
+      "title": "New Research Shows that Younger Adults Lean on AI for Health Advice",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOGh0R3k2WGZnR2QzZzJDbVdWRms5ZVdNSGZlOGFLbmgtZXpiekJzZ2lOVzJTZG5JT3RHQVQwcElNTXJ5U2hHOEZ3NzlfN1doUHlyUlhlZWNWVExaTEd6NXpqRDd5SkJkaFZvRlNBdnUtWmd3MWVFR2pKbFROYU83ZDRnX1FVUEtoc1FLM3E2Yk13SGJQS2lDMTFjNFp6bkI3N0E?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-07T21:45:31.000Z"
+    },
+    {
+      "title": "Ashish Atreja Coverage",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA2S21yOG5rUzlLcjFHcGtUT2lELVhBM3JfelBYc2lsVEMxWDdxOGFVeFNFOWR0UExGZlcxRW9IYVNuMks0REZCYk1qQjZOOE1TUmFVNQ?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-07T12:58:44.000Z"
+    },
+    {
+      "title": "actuaries Coverage",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tcHE4V21uNzB4algzV3VrMFdhU3RYVjNQWm04bjJMMFEtTGplNnoyd3BJMFBhaUkxTjg0Qk1MMENzZWlnZUtJcERDUS1CWWc?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-07T12:58:42.000Z"
+    },
+    {
+      "title": "Healthcare Startup Develops Autonomous Care Delivery Tool for Physician Practices",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbzlDMjE2S05keG0zVjE5eHd1R2w0Sm5qeHlZVkRsNHlvREtZSl9QTmRlczh0WFJxMWRnaGdCMWZUREkyaWFMc3JYQUVGeEtWUjFjbkltS0tjM3N3T2Z5X1pjZWg4YzdmeFFuZGVDcGhRVkZqb2xVU1J4TFVCVHVlOTRsbTBNU2ViOUdBTHl3N1pnbTB0NVlqeFBQREthQWhPc2trc3VtTmozcnFDVjhIT3plUVk?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-07T12:30:31.000Z"
+    },
+    {
+      "title": "The AI Era Calls for New Leadership Competencies",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZWZYLVlSUE9tWDVvYkxadS1QMDU1aVRtOEFESWU3X0NJQ2F6aWRUZ2ZnWTlMNF8wMUc2b0NVSlltVEUxQS1EYzRMakxCbDFTSFJuVzgtNzRuYUdoM3Q0VWhpNkR0bUxTTmw5dzdMZno1OGJNSmZfNENUblYxWXoyNEFNcUFjc1JY?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-06T14:49:37.000Z"
+    },
+    {
+      "title": "Dr. Priya E. Mammen",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1HY1RZMXEzeUdLci0tSmJxWmFEOGRYVkxuemJ0WVVJWl9hUXpFWGNYYVlSM0VpWGRZYkt6dkZxYmRYaUVhMUZMTWQ5OXFRdmZw?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-06T14:46:01.000Z"
+    },
+    {
+      "title": "Blackbird Health Raises $32M to Advance Pediatric Mental Health Support",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ3YwZzBUN0pZelNHbmZIdWNMZjhKSW1aRVFyZmtXR2kxMXpwMFM4eUsteU9RSHNsdTNqZGpTaERkaHlmSmt2UnJ3Z0loNmlOT3NldnQzUXJIT1d1bktuTlBqcTlXenh5YzdqNkR6Vk9NQWxtMzQ1Nl9OTGpuT29oeXJxekZmV0lfVVR4bkhUbmFqOXVHTVlXazdwTXlfWVM5VGJPYkZB?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-04T16:25:33.000Z"
+    },
+    {
+      "title": "Unlocking Patient Insights With Predictive AI",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNU3hfSFItWmlIbXZXMVBSRFZJR0FxYThDdTFtQnluNEt5ZDRpS0xrSTQ0NTlqXzNzV1RzOGtieGRUbm85c3YxZ01zRHRtYm1pSUdLNFNQOEJDLUhVZF9VNzRkME41OFdRTm56Zk1fdjIteVhfbFdBWTFNdlFsUzA0UExfRTc?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-04T12:56:28.000Z"
+    },
+    {
+      "title": "The Links Between Menopause and Declining Oral Health",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ0FuLWpyY3VUOWstVzZtMXo0ZTg0cnhrV1luMzNhMEd2OVd0cHVyLWxSLXdCTFVxTHB1cXlJTDVFQnBzUzFWWk8tdUtmdkhMWVRabWRHaUIyaXpsdUdvQmt6TC1JdEcyVjdEMmRJTDJROXlvV1Y0bXc3S1hJdDM0YnA0ZV85NkJkcmJqdXVUOA?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-04T12:33:20.000Z"
+    },
+    {
+      "title": "Providers Need a Tool to Better Project Operational Costs Through Multiple Data Sources",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdEZ2ZHgtNXJqdHFxQ2hkS3RvOUYxVWx3M3d5YjdTOEMwX25pdmlldkJaR2NDTGJNM0puYVVyMExxQXVHVmdZUUVOMnVWT3FMZlRQNnNJRU9rVXFOY0NwaHNWY0FnTVg3S0NQZjFrVlI2SGZpdHVKVHdQaExwdkotdlJra3ZZYW11LVBTNE9Bc3U2Tm1tR0d1b3ZvR1Y0ZHZ4RmFMTE1hMWFSZUtZbllUVF9mQmFJWFBBbUJrUg?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-03T12:46:43.000Z"
+    },
+    {
+      "title": "Why a Mother on Medicaid Takes Her Kids to the ER Just for Tylenol",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOamxmZVF3S3o4bTA4VHBSOW03WGZBQTM4MEo5QXhyb3FRUUxOaXMzTGc5dEprX3pfMWdDTzJBNXg3OUI3T2dveUFacFVmMUFhS1FVN0lqZVVEX3AyUUJsVWZwT3RBMzktR3pmT3hqRnNqNXJDYWd2YVlNay04U3hLc05wQ2JKSElaREtYQlN3S3BqeVN0Y3RvTTcwdnR0dUtm?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-02T14:26:01.000Z"
+    },
+    {
+      "title": "Virtual Care Provider Focuses on Small to Medium-Sized Businesses to Improve Navigation, Utilization",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcWpnZXU5YmpndGZfM3JsTUNtdGJhN29JWE03WG9hYnFqQk9aM2pDT3hxZmlRc0NMRE9TV0x1b2JSeTFLckIyWkZnbHJyT0xZMngyLTNXVVhSVVpBR2lEUFpyeFg0ZEhDN0VlcVgwRHFKTURkazlFbUQzR3dSNnh5VjRmV24ycGNiWUhGckpDQjlkclZ0aDFIRHp0NVBJQ2pNRDJTa21rUlQ2LTIxMUpzeFBNNmJ5dG9NT0hHamFqMll2di04dmhDek5kYUs?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-02T12:31:01.000Z"
+    },
+    {
+      "title": "MedCity FemFwd: What the Midterm Results Mean for Women’s Health",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdmlvdllNSDhueVRwN0x6LVdJWjFFTC04REhyY2tiQmw2VVRwMzJtb1ZvZmYtNzFFT3l6dUw5bVNSN1ByYzV6czlZM0Y4T3hiVzRtQkJNVjZYd1NBYTVnOHI5aU0zVlJfS2ktRGpKZUh5aEtuTURkYUJFMzR5clpZS0hRODhNcVpUeERXZDZtTmNqTWRyVE5mQk5BZw?oc=5",
+      "source": "MedCity News",
+      "date": "2026-12-01T23:35:57.000Z"
+    },
+    {
+      "title": "Health Systems Are Facing Legal Challenges In Training AI Models",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdzUxT3ZzMm1ualJyLU12T3dIenVBNEtPN0wxdVBPQ0VBZHRSeDd1MXI5RHVaeTdnOFM5eWJ6Zmx0YnJWRjc3bHFaaXI0aFdlTjhvdkthbmpRU1laSG9mR2FGRzFSbVJNSVRvM3ItOF9fdzU1LW84RXIza05rYjZyN0hDeldLR05Na3hhX1dlMGdpOVRvR0RianhuYWZrQQ?oc=5",
+      "source": "MedCity News",
+      "date": "2026-11-30T14:05:56.000Z"
+    }
+  ]
+}
