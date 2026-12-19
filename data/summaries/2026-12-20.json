@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-19T23:47:03.397Z",
+  "mode": "ai",
+  "model": "claude-haiku-4-5",
+  "newCount": 8,
+  "sources": {
+    "STAT News": 1,
+    "Healthcare IT News": 4,
+    "MobiHealthNews": 3
+  },
+  "summary": "Australia's aged care sector is moving toward standardized health data exchange as FHIR implementation expands across Queensland and Victoria services, potentially improving care coordination across regions. Meanwhile, healthcare organizations are grappling with governance frameworks to manage AI scaling effectively, underscoring the need for robust oversight as artificial intelligence deployments accelerate across clinical and administrative domains. The digital health financing landscape remains robust, with Antidote Health raising $200 million at a $1.2 billion valuation, while mental health AI applications are expanding into new markets like Hong Kong and telemedicine platforms are positioning themselves to reshape chronic disease management in 2027. Some healthcare leaders are questioning the value proposition of traditional medical education models, with concerns about the cost-benefit of early-stage training, while clinical access challenges like breast ultrasound availability are receiving renewed attention as organizations rethink service delivery models.",
+  "items": [
+    {
+      "title": "Opinion: What do students gain from the first two years of medical school?",
+      "link": "https://www.statnews.com/2026/12/19/stat-letters-to-editor-medical-school-step-1-deramiocel-china-biotech/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-19T12:00:00.000Z"
+    },
+    {
+      "title": "FHIR coming to QLD, Vic aged care services",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQkFYZEhsQ0lzZU1mdDVQdGktVFE3SEx6akNlX3k5NHM5SHQ1aGZjSVk5Y0oycm9DcHdRM0s3bUtzNEViR01RLUNBcjZFTVh5MnNZWk5pQUdLV01MZ09ZcEgySlNibXo3RV92YzlTLVFpZnkyejFKMDgxS0oyRFlzQl9RbW80V3c?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-14T00:59:39.000Z"
+    },
+    {
+      "title": "What's next for mental health AI in Hong Kong?",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdFVMQVhzMnRwa3VPcWhRMzhubE5vLU44eC03T0Q2RDctdW9kS2ZCN0N5T1NtSG9RLW5rUS1CYkwzNkdFWnF5bFpmbDZuU0RWZXNOSV8wbVg5VXFtMEdDM1pxakdNQnlqUkxwZ2d3d2s0bThQaG5SV3hGaXM1VWF2Mnc1SHA?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-14T00:35:37.000Z"
+    },
+    {
+      "title": "Good governance needed when scaling AI projects",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU1RjQldub0xfTXhBd0tPSnUyelM2RWp2b2piS0psUmVIZXg3MTNkVEZLSEdMLUZua2hjUExWR0tNT0I2a3JrZlVJTmNyMTBtZS1nUnhTY2xVRjRIVnN4bGNldGVCbURjT0dHZlhiZlpacFd5MXkzRXdVd1drQUQzVERXM2ZWa3VXbDFJX1JhRQ?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-09T14:14:00.000Z"
+    },
+    {
+      "title": "How telemedicine could reshape chronic care in 2027",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQemZ3RlFhUFRlNWxsekRDb2djOEJzcFFHNTJsWVNtcUlVOG1Fal9tRk93NS1xVEFxbTEtOGpROHNYM2VFeTdGRERlbWxHVjE1OEpnUEdPX1RsWnU0clpudlA1VFNIUUNSUWYtbjNEczRhYUh0U1k1YU9KR01EeXV1S1Z0ckNGOG1kc0lsaTJPRQ?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-08T08:00:00.000Z"
+    },
+    {
+      "title": "Antidote Health secures $200M at $1.2B valuation",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc1RsQ2cyUXpTdlRNa1U1d0ticjJzNkxreGpzZTNISWpIa0ZDNFhfd192TkY0ajczZ2psUlpfV2NrUFN0c2p0OG5JdnNUWE1IYUdtdTZpcHBYYmJXdjhpcklhS0pKdkNxMnByRGRrVzk4YW8ycFJNd3dGTXIxUnI4ckZTYVk?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-07T20:35:21.000Z"
+    },
+    {
+      "title": "Health executives on what stood out in 2026, Part 1",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQmh1TlJfNHJKTkhLZGppbW1rZjNWVC1pYXBuUkpOaXZ1cVJGTWVGRllMVHN6TTZfSjZiMlhSR25tWEZWYllDOHBjcURVOWpiclpHVTFueDdkeEs3SDZyM0JsR2FacU4xZk4yMlY0cTc0bVNIc2JWTzR6OERRdTNYdy15U2lCeTg?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-07T19:08:33.000Z"
+    },
+    {
+      "title": "Breast ultrasound access gets a rethink",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeVJqNS1GVTJfLVF2NjlUX20wYXlRU1ljaVdGRGpMRkV0bnl4RXRFV01NWlA5ckcxSU1neEIyUGpKWjQ1eHhGemFBYXo2aGg5eFZmZzktaWY2bzZYcmpuM2RrMUlrQ3hrTDlMTllQQzAxdmI3T01wOHMxZHV5LTlhMU9R?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-07T08:00:00.000Z"
+    }
+  ]
+}
