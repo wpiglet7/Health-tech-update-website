@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T00:11:12.848Z",
+  "mode": "ai",
+  "model": "claude-haiku-4-5",
+  "newCount": 30,
+  "sources": {
+    "MedCity News": 3,
+    "STAT News": 14,
+    "Healthcare IT News": 7,
+    "MobiHealthNews": 6
+  },
+  "summary": "The FDA's approval of Novo Nordisk's Glemway obesity drug marks a significant competitive development in the weight-loss market, though the combination peptide therapy still trails Eli Lilly's Zepbound in efficacy and may rely on pricing as its primary differentiator. Meanwhile, structural shifts are underway across the healthcare industry: UnitedHealth Group is restructuring its PBM operations amid regulatory scrutiny of vertical integration models, and the FDA is moving to accelerate clinical trials with a new proposed rule and pilot program involving nine companies. On the artificial intelligence front, healthcare organizations are increasingly exploring AI integration into clinical workflows—from hospital companion applications to drug discovery partnerships between Eli Lilly and Edison Scientific—though research suggests current AI agents still struggle with scientific reasoning and require careful implementation within existing systems. Healthcare system consolidation continues to draw scrutiny, with industry observers noting that deal volume alone does not guarantee growth without strategic focus on care improvement and sustainable business models. Geographic and equity challenges persist, particularly in underserved areas like Hawaii where cancer patients face extreme barriers to treatment access and clinical trial participation.",
+  "items": [
+    {
+      "title": "Novo Gets FDA Nod for Obesity Combo Drug, But Its Most Competitive Feature Is Price",
+      "link": "https://medcitynews.com/2026/12/novo-nordisk-obesity-glemway-semaglutide-cagrilintide-cagrisema-glp-1-amylin-nvo/",
+      "source": "MedCity News",
+      "date": "2026-12-18T22:46:46.000Z"
+    },
+    {
+      "title": "STAT+: Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare’s Brian Thompson",
+      "link": "https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-18T22:16:48.000Z"
+    },
+    {
+      "title": "UHG’s PBM Restructure Signals Another Shift From ‘Vertical Integration at Any Cost’",
+      "link": "https://medcitynews.com/2026/12/uhgs-pbm-restructure-signals-another-shift-from-vertical-integration-at-any-cost/",
+      "source": "MedCity News",
+      "date": "2026-12-18T21:45:41.000Z"
+    },
+    {
+      "title": "AMA seeks common foundations for state health AI sandboxes",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQVIzWGd2VGpQTnJCRTlXek14R20yNlNoSWo2SFR0d0tTWnJFY1RyMktiU2d3ZzdDbHV6ZmlIZDM1dVhmUjN3aFNuNm9ISC0yTGtBeHdMcGVrdlFCMlpJcFJsLThsQk9IbkV6SjVKQjRGbVVHaHI0RGZBZGRDNVhSM3ZCdzMyUzVmRllGVEw3cnNtS3p2REc0?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-18T21:36:20.000Z"
+    },
+    {
+      "title": "Hims & Hers Health adds gummy and oral spray for erectile dysfunction",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNDktWkNKTjJFR1E5WXQxd0c4aWdmRFlHZldpMUF3d1ZXb3RtTk15ZzlkbnFsSHQzUnc3NkRZLUpmMExlZXpYejdveVgwbW1QQ1c1QjFVMndNSHFwQ2lJeHNkallGamN1MjFNOGQycC10QlM5VHpVcUZHenpUd0J3Mlk3aXZyYVBVemU3bzF1MDU5UEhUcmE1eTBPR1c2X1RC?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-18T21:22:33.000Z"
+    },
+    {
+      "title": "Healthcare's climate impact",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdHpHYkJEQ1VDbVZPU21DSWx0ZEVEYThJLVNtV2hmTG1jbG1OOXZ3TWFESWgyenhzdkxGU3FUTjkwcGZpYzhVUUNtUVdqMjhva0JNVUJ6b1JranR4dFpMMmlQbkRLanR4U2U4SkVxbFJnMm9kQzM4Sm1EZXZKdEkyWXFzYmdUNWYw?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-18T20:22:06.000Z"
+    },
+    {
+      "title": "Top hospitals on when to keep or cut tech investments",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDctZUdyMGY0QTlESEZ6eFdheEhQUUJjb0EzMGYwcUFHaDh4ZXk3bE1YMWJOUlJjYVEtSndwR0RmenZOeEluMklrenRtVTJ3TTZlbldtQ3hsQ1dXS0RsUWpCSlNEUTJXZzNnbDZFMGpiSmM1Q3lDWTUtbi1BRFlsR1pzWHlMalRHa1cxWDhR?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-18T19:43:15.000Z"
+    },
+    {
+      "title": "Edison Scientific, Eli Lilly partner to develop AI agents for drug discovery",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWDk0dUFKRzF5UUVJdF96REpYSzlJRmJjNExIOWU5aGVjVGlpMVpQRWhkYVhTR1liTlBfVGxPeEs3aWxJWkFjcmdmZzRKbkQwZC00WHVCNzNQaEZNdUprbkkxTVZzWnNDSkJSRlBLS2tSNGFnUXk2eFdFQldGdVBvazBfWG9tYm82eGpyZTRRNzZBb2NGbThwYlI3QzBTXzZDamppYk9CTQ?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-18T17:38:06.000Z"
+    },
+    {
+      "title": "STAT+: FDA proposes rule to speed up clinical trials, names participants in pilot program",
+      "link": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-18T17:21:39.000Z"
+    },
+    {
+      "title": "STAT+: Claude ‘conjectures’ some very weird biology",
+      "link": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-18T15:58:05.000Z"
+    },
+    {
+      "title": "HIMSSCast: Making healthcare technology more human",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa1hveWNzT2VRNjVPY2kxNEVySXFSRDZ2SzRtQ1RuTDl4bXg5a3ZRRXhKcm9rcFF0VGNzTTZWaUtneV9TaHpQbmJPTXhFdmxRNjdUZndnakxBM19oaW5UT251Q2M2OGpCNTVVZk1IUmlxR185Z2x3TjJKMktxYXlfZWFFYXFKRE5UeTB1RmVTakg?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-18T15:49:47.000Z"
+    },
+    {
+      "title": "Get experts’ recommendations for deploying healthcare AI",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTWkxeDRpSVpIcHJRRThDRmp2X1QwbS02dXpkaVNXSmpyTkhzSEpZMFNmLUhDVzVDZFFZRXhQbnQ4MFFwZ09IMlVGMVJOendZdmNSbHl3NWo0TTlYUWtQeDZGUjJZNG8zaDc3Q2lWVWo2VWdpVkFuZzNVUUdRckdSSHg1a21XUTVuR3A2WFVLWkpoTFdGNGVLeg?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-18T15:45:46.000Z"
+    },
+    {
+      "title": "CDC director announces some laid-off employees are returning to agency",
+      "link": "https://www.statnews.com/2026/12/18/cdc-employees-reinstated-court-battle-government-layoffs/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-18T15:27:03.000Z"
+    },
+    {
+      "title": "STAT+: Up and down the ladder: The latest comings and goings",
+      "link": "https://www.statnews.com/pharmalot/2026/12/18/pharma-biotech-jobs-up-down-ladder/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-18T15:14:15.000Z"
+    },
+    {
+      "title": "Asan Medical Center explores AI as 'hospital companion'",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOelRLNWozZ2VXLWVQNndsSm1NQ2prX1Z0R1prcHJvZE1EUDNXQkFiV0VrMDQwREN0b0tIbVZDWGkwWFdSYVplUXliZFdiUDlWd2tHU0ljX29aUF9wOEppdTA1OVVRRDJ3UXE1U2wtTWFYZ1d4QUlnVWN1RVdwX2JTZGN2NmM5VTRNY2tmVGNEZnF2TUotbkdz?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-18T15:10:02.000Z"
+    },
+    {
+      "title": "What to expect in biotech in 2027",
+      "link": "https://www.statnews.com/2026/12/18/readout-loud-podcast-biotech-2027-mrna-cancer-vaccine-grail-blood-test/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-18T14:56:13.000Z"
+    },
+    {
+      "title": "STAT+: Pharmalittle: We’re reading about Novo’s new obesity pill, 340B program changes, and more",
+      "link": "https://www.statnews.com/pharmalot/2026/12/18/novo-new-obesity-pill-approved-340b-program-changes/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-18T14:47:41.000Z"
+    },
+    {
+      "title": "Why More Deals Do Not Guarantee Health System Growth",
+      "link": "https://medcitynews.com/2026/12/why-more-deals-do-not-guarantee-health-system-growth/",
+      "source": "MedCity News",
+      "date": "2026-12-18T14:30:00.000Z"
+    },
+    {
+      "title": "AI should sit 'silently' within EMR workflows",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYjZiSTdYQi05SkozM19BYU1yQkNmN2FWV0doZjF1VG1lRkxOcnBaOXRMTXlObkhqbDd5WWNpTlk0T0JkSUNlZ0ZfUUh6R3hRb3pLSmEtQUFfeEkwdEpvM1hQc3BKTjFsai1lTDJkQ0JLQUlnWDhrcmlyd2RDbWU5WjJ3cVdnM3dwdklsdFR4dC0?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-18T14:28:00.000Z"
+    },
+    {
+      "title": "JAMA expresses concern over ‘Havana syndrome’ investigations",
+      "link": "https://www.statnews.com/2026/12/18/health-news-the-strange-biological-conjectures-made-by-anthropics-ai/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-18T13:00:55.000Z"
+    },
+    {
+      "title": "Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better",
+      "link": "https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-18T09:30:00.000Z"
+    },
+    {
+      "title": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this",
+      "link": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-18T09:30:00.000Z"
+    },
+    {
+      "title": "STAT+: Experiments show AI agents currently lack the ability to reason about science",
+      "link": "https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-18T09:30:00.000Z"
+    },
+    {
+      "title": "‘We have to fly off island for radiation and chemotherapy’",
+      "link": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-18T09:30:00.000Z"
+    },
+    {
+      "title": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options",
+      "link": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-18T09:30:00.000Z"
+    },
+    {
+      "title": "How influencers twisted the ‘sunscreen paradox’ into a false cancer scare",
+      "link": "https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-18T09:30:00.000Z"
+    },
+    {
+      "title": "National University Hospital opens health tech sandbox",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOek1yUGdPVXVCM01TYWJXVXU1ejM1NUZubGlaY04yVUNMOG01WTlibk9xM28yTkZtQ1pQM3lSMkJNUTVaT2NZa3psNTdHMW5qd0FLWkFndUE2VGUwMVJaNk9sYWxFVDJ3SDB6cmdlMFNVem1ybUhuZXJUWWdIR3FlUDdqelU5SkozWEdtV2JJdGlTT2kybm5sRXN4RjhSUQ?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-18T08:22:11.000Z"
+    },
+    {
+      "title": "Consumer",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1VWthVTBBcE9WSUd1Y3pqRVhrTzJwcjBxXzJEZktHR1dLT0FiRXhKakRmRVZLRURqeXI1QTlVLVdyZy1BX2tEZkxJZ1o4bXVSQTRRQmtrT2NnSEp1SnhCSW1QTnhWZWxvaUtJZHRiUQ?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-17T15:03:27.000Z"
+    },
+    {
+      "title": "WellSpan launches institute to test emerging healthcare technology",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZTZqRU5iQm5WVm1fS1EyV3FMRXdXT3pfWDhSWG1HWFBUeDVueEtjWnlDY0EzLVNZRU9PeVp2TEJfVTJCS29mNEpKejlvcWRUdnpJZXUzZGEyazNtaW1iUzRWSk9rTy1LTVhxZWdWOERLQmNvNGR3SmoxcGxVbE1MNzd5MGlOdGRMRlI4WmNnYVNYN0RUNURMNm9fQUVuOG9l?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-08T18:52:27.000Z"
+    },
+    {
+      "title": "Providers and payers face an AI divide",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xUE9nZUVoV0ctajBQMFhVMWhqclhkT1U3SmtYbHBaSXgwUmhnV1o0R1BMb1htUXBQb3VWVGNHUFBpdWN4dG95RXViWUdzV0dyUzZwd3FVb1BOaDlqR0lTZm5vS1NyQ2k1NENzU0tNNHB6eW8zUWhGRW94SEhJcWM?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-08T14:00:00.000Z"
+    }
+  ]
+}

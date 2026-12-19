@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:18:57.783Z",
+  "generatedAt": "2026-12-19T00:11:08.838Z",
   "sources": [
     {
       "id": "stat",
@@ -24,6 +24,222 @@
   ],
   "count": 120,
   "items": [
+    {
+      "title": "Novo Gets FDA Nod for Obesity Combo Drug, But Its Most Competitive Feature Is Price",
+      "link": "https://medcitynews.com/2026/12/novo-nordisk-obesity-glemway-semaglutide-cagrilintide-cagrisema-glp-1-amylin-nvo/",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-18T22:46:46.000Z",
+      "snippet": "Novo’s Glemway is a next-generation obesity drug comprised of two peptides. While the greater weight reduction achieved by this combination was sufficient to secure FDA approval, Glemway still fell short of Eli Lilly’s Zepbound in a head-to…"
+    },
+    {
+      "title": "STAT+: Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare’s Brian Thompson",
+      "link": "https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/?utm_campaign=rss",
+      "source": "STAT News",
+      "sourceId": "stat",
+      "date": "2026-12-18T22:16:48.000Z",
+      "snippet": "Luigi Mangione was sentenced to more than 35 years in prison for killing UnitedHealthcare CEO Brian Thompson."
+    },
+    {
+      "title": "UHG’s PBM Restructure Signals Another Shift From ‘Vertical Integration at Any Cost’",
+      "link": "https://medcitynews.com/2026/12/uhgs-pbm-restructure-signals-another-shift-from-vertical-integration-at-any-cost/",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-18T21:45:41.000Z",
+      "snippet": "UnitedHealth Group’s PBM restructuring reflects a broader shift away from traditional vertical integration amid regulatory pressure. The post UHG’s PBM Restructure Signals Another Shift From ‘Vertical Integration at Any Cost’ appeared first…"
+    },
+    {
+      "title": "AMA seeks common foundations for state health AI sandboxes",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQVIzWGd2VGpQTnJCRTlXek14R20yNlNoSWo2SFR0d0tTWnJFY1RyMktiU2d3ZzdDbHV6ZmlIZDM1dVhmUjN3aFNuNm9ISC0yTGtBeHdMcGVrdlFCMlpJcFJsLThsQk9IbkV6SjVKQjRGbVVHaHI0RGZBZGRDNVhSM3ZCdzMyUzVmRllGVEw3cnNtS3p2REc0?oc=5",
+      "source": "Healthcare IT News",
+      "sourceId": "hitn",
+      "date": "2026-12-18T21:36:20.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "Hims & Hers Health adds gummy and oral spray for erectile dysfunction",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNDktWkNKTjJFR1E5WXQxd0c4aWdmRFlHZldpMUF3d1ZXb3RtTk15ZzlkbnFsSHQzUnc3NkRZLUpmMExlZXpYejdveVgwbW1QQ1c1QjFVMndNSHFwQ2lJeHNkallGamN1MjFNOGQycC10QlM5VHpVcUZHenpUd0J3Mlk3aXZyYVBVemU3bzF1MDU5UEhUcmE1eTBPR1c2X1RC?oc=5",
+      "source": "MobiHealthNews",
+      "sourceId": "mobi",
+      "date": "2026-12-18T21:22:33.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "Healthcare's climate impact",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdHpHYkJEQ1VDbVZPU21DSWx0ZEVEYThJLVNtV2hmTG1jbG1OOXZ3TWFESWgyenhzdkxGU3FUTjkwcGZpYzhVUUNtUVdqMjhva0JNVUJ6b1JranR4dFpMMmlQbkRLanR4U2U4SkVxbFJnMm9kQzM4Sm1EZXZKdEkyWXFzYmdUNWYw?oc=5",
+      "source": "MobiHealthNews",
+      "sourceId": "mobi",
+      "date": "2026-12-18T20:22:06.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "Top hospitals on when to keep or cut tech investments",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDctZUdyMGY0QTlESEZ6eFdheEhQUUJjb0EzMGYwcUFHaDh4ZXk3bE1YMWJOUlJjYVEtSndwR0RmenZOeEluMklrenRtVTJ3TTZlbldtQ3hsQ1dXS0RsUWpCSlNEUTJXZzNnbDZFMGpiSmM1Q3lDWTUtbi1BRFlsR1pzWHlMalRHa1cxWDhR?oc=5",
+      "source": "Healthcare IT News",
+      "sourceId": "hitn",
+      "date": "2026-12-18T19:43:15.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "Edison Scientific, Eli Lilly partner to develop AI agents for drug discovery",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWDk0dUFKRzF5UUVJdF96REpYSzlJRmJjNExIOWU5aGVjVGlpMVpQRWhkYVhTR1liTlBfVGxPeEs3aWxJWkFjcmdmZzRKbkQwZC00WHVCNzNQaEZNdUprbkkxTVZzWnNDSkJSRlBLS2tSNGFnUXk2eFdFQldGdVBvazBfWG9tYm82eGpyZTRRNzZBb2NGbThwYlI3QzBTXzZDamppYk9CTQ?oc=5",
+      "source": "MobiHealthNews",
+      "sourceId": "mobi",
+      "date": "2026-12-18T17:38:06.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "STAT+: FDA proposes rule to speed up clinical trials, names participants in pilot program",
+      "link": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/?utm_campaign=rss",
+      "source": "STAT News",
+      "sourceId": "stat",
+      "date": "2026-12-18T17:21:39.000Z",
+      "snippet": "FDA officials announced a proposed rule on Friday to speed up clinical trials and named nine companies that will participate in a related pilot program."
+    },
+    {
+      "title": "STAT+: Claude ‘conjectures’ some very weird biology",
+      "link": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss",
+      "source": "STAT News",
+      "sourceId": "stat",
+      "date": "2026-12-18T15:58:05.000Z",
+      "snippet": "Anthropic released a batch of potential discoveries made with its AI model Claude — and the results are, well, weird."
+    },
+    {
+      "title": "HIMSSCast: Making healthcare technology more human",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOa1hveWNzT2VRNjVPY2kxNEVySXFSRDZ2SzRtQ1RuTDl4bXg5a3ZRRXhKcm9rcFF0VGNzTTZWaUtneV9TaHpQbmJPTXhFdmxRNjdUZndnakxBM19oaW5UT251Q2M2OGpCNTVVZk1IUmlxR185Z2x3TjJKMktxYXlfZWFFYXFKRE5UeTB1RmVTakg?oc=5",
+      "source": "Healthcare IT News",
+      "sourceId": "hitn",
+      "date": "2026-12-18T15:49:47.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "Get experts’ recommendations for deploying healthcare AI",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTWkxeDRpSVpIcHJRRThDRmp2X1QwbS02dXpkaVNXSmpyTkhzSEpZMFNmLUhDVzVDZFFZRXhQbnQ4MFFwZ09IMlVGMVJOendZdmNSbHl3NWo0TTlYUWtQeDZGUjJZNG8zaDc3Q2lWVWo2VWdpVkFuZzNVUUdRckdSSHg1a21XUTVuR3A2WFVLWkpoTFdGNGVLeg?oc=5",
+      "source": "Healthcare IT News",
+      "sourceId": "hitn",
+      "date": "2026-12-18T15:45:46.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "CDC director announces some laid-off employees are returning to agency",
+      "link": "https://www.statnews.com/2026/12/18/cdc-employees-reinstated-court-battle-government-layoffs/?utm_campaign=rss",
+      "source": "STAT News",
+      "sourceId": "stat",
+      "date": "2026-12-18T15:27:03.000Z",
+      "snippet": "The CDC is reinstating about 250 employees who were part of a court battle over federal government layoffs."
+    },
+    {
+      "title": "STAT+: Up and down the ladder: The latest comings and goings",
+      "link": "https://www.statnews.com/pharmalot/2026/12/18/pharma-biotech-jobs-up-down-ladder/?utm_campaign=rss",
+      "source": "STAT News",
+      "sourceId": "stat",
+      "date": "2026-12-18T15:14:15.000Z",
+      "snippet": "From new hires to departures, promotions and transfers, here are the latest comings and goings in the pharmaceutical industry."
+    },
+    {
+      "title": "Asan Medical Center explores AI as 'hospital companion'",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOelRLNWozZ2VXLWVQNndsSm1NQ2prX1Z0R1prcHJvZE1EUDNXQkFiV0VrMDQwREN0b0tIbVZDWGkwWFdSYVplUXliZFdiUDlWd2tHU0ljX29aUF9wOEppdTA1OVVRRDJ3UXE1U2wtTWFYZ1d4QUlnVWN1RVdwX2JTZGN2NmM5VTRNY2tmVGNEZnF2TUotbkdz?oc=5",
+      "source": "MobiHealthNews",
+      "sourceId": "mobi",
+      "date": "2026-12-18T15:10:02.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "What to expect in biotech in 2027",
+      "link": "https://www.statnews.com/2026/12/18/readout-loud-podcast-biotech-2027-mrna-cancer-vaccine-grail-blood-test/?utm_campaign=rss",
+      "source": "STAT News",
+      "sourceId": "stat",
+      "date": "2026-12-18T14:56:13.000Z",
+      "snippet": "What's in store for biotech in 2027? Our hosts give their predictions on this week's episode of the \"Readout LOUD\" podcast."
+    },
+    {
+      "title": "STAT+: Pharmalittle: We’re reading about Novo’s new obesity pill, 340B program changes, and more",
+      "link": "https://www.statnews.com/pharmalot/2026/12/18/novo-new-obesity-pill-approved-340b-program-changes/?utm_campaign=rss",
+      "source": "STAT News",
+      "sourceId": "stat",
+      "date": "2026-12-18T14:47:41.000Z",
+      "snippet": "A next-generation weight loss treatment from Novo Nordisk received U.S. approval, giving the company a chance to regain its footing in the obesity market"
+    },
+    {
+      "title": "Why More Deals Do Not Guarantee Health System Growth",
+      "link": "https://medcitynews.com/2026/12/why-more-deals-do-not-guarantee-health-system-growth/",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-18T14:30:00.000Z",
+      "snippet": "A health system should understand where it can improve care and build a sustainable business before deciding what to buy. More transactions alone will not deliver that result. Leaders have to choose where to invest, what to improve and, som…"
+    },
+    {
+      "title": "AI should sit 'silently' within EMR workflows",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYjZiSTdYQi05SkozM19BYU1yQkNmN2FWV0doZjF1VG1lRkxOcnBaOXRMTXlObkhqbDd5WWNpTlk0T0JkSUNlZ0ZfUUh6R3hRb3pLSmEtQUFfeEkwdEpvM1hQc3BKTjFsai1lTDJkQ0JLQUlnWDhrcmlyd2RDbWU5WjJ3cVdnM3dwdklsdFR4dC0?oc=5",
+      "source": "Healthcare IT News",
+      "sourceId": "hitn",
+      "date": "2026-12-18T14:28:00.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "JAMA expresses concern over ‘Havana syndrome’ investigations",
+      "link": "https://www.statnews.com/2026/12/18/health-news-the-strange-biological-conjectures-made-by-anthropics-ai/?utm_campaign=rss",
+      "source": "STAT News",
+      "sourceId": "stat",
+      "date": "2026-12-18T13:00:55.000Z",
+      "snippet": "Following NIH Director Jay Bhattacharya's comments that two agency papers investigating thousands of cases of brain injuries were not to be trusted, JAMA published an expression of concern."
+    },
+    {
+      "title": "Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better",
+      "link": "https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss",
+      "source": "STAT News",
+      "sourceId": "stat",
+      "date": "2026-12-18T09:30:00.000Z",
+      "snippet": "“We still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,” writes Patrick J. Kennedy."
+    },
+    {
+      "title": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this",
+      "link": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss",
+      "source": "STAT News",
+      "sourceId": "stat",
+      "date": "2026-12-18T09:30:00.000Z",
+      "snippet": "Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes."
+    },
+    {
+      "title": "STAT+: Experiments show AI agents currently lack the ability to reason about science",
+      "link": "https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/?utm_campaign=rss",
+      "source": "STAT News",
+      "sourceId": "stat",
+      "date": "2026-12-18T09:30:00.000Z",
+      "snippet": "At an international machine learning conference, researchers underscore that AI agents struggle at understanding science."
+    },
+    {
+      "title": "‘We have to fly off island for radiation and chemotherapy’",
+      "link": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/?utm_campaign=rss",
+      "source": "STAT News",
+      "sourceId": "stat",
+      "date": "2026-12-18T09:30:00.000Z",
+      "snippet": "Distance has always been one of the greatest obstacles for rural cancer patients. For Hawai‘i, the ocean geography takes that to another level. Three patients share their stories."
+    },
+    {
+      "title": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options",
+      "link": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/?utm_campaign=rss",
+      "source": "STAT News",
+      "sourceId": "stat",
+      "date": "2026-12-18T09:30:00.000Z",
+      "snippet": "For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. A new center for early-phase research aims to bring relief."
+    },
+    {
+      "title": "How influencers twisted the ‘sunscreen paradox’ into a false cancer scare",
+      "link": "https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/?utm_campaign=rss",
+      "source": "STAT News",
+      "sourceId": "stat",
+      "date": "2026-12-18T09:30:00.000Z",
+      "snippet": "A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion."
+    },
+    {
+      "title": "National University Hospital opens health tech sandbox",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOek1yUGdPVXVCM01TYWJXVXU1ejM1NUZubGlaY04yVUNMOG01WTlibk9xM28yTkZtQ1pQM3lSMkJNUTVaT2NZa3psNTdHMW5qd0FLWkFndUE2VGUwMVJaNk9sYWxFVDJ3SDB6cmdlMFNVem1ybUhuZXJUWWdIR3FlUDdqelU5SkozWEdtV2JJdGlTT2kybm5sRXN4RjhSUQ?oc=5",
+      "source": "Healthcare IT News",
+      "sourceId": "hitn",
+      "date": "2026-12-18T08:22:11.000Z",
+      "snippet": ""
+    },
     {
       "title": "Smirk Health Raises $12M to Put Individuals at the Center of Health Benefits",
       "link": "https://medcitynews.com/2026/12/smirk-health-raises-12m-to-put-individuals-at-the-center-of-health-benefits/",
@@ -65,7 +281,7 @@
       "snippet": ""
     },
     {
-      "title": "SpotitEarly secures U.S. patent allowance for AI-powered cancer detection",
+      "title": "SpotitEarly secures US patent allowance for AI-powered cancer detection",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOODlkSGdBTXE5MHd2U2VOVnI1YXZDUGsyS3dQM3I2ZW9UYXRTTFNjaHZ5XzBRUkJTQXdoU1czNVA5NnFnX2VyM2dOY0o4anl0RmhEQVpqZlJaQ010TUNFQVhJTWg1RFVweWxlMVZ0R1R1U1V2Q25WczVkTHVEc0Foeng3RUQ2bWlDbGRDbGgxTlcxemN4QTNzNmJnUUpjQzF5NEY3aEd3?oc=5",
       "source": "MobiHealthNews",
       "sourceId": "mobi",
@@ -89,7 +305,7 @@
       "snippet": ""
     },
     {
-      "title": "VA migrates data intelligence platform to Oracle cloud",
+      "title": "VA migrates data intelligence platform to Oracle Cloud",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWDZvcUVtOWRZZDJoVnRLX3p3dVZ2U1p0eFZDcDRfS1Zoa084bUxVZmJtTGRFVG9sa0x1dUJRc3gtOHI4X3RVVmM2S2h3cTczT0hRUEpKQXN5MV80cjFPWGJmYlk4bndHdzh0QkM1aUxEV1ZRNXdyYVpkR084dG1sLVdxdTFzYmdyVktfSkwzX1FUNzQ?oc=5",
       "source": "Healthcare IT News",
       "sourceId": "hitn",
@@ -105,11 +321,11 @@
       "snippet": ""
     },
     {
-      "title": "Executives share their biggest fears about AI in healthcare, part 2",
+      "title": "Executives share their biggest fears about AI in healthcare, Part 2",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN3dVSHYwWTQ0eGVaYm54dVZRRkZIU29EWkFfN2FhVFdfOHRfclMzMXZqTEltelMzdUFfM2Vxend4YlZjdlJfS21nTENjZkxsWUJabm1FNTY2dTVuQTZEc0hzMnRMMG1nUlJIX05VWUlkNjNWZUkxdG80YnlHY21pOVRPSjNWdHBMLVM0aFpzUXBkMHd0LTU1a1lTV0hVRGJz?oc=5",
       "source": "MobiHealthNews",
       "sourceId": "mobi",
-      "date": "2026-12-17T18:45:53.000Z",
+      "date": "2026-12-17T17:29:11.000Z",
       "snippet": ""
     },
     {
@@ -141,7 +357,15 @@
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb3V0WDBGbHV2M29GU3h6NThxYUxJRkZhNEVJb29scXhkbjJTUURsSHhIVWJCU2NpZXBBYlRfcHNublMxX1VCX1dwazdXWmFPdHU4OTB6RlpJTmRuTjJhWVdUbWZxNzBSanhoR2h5aDB4dXdxVElfZ0FqTmFLUVJTdVQzbHlyQm9KNmhRUQ?oc=5",
       "source": "MobiHealthNews",
       "sourceId": "mobi",
-      "date": "2026-12-17T15:05:49.000Z",
+      "date": "2026-12-17T15:06:39.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "Consumer",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1VWthVTBBcE9WSUd1Y3pqRVhrTzJwcjBxXzJEZktHR1dLT0FiRXhKakRmRVZLRURqeXI1QTlVLVdyZy1BX2tEZkxJZ1o4bXVSQTRRQmtrT2NnSEp1SnhCSW1QTnhWZWxvaUtJZHRiUQ?oc=5",
+      "source": "MobiHealthNews",
+      "sourceId": "mobi",
+      "date": "2026-12-17T15:03:27.000Z",
       "snippet": ""
     },
     {
@@ -185,22 +409,6 @@
       "snippet": ""
     },
     {
-      "title": "STAT+: Epic’s lobbying over AI laws in its home state",
-      "link": "https://www.statnews.com/2026/12/17/epics-lobbying-over-ai-laws-health-tech/?utm_campaign=rss",
-      "source": "STAT News",
-      "sourceId": "stat",
-      "date": "2026-12-17T13:59:57.000Z",
-      "snippet": "In this edition of STAT Health Tech: Epic's lobbying in its home state, a closer look at an AI heart analysis tool, and a dispatch from NeurIPS."
-    },
-    {
-      "title": "When is Tamiflu actually effective? New research puts antiviral to test",
-      "link": "https://www.statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital/?utm_campaign=rss",
-      "source": "STAT News",
-      "sourceId": "stat",
-      "date": "2026-12-17T13:22:36.000Z",
-      "snippet": "Tamiflu helps early in flu infection but it isn’t useful once people are hospitalized, a study conducted across 18 countries finds."
-    },
-    {
       "title": "Beyond Efficiency: Rethinking the Role of the Care Team",
       "link": "https://medcitynews.com/2026/12/beyond-efficiency-rethinking-the-role-of-the-care-team/",
       "source": "MedCity News",
@@ -215,78 +423,6 @@
       "sourceId": "medcity",
       "date": "2026-12-17T12:30:00.000Z",
       "snippet": "[Sponsored] Greenway Health CEO Richard Atkin said his business developed an AI-powered EHR called Novare that can serve as a catalyst to transform ambulatory care. The post A Catalyst to Transform Ambulatory Care appeared first on MedCity…"
-    },
-    {
-      "title": "Happy Hearts",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uc0x4UFBnc0VWclBMOWNNTFVVYlVCcHlrajdrdUlLMkQwNzVlWlZEVWNwRVZyYWtxOHI5TUYxX01zYU1Lc2laRGRDNml3a2RueVRoTV9lczhHLWs?oc=5",
-      "source": "MobiHealthNews",
-      "sourceId": "mobi",
-      "date": "2026-12-17T11:48:00.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "STAT+: mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
-      "link": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/?utm_campaign=rss",
-      "source": "STAT News",
-      "sourceId": "stat",
-      "date": "2026-12-17T11:45:00.000Z",
-      "snippet": "Merck and Moderna said the mRNA cancer vaccine that posted strong Phase 3 results in melanoma has also shown preliminary efficacy against a form of bladder cancer."
-    },
-    {
-      "title": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?",
-      "link": "https://www.statnews.com/2026/12/17/family-medicine-medical-school-lifestyle-specialty-primary-care-shortage/?utm_campaign=rss",
-      "source": "STAT News",
-      "sourceId": "stat",
-      "date": "2026-12-17T09:30:00.000Z",
-      "snippet": "When it comes to family medicine, “medical schools have a messaging problem.”"
-    },
-    {
-      "title": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness",
-      "link": "https://www.statnews.com/2026/12/17/ms-invisible-disability-broken-leg-story-diagnosis/?utm_campaign=rss",
-      "source": "STAT News",
-      "sourceId": "stat",
-      "date": "2026-12-17T09:30:00.000Z",
-      "snippet": "“Invisible disability has a cost that medical and social systems don't account for,” writes Mariska Breland."
-    },
-    {
-      "title": "STAT+: Truth-squadding or smearing? Experts see a ‘witch hunt’ in AI scientific sleuthing",
-      "link": "https://www.statnews.com/2026/12/17/ai-sleuths-academic-fraud-scientists-push-back-blacklight-metascience-observatory/?utm_campaign=rss",
-      "source": "STAT News",
-      "sourceId": "stat",
-      "date": "2026-12-17T09:30:00.000Z",
-      "snippet": "Using AI tools to identify scientific papers with errors is a needed course correction, some say, but critics lament that innocent researchers are being tarnished."
-    },
-    {
-      "title": "How health insurers built a system that ensures they come out ahead",
-      "link": "https://www.statnews.com/2026/12/17/how-health-insurers-squeeze-employers/?utm_campaign=rss",
-      "source": "STAT News",
-      "sourceId": "stat",
-      "date": "2026-12-17T09:30:00.000Z",
-      "snippet": "A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts."
-    },
-    {
-      "title": "STAT+: In cardiology, AI aims to cut unnecessary invasive procedures. Can it also cut costs?",
-      "link": "https://www.statnews.com/2026/12/17/ai-cardiology-ffrct-coronary-artery-disease-cost-benefit-analysis/?utm_campaign=rss",
-      "source": "STAT News",
-      "sourceId": "stat",
-      "date": "2026-12-17T09:30:00.000Z",
-      "snippet": "An AI tool for coronary artery disease promised to reduce invasive procedures and cut health care costs. What does real-world data reveal?"
-    },
-    {
-      "title": "STAT+: The Worst Biopharma CEO of 2026 lost her job, and for good reason",
-      "link": "https://www.statnews.com/2026/12/17/the-worst-biopharma-ceo-of-2026-plus-runners-up/?utm_campaign=rss",
-      "source": "STAT News",
-      "sourceId": "stat",
-      "date": "2026-12-17T09:30:00.000Z",
-      "snippet": "The Worst Biopharma CEO of 2026? There's a clear winner, STAT's Adam Feuerstein writes, and some clear runners-up, too."
-    },
-    {
-      "title": "STAT+: U.K. proceeds with registry for drug and device makers to report payments made to doctors",
-      "link": "https://www.statnews.com/pharmalot/2026/12/17/uk-proceeds-with-registry-for-drug-and-device-makers-report-payments-doctors/?utm_campaign=rss",
-      "source": "STAT News",
-      "sourceId": "stat",
-      "date": "2026-12-17T09:00:00.000Z",
-      "snippet": "The U.K. government published long-awaited voluntary guidelines that drug and device makers should follow for disclosing payments to doctors and others."
     },
     {
       "title": "Major Victoria health services hit by cyberattacks",
@@ -345,28 +481,12 @@
       "snippet": ""
     },
     {
-      "title": "After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos",
-      "link": "https://www.statnews.com/2026/12/16/medical-journal-pulls-proposal-rename-heds-as-hsd/?utm_campaign=rss",
-      "source": "STAT News",
-      "sourceId": "stat",
-      "date": "2026-12-16T20:00:54.000Z",
-      "snippet": "After outrage from patients and medical providers, a journal will pull down papers that proposed renaming hypermobile Ehlers-Danlos syndrome."
-    },
-    {
       "title": "Hiring won’t solve health systems’ access problems",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeG52OFFVQlhsaGVRSkZRczZId3NUaWx1TXowWkVrSzhqajhnUE9zOGZBTjUxX09QbUpoNFd2T3lMbnNNdDlTX1Z3QzRjVXF3cFNMV2dBX3FxeDhPeXJBUy1HczNJLXdwb1ZKUm5PWTQyM3lmMWc3bWV1b1NXNEgxMnR1VkFRNzZEOV9PNFFUZ0l0cGc?oc=5",
       "source": "Healthcare IT News",
       "sourceId": "hitn",
       "date": "2026-12-16T19:10:15.000Z",
       "snippet": ""
-    },
-    {
-      "title": "STAT+: Were your 2026 health AI predictions right?",
-      "link": "https://www.statnews.com/2026/12/16/were-your-2026-health-ai-predictions-right-ai-prognosis/?utm_campaign=rss",
-      "source": "STAT News",
-      "sourceId": "stat",
-      "date": "2026-12-16T18:26:10.000Z",
-      "snippet": "In this edition of AI Prognosis, Brittany Trang looks back at readers' 2026 health AI predictions to see what they got right, and where they missed."
     },
     {
       "title": "AstraZeneca Enters Rare Obesity Disorders Through $10B Rhythm Pharma Acquisition",
@@ -377,28 +497,12 @@
       "snippet": "Rhythm Pharmaceuticals brings AstraZeneca an FDA-approved peptide drug for several rare obesity disorders as well as a pipeline of assets in various stages of development for rare obesity indications. Revenue from Rhythm’s assets is expecte…"
     },
     {
-      "title": "STAT+: CDC circulates draft plan to halt measles outbreaks and regain elimination status",
-      "link": "https://www.statnews.com/2026/12/16/us-measles-elimination-status-cdc-unveils-action-plan/?utm_campaign=rss",
-      "source": "STAT News",
-      "sourceId": "stat",
-      "date": "2026-12-16T18:20:49.000Z",
-      "snippet": "The CDC plan includes a heavy focus on vaccination to curb the U.S. measles outbreak."
-    },
-    {
       "title": "Four states sue OpenAI, Google, Anthropic and others over AI safety risks",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVAxYThnT1BDVkREaEEtdkVpUzd2Y01kb1Zla2k2Nm12ckNETXVFd2VTQ1hRYmNTc2pkUG95TlQ5UGJXeVY3WWYySmpDelJaMk43bDQzbzdzSl9kZUVWcU9aTVBHS3VGLTdKVXRhQmtxWmE2SWtTVTBmSkw4VmJ5Z21OR3VnbFhRTk83WkVsWHBXNGdTSklYX0otTkJlTEh6dFl6TmxFWmt6dzg?oc=5",
       "source": "MobiHealthNews",
       "sourceId": "mobi",
       "date": "2026-12-16T17:30:18.000Z",
       "snippet": ""
-    },
-    {
-      "title": "STAT+: Lawmakers introduce legislation to block prediction market bets on clinical trials, FDA drug approvals",
-      "link": "https://www.statnews.com/pharmalot/2026/12/16/lawmakers-introduce-bill-aimed-at-blocking-betting-on-clinical-trials-fda-approvals/?utm_campaign=rss",
-      "source": "STAT News",
-      "sourceId": "stat",
-      "date": "2026-12-16T17:07:32.000Z",
-      "snippet": "Rep. Alexandria Ocasio-Cortez is a co-sponsor of legislation that would prohibit prediction markets from allowing bets on clinical trials and regulatory approvals."
     },
     {
       "title": "At Mayo Clinic, nurses shape the future of their own AI",
@@ -446,14 +550,6 @@
       "source": "Healthcare IT News",
       "sourceId": "hitn",
       "date": "2026-12-16T14:15:00.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "Consumer",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5uZ3lQdG1feDNZN1pQTzN4ZUFMam9OWFA5UDY4dU4yMjdqNmEyTmJCV2FseTYtTEdmZnZXa0UwNHVaU1FYLVlqeHMwY1FwLWVBSVk2ZXMweTJMcmFMWUNCUERPN3JFWVFrb1NMejJ6VW1zcHU0U3VpalljNA?oc=5",
-      "source": "MobiHealthNews",
-      "sourceId": "mobi",
-      "date": "2026-12-16T10:28:34.000Z",
       "snippet": ""
     },
     {
@@ -665,14 +761,6 @@
       "snippet": ""
     },
     {
-      "title": "Virtual care is advancing women’s hormonal health",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPclhJUVhVTFRFempvNkZVN2JoTWlpbmdhMG9LTjhkV0QxOGNLNk1ETHhET2Q3OU1rTHhvdkwzcVVobDlsc2NRb05udEZIRERPeWF0dHVLRlJ5dlhheEtLQ1VXWmhMV3pCZmtDLVJkYUZvV1UxSURqLWhiNzEwSWVZSXhQeVlZR2JLdHZRek4wTQ?oc=5",
-      "source": "Healthcare IT News",
-      "sourceId": "hitn",
-      "date": "2026-12-14T14:34:47.000Z",
-      "snippet": ""
-    },
-    {
       "title": "VIPCall gives families updates on older relatives",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUl9VTXhFcjF6RzVlQVgzRFo3d21nbnI2U1B3UlJKYzdZVENTT1RScWhpSXh0UmV2MTFSREx4Zm5hbzF3bWJKSjZQeElBNUdIdTJ4YnludXZaYnltOVVPb2F4SktmbWVCZDFHUkphRndFNG54aUZaR0pCbUdWTk9KdjZQcFZxWFc1VUpZ?oc=5",
       "source": "MobiHealthNews",
@@ -705,14 +793,6 @@
       "snippet": "The DEA’s permanent telehealth prescribing rule is a major win for advocates, although some concerns remain about its implementation and impact on patient access. The post Is This the DEA Rule that Telemedicine Advocates Have Been Waiting F…"
     },
     {
-      "title": "FHIR coming to QLD, Vic aged care services",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQkFYZEhsQ0lzZU1mdDVQdGktVFE3SEx6akNlX3k5NHM5SHQ1aGZjSVk5Y0oycm9DcHdRM0s3bUtzNEViR01RLUNBcjZFTVh5MnNZWk5pQUdLV01MZ09ZcEgySlNibXo3RV92YzlTLVFpZnkyejFKMDgxS0oyRFlzQl9RbW80V3c?oc=5",
-      "source": "Healthcare IT News",
-      "sourceId": "hitn",
-      "date": "2026-12-14T00:59:39.000Z",
-      "snippet": ""
-    },
-    {
       "title": "At ASH, Beam Therapy Builds Case to Become Sickle Cell Disease’s Next Genetic Med",
       "link": "https://medcitynews.com/2026/12/beam-therapeutics-sickle-cell-disease-risto-cel-base-editing-stem-cell-scd-ash/",
       "source": "MedCity News",
@@ -735,30 +815,6 @@
       "sourceId": "medcity",
       "date": "2026-12-13T14:10:15.000Z",
       "snippet": "A program that saves money in one column only to spend more in another is not fiscal reform. And a program that achieves savings by limiting a patient’s ability to obtain medically appropriate care does not advance the broader public-health…"
-    },
-    {
-      "title": "MedCity Pivot: A Conversation about Moral Vision in Healthcare",
-      "link": "https://medcitynews.com/2026/12/medcity-pivot-a-conversation-about-moral-vision-in-healthcare/",
-      "source": "MedCity News",
-      "sourceId": "medcity",
-      "date": "2026-12-13T13:30:00.000Z",
-      "snippet": "What if healthcare’s leaders committed to being more moral in 2027? Dr. Sachin Jain, a physician executive, sure hopes so. He argues for them to reclaim the lost moral mantle in healthcare in his new book. The post MedCity Pivot: A Conversa…"
-    },
-    {
-      "title": "Pinnacle Medicines Takes Its Oral Peptide Push Public in Reverse Merger With Artiva",
-      "link": "https://medcitynews.com/2026/12/pinnacle-medicines-artiva-reverse-merger-oral-peptide-macrocyclic-tslp-asthma-copd-artv/",
-      "source": "MedCity News",
-      "sourceId": "medcity",
-      "date": "2026-12-12T01:11:54.000Z",
-      "snippet": "Along with the merger with Artiva Biosciences, Pinnacle Medicines will raise $190 million in a private placement. The company will apply the capital toward clinical development of its pipeline of internally discovered and developed oral pep…"
-    },
-    {
-      "title": "New HIPAA Rule Makes Data Easily Shareable, But Will it Keep it Safe?",
-      "link": "https://medcitynews.com/2026/12/new-hipaa-rule-makes-data-easily-shareable-but-will-it-keep-it-safe/",
-      "source": "MedCity News",
-      "sourceId": "medcity",
-      "date": "2026-12-11T23:55:50.000Z",
-      "snippet": "The U.S. Department of Health and Human Services announced a new rule last month adjusting HIPAA regulations. Under the new rule, patients will be able to access and share their health information more easily, including with third-party app…"
     },
     {
       "title": "Building a sustainable digital health ecosystem",
@@ -849,14 +905,6 @@
       "snippet": ""
     },
     {
-      "title": "An academic perspective on the hidden risks of hospital AI",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNWhrMGZvRFdIWDB3aWpGTU1Sdkd4S295YlhsVXRrM2FDWkc4VDR1RnFocndMVkdwNWQxdXlMUWJ3cWRfUy1HM29KcmtfbV9iR2Y1ZDN2S09tTTEzZUhpR3F1RmR3aExmRWRpM0JSRDZSQllmZUo4SE44cTRWZndrcHYyb2JxWUNzdFk0?oc=5",
-      "source": "Healthcare IT News",
-      "sourceId": "hitn",
-      "date": "2026-12-10T17:24:28.000Z",
-      "snippet": ""
-    },
-    {
       "title": "Epic teams with Wisconsin DHS to build an EHR for its home state",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVk5ya0N6UHVlelVZZGlwSDhiRFp1djJlbmU0cmI0ZWpHMkpVRFJxMjhxYkoweGQzd052V3RlNThCY05PQWNFSGFkVHBKMlFqYjQ0WlRmLTViaXpLcnNHNHRXT2RFUmZxMXVqY3ZUR0VfWkloTjZWLVotZm1oOTA1cF9uSEZYMDBxVTlxVDIyT0U?oc=5",
       "source": "Healthcare IT News",
@@ -889,19 +937,19 @@
       "snippet": ""
     },
     {
-      "title": "ONC sees ongoing progress on hospital interoperability nationwide",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTjFibEtuV1FwZXJZWFM0RUs5MllLUndjU2RSZzM3SUFYLW4wUGhDX1FKY2hiaXJpVC1feldYX2JNVGNxSGstV3QyS1B0cWJNWEp5VWhxeEpvVTdoekhOYXZGeElpcnJ6VEY5ZWpPZ3U5eFlsX3YwSWdDZ0lHNEN4YTVtc0V4c1c0N0lEelRwUlFYbEk1dnRKVWUwX2FvX04yb1E?oc=5",
-      "source": "Healthcare IT News",
-      "sourceId": "hitn",
-      "date": "2026-12-09T15:30:00.000Z",
-      "snippet": ""
-    },
-    {
       "title": "How a triple-tiered governance structure helps AI scale",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV1RlOU5CWkRKYjZZR0ljdTQ4dy1GRVpZbjJIVlcxd25zMDF2UXFsVUo4c0o4X3ROMDd4bDhSMnVJRWdqOEVsN3pZOE1adjM2MzBJSDBjZGJZUWtxSGNNcEtMTUNBekNYeklNNDFfOEVqZ1p1Z2NiQ0lDRHVwcUlSams1TWpta2J1RGIwTDBMNlhOSGtF?oc=5",
       "source": "MobiHealthNews",
       "sourceId": "mobi",
       "date": "2026-12-09T14:54:46.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "ONC sees ongoing progress on hospital interoperability nationwide",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTjFibEtuV1FwZXJZWFM0RUs5MllLUndjU2RSZzM3SUFYLW4wUGhDX1FKY2hiaXJpVC1feldYX2JNVGNxSGstV3QyS1B0cWJNWEp5VWhxeEpvVTdoekhOYXZGeElpcnJ6VEY5ZWpPZ3U5eFlsX3YwSWdDZ0lHNEN4YTVtc0V4c1c0N0lEelRwUlFYbEk1dnRKVWUwX2FvX04yb1E?oc=5",
+      "source": "Healthcare IT News",
+      "sourceId": "hitn",
+      "date": "2026-12-09T08:00:00.000Z",
       "snippet": ""
     },
     {
@@ -913,6 +961,14 @@
       "snippet": ""
     },
     {
+      "title": "WellSpan launches institute to test emerging healthcare technology",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZTZqRU5iQm5WVm1fS1EyV3FMRXdXT3pfWDhSWG1HWFBUeDVueEtjWnlDY0EzLVNZRU9PeVp2TEJfVTJCS29mNEpKejlvcWRUdnpJZXUzZGEyazNtaW1iUzRWSk9rTy1LTVhxZWdWOERLQmNvNGR3SmoxcGxVbE1MNzd5MGlOdGRMRlI4WmNnYVNYN0RUNURMNm9fQUVuOG9l?oc=5",
+      "source": "MobiHealthNews",
+      "sourceId": "mobi",
+      "date": "2026-12-08T18:52:27.000Z",
+      "snippet": ""
+    },
+    {
       "title": "Collaboration can bridge the payer-provider divide",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbW9Ua3ZvQjZoR1hralBETFpqUFZpQ2dtMnptR0loMDZPZEVjVEJjcVBPT3k3Uzk4TUJzODZZcWU4R2NJeDc1emxWYlB6QW5lUkhZaUZuUGFVaW1zRWZKV2FhMmZBb3lRdVJld2VhSDBOVF9NRW1xV2xWeHM2enUwSUpUTnZDcFowdmlj?oc=5",
       "source": "MobiHealthNews",
@@ -921,67 +977,11 @@
       "snippet": ""
     },
     {
-      "title": "Health executives on what stood out in 2026, Part 1",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQmh1TlJfNHJKTkhLZGppbW1rZjNWVC1pYXBuUkpOaXZ1cVJGTWVGRllMVHN6TTZfSjZiMlhSR25tWEZWYllDOHBjcURVOWpiclpHVTFueDdkeEs3SDZyM0JsR2FacU4xZk4yMlY0cTc0bVNIc2JWTzR6OERRdTNYdy15U2lCeTg?oc=5",
-      "source": "MobiHealthNews",
-      "sourceId": "mobi",
-      "date": "2026-12-07T19:08:33.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "Who should bear liability when clinical AI goes wrong?",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPejJINGlPTmU0OXU1OElLV2hZUi1zSG1QRlpLQzVmQnduRmhKRUFiQ2Z6di1EcmRkcmMzYTYwcHJmZDhOWURDZVJncldCbENJanpqeEVzZWdnZUp3MFktWkNGeHp1c3dZZHc4U2l6cUE4SFlDelg2elpTYWZPQ2ExUlFfT1BBTTdXbE1Od0liME1UcHpULXc?oc=5",
+      "title": "Providers and payers face an AI divide",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xUE9nZUVoV0ctajBQMFhVMWhqclhkT1U3SmtYbHBaSXgwUmhnV1o0R1BMb1htUXBQb3VWVGNHUFBpdWN4dG95RXViWUdzV0dyUzZwd3FVb1BOaDlqR0lTZm5vS1NyQ2k1NENzU0tNNHB6eW8zUWhGRW94SEhJcWM?oc=5",
       "source": "Healthcare IT News",
       "sourceId": "hitn",
-      "date": "2026-12-07T08:00:00.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "Point-of-care automated breast imaging",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWZWdtTXNFVEJEOW5Sd0J4LTFXOWhUZUlmVElIeGw2cDhwWHRVdWgzU0REb3FkblFEU3dsZk9vem93RktXVlhLdTJmdXhIc1d0QjBLMjVITWMtaXpwNTlYVFpQNGhiNlBDQktWdGZhb0VBWlBrNi1iclVxUWw?oc=5",
-      "source": "MobiHealthNews",
-      "sourceId": "mobi",
-      "date": "2026-12-07T08:00:00.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "La Trobe tests AI for rural wound care",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nNFRhUDFUMjRwWldFNU5IZmd1R2xQREpBRk9sTHkyakdTbXV5VGM5UnplNFBHWU9ERDBWQnVRQ2h5TnFKLTMtRkVOdnpfcXgzNDgxTnVMR2RzVHhGbG9wbktqU2YtQlBwTlBDQ1hMdzlWSjVuY0txMzdLTmMxWDA?oc=5",
-      "source": "MobiHealthNews",
-      "sourceId": "mobi",
-      "date": "2026-12-07T01:17:01.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "NHG Polyclinics tests skin cancer AI app",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWlBQZzdlWjkwVlFRbjU4QV82SENycG1mb3JUUjFaRDZaZU4zLXFRN1FrZnN6Z29KV0lkRUl5a3Y3d3gzVVJXMUpFaEh3bXlUUE8wOXRseTd0ekZmZEJIVWp5WnJncTZILUJ1aWh3Z2x0bWVqR1hlLUxOX1B2Z21Zd1VsOWRuQlN6?oc=5",
-      "source": "MobiHealthNews",
-      "sourceId": "mobi",
-      "date": "2026-12-07T01:05:31.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "NUHS to launch world's first 6G healthcare AI centre",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbm0zeU1GYXU0TU5HeWVoZkx0d0xpM0RGZHlqWG12T2FTd3Q3TTlaNkdWTjRHQ2M3THhZMTRERTVJRDFhdjFIWmdaTm53RkpSRmRwMlc4clo0bmhQUDN0NzdSczhxUHJSaHZLeEZaNnNiVEJiaWM2U0UxNTdkTk1uSlJRQmZYWmVDd2djdVd3T09XSkZkLWc?oc=5",
-      "source": "Healthcare IT News",
-      "sourceId": "hitn",
-      "date": "2026-12-06T08:00:00.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "Driving patient, provider satisfaction with AI",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcVJpTU5WU0dEUUpaQWVER2tkQVpONmpVdTdCdUpWU2xXUy02LWN2MXVWYmM0ajJ5M3RobF9zX3Q2dm93VmRhNGhCSnVyS05PSXVHcWl4RGxyOU5xYXdNUUpxdnJHLXc5VEFrYjhlSjF0ZGdpUVB3TXlvQWkwUm9HMENJREx5aV9uV3c?oc=5",
-      "source": "MobiHealthNews",
-      "sourceId": "mobi",
-      "date": "2026-12-04T14:54:14.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "National Cancer Centre Singapore bridges oncology, TCM through shared records",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTnREVmVWMC0xYTE2cS1uOGF4aTFoTUx0dFo1d2lQdXZVak9QQTlMemgxSW9NYzFNTVUwM3B1Vk1FNHlVbjlrZ1dpTlp0VmVpSDFzd0JITTFhU1F2dXMtV2UwSmZSQXgxUm45Vl9Lejk4dXZqb2pNTG5kYVdLa3ZieHVKNUVUQWdmcU90RW4wNXhKZi1rRnpIVzRNMVNqbUNETHgxMnNsdHcxM2VKUnF6aTJQUEhNSEo5SXVz?oc=5",
-      "source": "Healthcare IT News",
-      "sourceId": "hitn",
-      "date": "2026-12-04T09:01:35.000Z",
+      "date": "2026-12-08T14:00:00.000Z",
       "snippet": ""
     }
   ]
