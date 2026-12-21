@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T00:17:03.423Z",
+  "mode": "ai",
+  "model": "claude-haiku-4-5",
+  "newCount": 14,
+  "sources": {
+    "MedCity News": 5,
+    "STAT News": 1,
+    "MobiHealthNews": 8
+  },
+  "summary": "Congress has advanced a significant health care policy package and confirmed several of President Trump's health nominees, signaling movement on major legislative priorities. In the clinical development space, BeOne Medicines reported that its drug Brukinsa demonstrated improved overall survival in mantle cell lymphoma compared to chemotherapy, potentially reshaping treatment standards if approved. On the funding front, health-tech companies are attracting substantial investment—Elucid raised $80 million in Series D financing for its AI-powered cardiovascular imaging platform, while Bean secured $15 million to expand childhood obesity care programs. Beyond traditional health concerns, emerging issues are demanding attention, with kratom and its derivatives driving a new wave of substance dependence that many users don't anticipate when seeking pain relief or energy supplements. The healthcare system is also evolving its screening approaches, though reporting suggests that easier alternatives to colonoscopies like blood tests require careful consideration alongside their traditional counterparts rather than automatic adoption.",
+  "items": [
+    {
+      "title": "Bean Secures $15M to Scale Childhood Obesity Care",
+      "link": "https://medcitynews.com/2026/12/bean-secures-15m-to-scale-childhood-obesity-care/",
+      "source": "MedCity News",
+      "date": "2026-12-20T22:36:31.000Z"
+    },
+    {
+      "title": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
+      "link": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-20T19:56:40.000Z"
+    },
+    {
+      "title": "After ASH Data Reveal, BeOne Looks to Change Standard of Care in Rare Blood Cancer",
+      "link": "https://medcitynews.com/2026/12/beone-medicines-brukinsa-first-line-mcl-btk-inhibitor-ash-onc/",
+      "source": "MedCity News",
+      "date": "2026-12-20T14:58:54.000Z"
+    },
+    {
+      "title": "Preventative Screening Can Save a Life",
+      "link": "https://medcitynews.com/2026/12/preventative-screening-can-save-a-life/",
+      "source": "MedCity News",
+      "date": "2026-12-20T14:47:00.000Z"
+    },
+    {
+      "title": "Kratom is Driving the Next Wave of the Opioid Crisis — and America Isn’t Prepared",
+      "link": "https://medcitynews.com/2026/12/kratom-is-driving-the-next-wave-of-the-opioid-crisis-and-america-isnt-prepared/",
+      "source": "MedCity News",
+      "date": "2026-12-20T14:11:00.000Z"
+    },
+    {
+      "title": "Elucid Raises $80M to Advance AI-powered Imaging Platform for Cardiovascular Disease",
+      "link": "https://medcitynews.com/2026/12/elucid-raises-80m-as-ge-healthcare-and-iag-increase-investments/",
+      "source": "MedCity News",
+      "date": "2026-12-20T14:08:00.000Z"
+    },
+    {
+      "title": "Provider",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TZTVrSF96b3UtMllxekxIVWdxMjc2VXpUYnphUWhmQ3dLUHE5NUlReFk1bGNjRlBpOVVGek9LSnVlWHI0U2hhN3Y1UElYVEtCQXBzV2lNVlV5ZVJnQkRVTXUzYnRQSzZqZHFV?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-17T13:48:30.000Z"
+    },
+    {
+      "title": "Point-of-care automated breast imaging",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWZWdtTXNFVEJEOW5Sd0J4LTFXOWhUZUlmVElIeGw2cDhwWHRVdWgzU0REb3FkblFEU3dsZk9vem93RktXVlhLdTJmdXhIc1d0QjBLMjVITWMtaXpwNTlYVFpQNGhiNlBDQktWdGZhb0VBWlBrNi1iclVxUWw?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-07T08:00:00.000Z"
+    },
+    {
+      "title": "La Trobe tests AI for rural wound care",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nNFRhUDFUMjRwWldFNU5IZmd1R2xQREpBRk9sTHkyakdTbXV5VGM5UnplNFBHWU9ERDBWQnVRQ2h5TnFKLTMtRkVOdnpfcXgzNDgxTnVMR2RzVHhGbG9wbktqU2YtQlBwTlBDQ1hMdzlWSjVuY0txMzdLTmMxWDA?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-07T01:17:01.000Z"
+    },
+    {
+      "title": "NHG Polyclinics tests skin cancer AI app",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWlBQZzdlWjkwVlFRbjU4QV82SENycG1mb3JUUjFaRDZaZU4zLXFRN1FrZnN6Z29KV0lkRUl5a3Y3d3gzVVJXMUpFaEh3bXlUUE8wOXRseTd0ekZmZEJIVWp5WnJncTZILUJ1aWh3Z2x0bWVqR1hlLUxOX1B2Z21Zd1VsOWRuQlN6?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-07T01:05:31.000Z"
+    },
+    {
+      "title": "Home",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBrRDE2WFIxby1uNWVDejBtNG1HZGJFRFI3VUlycU9CUUxZYjFGMVY4dm9BRk1WTGZrd0FCWlZmVk9oZ3FSMk1WM0RVSQ?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2025-07-09T14:18:03.000Z"
+    },
+    {
+      "title": "Mike Miliard",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0teHhOdnNPMkd6YXFqV1lLSi1VWHhWR3J5U013ZlBVanYzVmFJUUtlbVpCbE4xV2lTVlptVGc2alAtWm85MDVDbXVwb1UtRVphUS1icjVCeHNMSzUxc1VV?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2016-10-02T03:25:17.000Z"
+    },
+    {
+      "title": "News",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE84amhfd05LSGVtZ0pkUDh4NVNJeldXbkZ0cHFFODlYNm5ORXZ0Z0EzYTdHVkZZb2g3UC1oSTFlNFotV0wtUDBSNDZzTQ?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2016-01-23T09:09:28.000Z"
+    },
+    {
+      "title": "Home | MobiHealthNews",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1fQ0R1R2xjRHJtRFd1NnpiblJseHBfWFQ3TUtuQ2x2VkZmRkp2Y0xXWHBEcUI3NEQ1NklNSUdwTHU1V1pXN1E?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2016-01-23T09:05:10.000Z"
+    }
+  ]
+}
