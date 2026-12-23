@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T01:08:51.707Z",
+  "mode": "ai",
+  "model": "claude-haiku-4-5",
+  "newCount": 36,
+  "sources": {
+    "MedCity News": 5,
+    "MobiHealthNews": 7,
+    "Healthcare IT News": 7,
+    "STAT News": 17
+  },
+  "summary": "# Health-Tech Digest — December 23, 2026\n\nThe digital health funding landscape remains active despite year-end timing, with Arul Health securing $2 million in pre-seed funding to build AI-powered patient navigation tools, while EverHealth launched FrontOffice+, an AI-integrated EHR designed to help independent practices manage administrative workload—both addressing the operational strain on smaller healthcare providers. On the regulatory front, federal scrutiny of major health-tech players is intensifying, with the HHS Office of Inspector General investigating Epic Systems over alleged information blocking practices, and the FTC forcing U.S. Anesthesia Partners to dissolve exclusive contracts with Texas hospitals, signaling tighter enforcement on competition and data access issues. In pharmaceutical approvals, Gilead received FDA accelerated approval for Zenddmya, a CAR-T cell therapy for multiple myeloma derived from its $7.8 billion Arcellx acquisition, while AbbVie licensed a GLP-1/GIP obesity drug from a Chinese biotech firm, reflecting ongoing competition in high-value therapeutic areas. Public health challenges are also resurfacing: the CDC released a plan to regain measles elimination status but warned that vaccine hesitancy and funding cuts could derail progress, while the Trump administration sued to shut down a supervised drug consumption site in Rhode Island, escalating policy shifts on harm reduction.",
+  "items": [
+    {
+      "title": "Startup Raises $2M To Help Patients Navigate Healthcare with AI",
+      "link": "https://medcitynews.com/2026/12/startup-raises-2m-to-help-patients-navigate-healthcare-with-ai/",
+      "source": "MedCity News",
+      "date": "2026-12-22T23:19:22.000Z"
+    },
+    {
+      "title": "How AI Could Help Independent Medical Practices Streamline Front and Back Office Work",
+      "link": "https://medcitynews.com/2026/12/how-ai-could-help-independent-medical-practices-streamline-front-and-back-office-work/",
+      "source": "MedCity News",
+      "date": "2026-12-22T22:45:19.000Z"
+    },
+    {
+      "title": "HIMSS chapter will explore payer-provider-community connections",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYUwzR19OTk5LVUNrLXRfdEgtc2NJRFdPeVhiRC16dmVlQkRzeUVGczh2WGs2VVhManUzUjhBb0lpQTlJZDZGRWo4Qi1STHd5ZjdGMTBYWDRmZHp4MXdMMDh0U2ktWndTWEdwQWltYlFkSHR2eFhmb2ktempUTUU1WkQ0RUswci1fVnlKcW5aVnVOZ2ZnUHJteUdMN1RqMFdhU3c?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-22T22:44:08.000Z"
+    },
+    {
+      "title": "Gilead Gets FDA Nod for Multiple Myeloma Cell Therapy From $7.8B Arcellx Acquisition",
+      "link": "https://medcitynews.com/2026/12/gilead-sciences-multiple-myeloma-car-t-cell-therapy-fda-approval-anito-cel-zenddmya-bcma-gild/",
+      "source": "MedCity News",
+      "date": "2026-12-22T21:45:21.000Z"
+    },
+    {
+      "title": "Cybersecurity roundup: AdvancedMD, WellSky and Orlando Health deal with attacks",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQURhdmdnRVlYOXNzUjQ1ZExDS0duYUFPZmZVM3BwNWlNWFhIa1JyMEZRS1hQemdBdG1pRlZwZkJxVURtQlJYV2F2aFdPUW1HWHpXa2JnZjhYTmxnbGEyU1NhdjdYWnowcjFiY3AyQkdmMDAxNDdJT1dPTkJWN1lvTG1LTFhrZHlIc09ZemhGYmdMZW8zMkQyMU5XSUE1dzhreWFUdzNFVWJQdUJRLWtv?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-22T21:26:55.000Z"
+    },
+    {
+      "title": "Building member bonds at HIMSS' New York State chapter",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNU1jVTllT0N1WFlVLXltMFJiUmllc0hZTUc2dk5qWnNpdjJ4dVBrakNDbnVKTDE4NTdrd3duRGV2NnhtQmtLSk1GN0c5YVVMTTA4YUlaTlRmeURfY25mT0UtaVZqbkVNUzhMemk0UUF0a2gzVkF0TGFhcF9lTS1rN2FybHBrb054UUIwRW1ucTdFOWs?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-22T20:28:00.000Z"
+    },
+    {
+      "title": "STAT+: FTC forces anesthesia giant backed by Welsh Carson to scale back operations in Texas",
+      "link": "https://www.statnews.com/2026/12/22/ftc-settlement-us-anesthesia-partners-texas-hospitals/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-22T17:36:36.000Z"
+    },
+    {
+      "title": "How telehealth could transform senior care in 2027",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYVQtWEE3SU00SFJKUm1wZ1owMGNIZFNHNHlGRHJPMUkwUmU5NjY4dGdZdGxGQlNzanNDdzE2Y1ItRjZqZTRIbWFNYldhMnl1YUVEYkhaTEJjTGpNRmhXamNoQ202RFYyQ2FmRE5yVW9TZmp5US1mcDJrdVNZWS1HNjM3bGV4LXlWclZHSUJR?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-22T17:13:55.000Z"
+    },
+    {
+      "title": "Q&A: Maverick Ventures on digital health funding in 2027",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONktObDlGVWhiTFBRNUJBZUFTcEpCNU5TcFZYQ3FTVFFuR3ZPMllYTDY3LUZRemZZTkxHeVRiUy1YR0VHaWhrVjRCeUVlQ3dtWWpSeDE4cDZlUFRpMzd2YkJNVTRUQXFOUVY3R2hjaVdHdHRzSG9IZ2RSaUZrNFBxYldyQXV3eVAzOXM4Qg?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-22T17:08:31.000Z"
+    },
+    {
+      "title": "STAT+: CDC releases plan to eliminate measles again — but says it will take years",
+      "link": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-22T17:01:52.000Z"
+    },
+    {
+      "title": "STAT+: Money, access, power: The MEHA summit",
+      "link": "https://www.statnews.com/2026/12/22/meha-summit-rfk-jr-congress-passes-health-bill-dc-diagnosis/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-22T16:14:29.000Z"
+    },
+    {
+      "title": "Healthcare equipment data informs financial decisions",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQakF2ZUF4RHQ5Z19nRlp1bmtpOEp6NXZGMnBWQnZpcEczSW84aGpGUGZfb0dIanRzUEJQRElkd0I3VTE0WkZzN0htWVltMmEyQmEzaEZDckZKRHZfR1lLamlYTU5ndnFIanY0aTE3QWRFaDFocmNRNHJoWl8xNWxVQ3VCSHA4ell6M0FOY3RqRTZoZmtf?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-22T15:59:05.000Z"
+    },
+    {
+      "title": "Supervised drug consumption site in Rhode Island is sued by Justice Department",
+      "link": "https://www.statnews.com/2026/12/22/doj-sues-rhode-island-supervised-consumption-site/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-22T15:52:19.000Z"
+    },
+    {
+      "title": "STAT+: AbbVie licenses obesity drug from Chinese company",
+      "link": "https://www.statnews.com/2026/12/22/biotech-news-abbvie-licenses-obesity-drug-from-chinese-company/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-22T15:46:59.000Z"
+    },
+    {
+      "title": "Deaths caused by infectious diseases are falling, study reports",
+      "link": "https://www.statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-22T15:41:42.000Z"
+    },
+    {
+      "title": "A new framework for patient access to health information and care coordination",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdldZYU9MTndQYXJoRVpmWWRZRVJqTjBpOWRfT0R4Tlg5REJYeUxNV004REQ5WkQ2bzFzak1JWHhtNGtLc0ZNSTNZTVQ4SmM0VGtCamRsY3lxMEtVb3Z0aHpSRFBuQm5KMEVsdGN0VGF3T012UXZjcmhwa2Y4RE51YW82Ykt0SG5xSjhBWlFkM1FsYkNDUUQtT2xrVk5xTUlEbUpaUmhXUjRQaEdwMVBn?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-22T15:00:00.000Z"
+    },
+    {
+      "title": "DataMeds AI eyes $150M acquisition of MD Healthcare",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV3k1OEtCeS1DRnU4R1lGUUlHN2pvazlHb0JiQ1RGT1NUbHIza0lKOXVGcXFuY3dCN3hpZTNKMEhSWWZNUEd5cDRua1h0bjU4OTZQX1BnSU1Lb0NSaGdQNWhUZE1ITmQyRERIdUptWjRNdUl2aE9aS3h4cWVRNGxRd3pqZlhWaTBhLURJ?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-22T14:43:55.000Z"
+    },
+    {
+      "title": "What Regulators Want from Today’s Cell and Gene Therapy Trials: Flexibility, With Evidence",
+      "link": "https://medcitynews.com/2026/12/what-regulators-want-from-todays-cell-and-gene-therapy-trials-flexibility-with-evidence/",
+      "source": "MedCity News",
+      "date": "2026-12-22T14:33:00.000Z"
+    },
+    {
+      "title": "STAT+: HHS watchdog probes Epic over information blocking",
+      "link": "https://www.statnews.com/2026/12/22/hhs-watchdog-probes-epic-over-information-blocking-health-tech/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-22T14:32:11.000Z"
+    },
+    {
+      "title": "Hospital capacity and access always top of mind, says CFO",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLVNQMDlMT0d5bXdhRkZuWjVSb05qR1lQODdqRXBqQ1VndnhIcEM4TnBuT0dDd3ktYjF3Y1FLeDhrdklNUDF3TkxmZHZVck9jT3hNeGVGdE5SbU9yUDktb0tqVkdsaklvanlwX0tjUUFLeFFNS1g0X01VN1Uza1Q1ZTdPelE2TTY1YXQtTTBpRXdlcUJJUGkw?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-22T14:27:00.000Z"
+    },
+    {
+      "title": "STAT+: Pharmalittle: We’re reading about a Gilead CAR-T approval, GSK pausing enrollment in ADC trials, and more",
+      "link": "https://www.statnews.com/pharmalot/2026/12/22/gilead-zenddyma-approved-multiple-myeloma-gsk-pauses-trial-enrollment/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-22T14:06:02.000Z"
+    },
+    {
+      "title": "6 Questions Biotech Leadership Teams Should Address",
+      "link": "https://medcitynews.com/2026/12/6-questions-biotech-leadership-teams-should-address/",
+      "source": "MedCity News",
+      "date": "2026-12-22T12:50:00.000Z"
+    },
+    {
+      "title": "STAT+: FDA approves Gilead’s multiple myeloma cell therapy Zenddmya",
+      "link": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-22T12:20:56.000Z"
+    },
+    {
+      "title": "STAT+: Key Senate Democrat asks for input on how to spend billions to rebuild U.S. public health system",
+      "link": "https://www.statnews.com/2026/12/22/patty-murray-public-comment-public-health-infrastructure-saves-lives-act/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-22T11:00:00.000Z"
+    },
+    {
+      "title": "The new drug talk parents — and physicians — are having with teens",
+      "link": "https://www.statnews.com/2026/12/22/peptides-now-included-parent-teen-drug-talk/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-22T09:30:00.000Z"
+    },
+    {
+      "title": "STAT+: Democrats probe conflicts of interest on influential preventive services panel",
+      "link": "https://www.statnews.com/2026/12/22/democrats-press-rfk-jr-uspstf-conflict-waivers/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-22T09:30:00.000Z"
+    },
+    {
+      "title": "STAT+: At a Trump club, power players jostled for RFK Jr.’s attention — and influence on health care",
+      "link": "https://www.statnews.com/2026/12/22/meha-summit-lobbying-rfk-jr-make-everyone-healthy-again/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-22T09:30:00.000Z"
+    },
+    {
+      "title": "Opinion: Influencers promote testosterone for women. The science says something very different",
+      "link": "https://www.statnews.com/2026/12/22/testosterone-for-women-data-research-fda-approval-trials-safety-efficacy/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-22T09:30:00.000Z"
+    },
+    {
+      "title": "Opinion: Smokers barely get lung cancer screening — and it’s not their fault",
+      "link": "https://www.statnews.com/2026/12/22/lung-cancer-screening-smokers-policy-research-efficacy-incentives/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-22T09:30:00.000Z"
+    },
+    {
+      "title": "STAT+: The 3 major health care fights to watch in 2027",
+      "link": "https://www.statnews.com/2026/12/22/democrats-2027-health-care-agenda-3-fights-to-watch/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-22T09:30:00.000Z"
+    },
+    {
+      "title": "STAT+: Federal investigators ramp up scrutiny of Epic’s alleged information blocking practices",
+      "link": "https://www.statnews.com/2026/12/22/epic-systems-information-blocking-hhs-ftc-texas-ag-investigation/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-22T09:30:00.000Z"
+    },
+    {
+      "title": "Providing culturally safe tech-enabled care for First Nations elders",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNENUMXhsQlZwNmN4eFd5UG9GRUtaVDl5OEhLb3oxQVVxcEUzcE0ybm15VUNIZ2EzMlVZMzVwMU93cDZBTUtocnFvWFZoNTd4VkEtcENrTXB5ZkE1ME5uUkc1VzVpU21KMENtazU3dEZFWWs3Vk1henczbTZTdGFvdXYxVzdNdUlwRngwUExsaDhYbnV0SkI1RUVsbEh1OEJfTDM5bkRpM0lZdw?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-22T08:43:30.000Z"
+    },
+    {
+      "title": "Ordinary Folk bags $7M for Japan expansion, AI development",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNFNVTFBIU1poME9EUGNjRmYtSEgtRUlTaGZlbmdmcVppTU5oYklOak5odE0wY2ZnM0xqaEVQN1pCMFMtQzBHb1prbWQxd1NuV20zUDZtNlJOeDhNcjVIVVBOX2tvSmpTckpfcGoxeFJyLUdxZFdOeTFkYjcxQnpzM2VkR0JXLVBNV05VUmFLUFlhcVY0YmtoQQ?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-22T08:25:11.000Z"
+    },
+    {
+      "title": "Seoul St. Mary's Hospital unifies digital pathology image management",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcEpWeFB3dnFwUERFVzZjN1JVTWVvMjRFMDhzaVN4SW5sMzdGTHFHYkptdUxmM01hZlVnbW1KM2hVVGw5TnNRT2F3X1RXdkIwb3hXTWplTy1kZVlHMUs0djdiLXdnUk1OQ293OHpXSkptQWczT2pZaVJYVnI1R0RnU2VIRVBQNUFWZTRzTUxmZFZTaUdPNlU5c0JqVjBFQklEZkM0eExiZVdLNlVLZ2c?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-22T08:06:14.000Z"
+    },
+    {
+      "title": "Investor",
+      "link": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxObGkxTjQyS0FjRnZyc1VhUHBGWllLb25KUjJ6RnE1ekp2Mkkzc1c2akwwVjVHS3lwTFY0U2E3Nk1OMThOOU9wS3FDU1RwbjJTWW5qbm92ZEkyNkNrVEM3dGpUR2FOdzJacTFIWWFDaHhYOE5SLVBfSkFPVGVWUk9QeElCbm81UDV1VVpKcFItcTVKUWc3WHdFaWtjQjJMNkNPQ1FVbVNYWU9DUDFBN0hYVWg3VDd1ZVpBN0FjSnAwYmtjVTliTFVTblNGZmRwUlY2REZzU3YxN0I0VWdHQnJJaGNMVWlKMWN5MEhxSk9UcWVuTDFVM0pSV2RiVnFIYXFKRzlydDd4TXVES3NuMEFTU2loZksxZ000SHZHNE1WVzZYQ1pfZEZrdkNxemNJZjZzUlN1RGxNOW9JWktIdU5tUkV5dU1QTVBMaS02U0d1YkJ4MVJYNjhZcEdYOXA2b3RQT3lrdlo0RW8wbUFRNjFuWjZscVRyN3lfMGFSeTBsZzNxUUJQLU4xRnh5RzlhemZVZlA3ZGZuLXU5YWFEV3NmdWQ0SWZJY0lwMjc1dWRuaXVHT3lHelg5SHJzWERsS2xvbVZPbXN3SmNVY0hFTUQtM1FPSUFNY0RtTWNEM28zeFBkODc3YVVvSVd1RnEyWEZ5T3M3Z29yckw0TjBHTnF0RnVnTGo4NlF4WF9Z?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-22T00:25:57.000Z"
+    },
+    {
+      "title": "Provider",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSVlNV0VDcjdNLWpXUjZjVzZqLV9mOXYyNFhoWUNRZWZyU1Y2R0VXTTRkRkNfYndTWWRxZFUzdkVsNWp5Sk9TSWFYMkY2bXF0bG8wOVFqeHRDTGRtcDhKWUI1dWxuWHd4cFlCdC1XdUpJalJpWk9YSXFTWDB6M3B6Q1NqUGZNazJGTEhTNjk3c1Y5SmRWdnB3TldiTQ?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-21T15:21:04.000Z"
+    }
+  ]
+}
