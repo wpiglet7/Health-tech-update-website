@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T01:14:52.618Z",
+  "generatedAt": "2026-12-25T01:09:43.476Z",
   "sources": [
     {
       "id": "stat",
@@ -25,19 +25,99 @@
   "count": 120,
   "items": [
     {
-      "title": "Robotic Procedures On the Rise, But OR Infrastructure Still Lags",
-      "link": "https://medcitynews.com/2026/12/robotic-procedures-on-the-rise-but-or-infrastructure-still-lags/",
+      "title": "New Legislation Aims to Get Breakthrough Medtech to Patients Faster",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeTdieXNPanJEV0RpQ3doTEJDOVAxNU9EZjBiMzN6bWdrdjREYnB2US1kTk5nN2JFR3AyLVhTNVV4S1RYTUxHdWx5a0NzeUFjaEhYTVBwRG9ib2trOC1xNFFYSkRQaEFzbUJKbHFjVWx6ZGxGTFN5X2VBc2toSFZmd3BuTm5RZzI3aHpBSUZTank4bTR0VU9LUHNMMGxmbUFKa3c?oc=5",
       "source": "MedCity News",
       "sourceId": "medcity",
-      "date": "2026-12-23T21:50:04.000Z",
-      "snippet": "Nearly a quarter of all surgeries in the U.S. are robotic-assisted, and that number is expected to grow. Hospitals must adapt accordingly to changing needs in the operating room as more robotics are added. The post Robotic Procedures On the…"
+      "date": "2026-12-24T21:02:05.000Z",
+      "snippet": ""
     },
     {
-      "title": "Could a dual LLM system make autonomous sonography trustworthy?",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFVnZW9ITkJaRGJCdUZBVm9iSmZNU3FKVy1NTDJsTU96dkdrX19rN3phMkpXTWVtQ3R4NFVCTFhucmRIanN6c0lUNDFnZEFJNk00ejFpREhCTW45bUY4NUR2MloxMEt0QS1Bek9uT0ZtZWZ2Nlprc1JydVR3SlkxT2l3NElNR0RfNEpvQWpzOEg5eGdjTjJNMFFmSTVFSmM?oc=5",
-      "source": "Healthcare IT News",
-      "sourceId": "hitn",
-      "date": "2026-12-23T21:15:36.000Z",
+      "title": "Newly Public Oak Hill Bio Aims to Succeed Where a Rival Failed in a Rare Genetic Disease",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc0hqVnI4dVFSU0ZLQTQ0UWhsclJMdmtOOHlXSGxYcUFZdml4bFdfcmlFT2s1a2d4alV2Ri1fTlBJQjdnY19lTUJ4WHFZakM3TXROcjBKQkE4MFhPWFFPdFIySGhvcjFvcUd2VC1MWFg2SEppbC1zaUYzUEgyZ1QwZDVPdDZjejJEYkRzbFhVZnZVWTU1aUFzN1RPZzRkYmlGNHc?oc=5",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-24T20:06:21.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
+      "link": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss",
+      "source": "STAT News",
+      "sourceId": "stat",
+      "date": "2026-12-24T19:00:00.000Z",
+      "snippet": "Chatbots abandoned safe medical advice when users pushed back, researchers found, exposing a critical flaw in a technology used by millions."
+    },
+    {
+      "title": "One VC Firm’s 5 Healthcare Predictions for 2027",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNFo3dThzMWo4bHc2TXVSUGVtbkU2TlZqVDlYRm9OT1lScGtLdGdvaTdVUUlxLVJ2TjlwWWU1Q0lmWExqd1JNSzJ2ajRwWWl1V1czTTduSm9GakJtYlJnNHE4Qy03TXdSMDd1anRyOV9wdmx6aHJidldmejlMQ3VHd2NhU01EUQ?oc=5",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-24T16:17:43.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "A Five-Star Hospital Is Not a Five-Star Surgeon",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUDRLN1M0SENvVXhuV0ZOZE1XdWoybmkxd2ZXalpUNjA3SGhDR1pHR3VlNWN2NVJmMGRDZ0NGNUxDZ1dBV3JJZlZiRmJZSGhPUmU1c0hOVERKYm1Ld3dmY0ZwckNRR1FKd0J5UlVuY3RGYkVaaEJRbUVFVy1yeWtVTEhLMW9PNlU?oc=5",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-24T14:52:45.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "When \"Yes\" Means No, or Maybe",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlSjg0ek9iZ3dudlMzLUpaYzJfLXAwdkU5NWJIZDczY1NyYjRyd0d2TmxPenloOUdOMTNoelZod2NxbVJKcTNCVmxEMklXV1dKbmdobVhGSktpME9HZEVKTU5FNFJ4VXpGQ25F?oc=5",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-24T14:52:45.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "Jason Tibbels",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTSmsxd2hrWU5ZSUdCa2U1X21Sc3QtcUJNcURXZzNUUlBLem5ieUZOLWZSNEljSHgzdkpGMno4RnEySk16Y2VrN0c0aEhhU0lqOFE?oc=5",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-24T14:46:36.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "STAT+: 3 hurdles to major health care reforms that could trip up the new Congress",
+      "link": "https://www.statnews.com/2026/12/24/3-obstacles-health-care-reform-new-congress/?utm_campaign=rss",
+      "source": "STAT News",
+      "sourceId": "stat",
+      "date": "2026-12-24T09:30:00.000Z",
+      "snippet": "The realities of legislating are likely to complicate Democrats' bold health care ambitions."
+    },
+    {
+      "title": "Opinion: Women’s health needs more than recognition. It needs science",
+      "link": "https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/?utm_campaign=rss",
+      "source": "STAT News",
+      "sourceId": "stat",
+      "date": "2026-12-24T09:30:00.000Z",
+      "snippet": "Advancing women’s health research requires more than simply recognizing that this work has been underprioritized, writes Sarah Temkin."
+    },
+    {
+      "title": "STAT+: Inside Ron Wyden’s evolution on ‘Medicare for All’",
+      "link": "https://www.statnews.com/2026/12/24/ron-wyden-evolution-medicare-for-all/?utm_campaign=rss",
+      "source": "STAT News",
+      "sourceId": "stat",
+      "date": "2026-12-24T09:30:00.000Z",
+      "snippet": "Wyden is teaming up with Sanders to push for a much larger government role in health care."
+    },
+    {
+      "title": "Kaiser Nurses: AI Use is Jeopardizing Patient Privacy and Safety",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeHVadEdpWkZ1ZFZTblJWdTBRNjNtQ2hoMDFJM202em13TWZ5MTNQMjFjOTYyVVJXSVR4a1hXU0xpblZNS3IyS1p4V3ZSbXVsZ3EzTHBHY09fUXJHaXF5SlZtd3BabFppWHVYTmUtcWM2TVFoM1M1ZjhwelVQWmNDcl9DZ0xCUkx2eXNtVXFod1JFX2JUWk5vY2VzUXBMeU04QVBab0VtczE5QQ?oc=5",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-24T08:04:50.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "Robotic Procedures On the Rise, But OR Infrastructure Still Lags",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbm03WmZHRmowQW10SGRoc0p2dFdUZnlxd0JGTFJ2ZnNBMTFrUlR5d3JBb0VjX1FDbjFvM29INmlrcTUxMU43MVNHS0FJNEJZdzhqTTF5SkIzUWFKNHlPLUs4Qmx1bXJnTkpzUnBJbFJ0S2lIRko5eDBUZjhKbTJrcFBDeTk5TF83UFZqZERXY0FyaTdTSXV5UDA3R1Q?oc=5",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-23T22:04:35.000Z",
       "snippet": ""
     },
     {
@@ -58,27 +138,35 @@
     },
     {
       "title": "Calm Health Partners with Birches Health for Gambling Addiction Mental Health Support",
-      "link": "https://medcitynews.com/2026/12/calm-health-partners-with-birches-health-for-gambling-addiction-mental-health-support/",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc1BOcHpJb1NLbzExQklzcC05VTlWUFdfM295ZTU2YTdUU0lwZ2RMNjg5a2hGM2pLZWZ1bjdpbERaaXh1OXA0eXFXVVRKZmJfYV9odmJ1WURLN0xsc2luUF9CVzhJMzdMUi03R3ZidjhEQW5GekptVU5qSzBrdjJFeXBPdGdwR09yRkpxODNPRWVWM0xWQV9id3lUSHBtQWljUDczd3gwREVSVWh2eU1MejNKdlI0VjNuUkE?oc=5",
       "source": "MedCity News",
       "sourceId": "medcity",
-      "date": "2026-12-23T18:45:53.000Z",
-      "snippet": "Calm Health and Birches Health are launching a program in 2027 to help people recognize and overcome gambling addiction. The post Calm Health Partners with Birches Health for Gambling Addiction Mental Health Support appeared first on MedCit…"
+      "date": "2026-12-23T18:56:32.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "Could a dual LLM system make autonomous sonography trustworthy?",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFVnZW9ITkJaRGJCdUZBVm9iSmZNU3FKVy1NTDJsTU96dkdrX19rN3phMkpXTWVtQ3R4NFVCTFhucmRIanN6c0lUNDFnZEFJNk00ejFpREhCTW45bUY4NUR2MloxMEt0QS1Bek9uT0ZtZWZ2Nlprc1JydVR3SlkxT2l3NElNR0RfNEpvQWpzOEg5eGdjTjJNMFFmSTVFSmM?oc=5",
+      "source": "Healthcare IT News",
+      "sourceId": "hitn",
+      "date": "2026-12-23T18:48:09.000Z",
+      "snippet": ""
     },
     {
       "title": "MediciNova’s Molecule Fails to Beat Placebo in Late-Stage Test in ALS",
-      "link": "https://medcitynews.com/2026/12/medicinova-amyotrophic-lateral-sclerosis-als-ibudilast-neurology-mnov/",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeF9JRlhmOVRvQlo1VnhiNnczdlBXY0lrc3pGdU8xRnFMQmp3QnV6SmZfUUJWVjc4ZmV0NzdpRlRCM3A2VTFsVzdHOGx0N0hwQU1MM1k3LTlzMjNramFSdmRKVDlyUVhOYlVrMDJqZ1VLbDFOalFSdmZJVHpSZnRzRHVnOHl1d0JwTElTbzJPUk1XTDlRdXF3Vng3dUJza1BLQWE2aQ?oc=5",
       "source": "MedCity News",
       "sourceId": "medcity",
-      "date": "2026-12-23T17:51:59.000Z",
-      "snippet": "MediciNova said the numerical changes reported for its oral small molecule, MN-166, were not enough to be statistically significant in the pivotal ALS clinical trial. The study drug is an old anti-inflammatory medication that MediciNova is…"
+      "date": "2026-12-23T17:56:20.000Z",
+      "snippet": ""
     },
     {
       "title": "MedCity FemFwd: Analyzing Payment Gaps Between Female and Male Procedures",
-      "link": "https://medcitynews.com/2026/12/medcity-femfwd-analyzing-payment-gaps-between-female-and-male-procedures/",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbE9ZNmhXTm01aG5XXzZlYTVWZ05PWE8zeUV6R1JqSEFhUUxaWU9SWVNlTmd1WnFqWl9TbWNaWGZUNElFb0s4Yld5N1hieTJ2MjRhZncwYnlWOW91dTVqbGcyUDN1UWg2VVNKNWUzRUdOUkFBOHNlcHRabmp6ZGdzRVI2V0p0NmtfdWtKZ1NhN3lpa3M2OVlxTEZfOEVLVTU1endOTzNoWnE?oc=5",
       "source": "MedCity News",
       "sourceId": "medcity",
-      "date": "2026-12-23T17:42:50.000Z",
-      "snippet": "In this episode, we’re joined by Dr. Geeta Nayyar, chief medical officer of Jiro. We discuss the company’s recent report analyzing payment gaps between female and male procedures, as well as women’s health predictions for 2027. The post Med…"
+      "date": "2026-12-23T17:46:20.000Z",
+      "snippet": ""
     },
     {
       "title": "Allegheny Health Network saves $4.2M with pharmacy IT",
@@ -114,11 +202,19 @@
     },
     {
       "title": "Clinical AI in 2027: What Will Scale & What Will Stall",
-      "link": "https://medcitynews.com/2026/12/clinical-ai-in-2027-what-will-scale-what-will-stall/",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZ1hMa1dWd3d2QU9EX0UxcjUwcktpaFp0dmU4dk4weGNyT293aWQxekt1cjI1YXFtLUJwX2J4dXhrQnNKbDU5OEc1aS1NTDh0cjVoa3oxWnU3bEh2TV9reTNXM081NVd2RWcwMy0tM0UxcGZUcDZtdUtnNmllUGZFcEZrY2hBR2o5aERQVg?oc=5",
       "source": "MedCity News",
       "sourceId": "medcity",
-      "date": "2026-12-23T14:55:00.000Z",
-      "snippet": "Here are three uses of clinical AI expected to scale in 2027 and two that may stall The post Clinical AI in 2027: What Will Scale & What Will Stall appeared first on MedCity News."
+      "date": "2026-12-23T15:00:23.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "Murali Naidu",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBQc0hPWDh6Vlppdk1aMmViS3g1V3lzSzdCNmVjTTBhR2c5UFBWX3BsRGpQOUpzM09DZGVPdjdtNzBCeHcwNEJYWXlwQmM5WDA?oc=5",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-23T14:57:09.000Z",
+      "snippet": ""
     },
     {
       "title": "STAT+: AstraZeneca licenses RNA therapy for respiratory diseases",
@@ -153,6 +249,14 @@
       "snippet": "Roche will invest in Germany again after putting investment decisions in the country ‌on hold over government policies aimed at cutting health care costs"
     },
     {
+      "title": "AI Won’t Replace Nurses – But it Could Help Save Rural Healthcare",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbVZVV0NvSm1MNGpXd3Q1Y3hxdGh5TzFkOEZfcGYwRjNnbm55NThHazdDd3RDUm1MUWU5VFFQeXRFN2gyMDlnZDE3UmFfUDZ1enljYTZQVjJzZzRBVFRNNmJxbGtfQ2pud1pBWjBCR3NDdXd1RGhSZUxFV3dZbmlGbV9XU0xrU0VzOFdQek1mUWI2V2d3OTdFSlZLYw?oc=5",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-23T14:21:20.000Z",
+      "snippet": ""
+    },
+    {
       "title": "Formal clinical AI education at Stanford",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR3EzMW5TM0JhMlVpTzRseWRBSmxUTVJXUG1oNGVURmZ6STA5MjNnbDB4NVZyRFF0TWVVMjR3TExCUFdxd2lRbnRJSW0wcmIyQ1lwVFVSUG5idDUtUlVTSURRV0lzb1VXQ1FPOGJoazVmeXh3NG5vb295NnJHVFhlaVVn?oc=5",
       "source": "Healthcare IT News",
@@ -161,12 +265,12 @@
       "snippet": ""
     },
     {
-      "title": "AI Won’t Replace Nurses – But it Could Help Save Rural Healthcare",
-      "link": "https://medcitynews.com/2026/12/ai-wont-replace-nurses-but-it-could-help-save-rural-healthcare/",
+      "title": "Leo Goncalves and Raelene Brooks",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zRWN2S0laWUU1RnlRczJlVVR5aWI0U3RsYXkzNFlCTzVxT01LRXd1TWFZVUpONFhPVWtSSG94cjNnVUJQS056c1ZyQkxTaEpqakcxWXU3U2VMb0l0akE?oc=5",
       "source": "MedCity News",
       "sourceId": "medcity",
-      "date": "2026-12-23T14:17:00.000Z",
-      "snippet": "Implemented properly, AI provides a way to increase operational efficiency, address chronic staffing challenges, and improve patient outcomes – throwing rural hospitals the lifeline they need to keep their heads above water, financially and…"
+      "date": "2026-12-23T14:20:01.000Z",
+      "snippet": ""
     },
     {
       "title": "Opinion: STAT+: Japan’s risky experiment in regenerative medicine oversight is no model for the U.S.",
@@ -210,19 +314,19 @@
     },
     {
       "title": "What if Healthcare Didn’t Have to Wait for Frontier Models to Improve?",
-      "link": "https://medcitynews.com/2026/12/what-if-healthcare-didnt-have-to-wait-for-frontier-models-to-improve/",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSkJ3VkJWT2pPa1UwaHFKMGV4dWVWVlJvTkNVTFV3RFpvOXdaWXd4UDdKeW9QSFhXTlFmUEJrQmNNTk9SUG9IRTRjXzl3TXlZMGFULW9UYi1WMnZIZ1FXY2JTbmN6UWprbmxqd20yWnc0VFhmRkh0SjhLbGdCSnZ6VDZCUWp0cHFMMUNLMldZRTdEdXRQLUFPR1ZMUk4yNXhWQjdN?oc=5",
       "source": "MedCity News",
       "sourceId": "medcity",
-      "date": "2026-12-23T02:10:26.000Z",
-      "snippet": "A British company with offices in South San Francisco believes it has developed an AI platform that can improve accuracy and usability of LLMs as well as be cost-efficient for the healthcare industry to use. The post What if Healthcare Didn…"
+      "date": "2026-12-23T02:15:40.000Z",
+      "snippet": ""
     },
     {
       "title": "Startup Raises $2M To Help Patients Navigate Healthcare with AI",
-      "link": "https://medcitynews.com/2026/12/startup-raises-2m-to-help-patients-navigate-healthcare-with-ai/",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNckpIZVVXQXpDWklMZi1ZNi1ZNU91UXVEUGxTOXVFdmY4QVZNTjBXVDE1VVNiOVM2MGYxUmpadWstaVVrTE1UbVAyMkRENnhQQVg1bXFjQVcxR24yaS1aUURXWGk1aTJpR0V5QzI4NnAtc2UtN0lFZzk5N196cUxvQzl0SEpsWkJfX3FxS3AtWjBuQ3pjbFlidUE5Yw?oc=5",
       "source": "MedCity News",
       "sourceId": "medcity",
-      "date": "2026-12-22T23:19:22.000Z",
-      "snippet": "Arul Health’s pre-seed round was led by Redesign Health, with support from Techstars, Northwestern Medicine, the American Cancer Society and several angel investors. The post Startup Raises $2M To Help Patients Navigate Healthcare with AI a…"
+      "date": "2026-12-22T23:21:07.000Z",
+      "snippet": ""
     },
     {
       "title": "HIMSS chapter will explore payer-provider-community connections",
@@ -234,19 +338,19 @@
     },
     {
       "title": "How AI Could Help Independent Medical Practices Streamline Front and Back Office Work",
-      "link": "https://medcitynews.com/2026/12/how-ai-could-help-independent-medical-practices-streamline-front-and-back-office-work/",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMnVwVDhPaE40aWllUDRMazhxRl9Oa1k2RHRFRWctOE45aHhlX0ZNakhDdENoalRQdFZXbmV0Z2g3SW84dC1lczZ0dG1kQkdhMHkzMVpUYzM5TXl2bkhZeWo3VXU1cGJFNHA5Y1o3VHlnZmg5TlIxUllEbW1CbVJXUXRSZ0ZxTWNHT1VtZVhyREItXzlkRWdFRHBYenVONzVYNlltTkladmlnS01YcWZLdWg2bHNIVVpiRmc?oc=5",
       "source": "MedCity News",
       "sourceId": "medcity",
-      "date": "2026-12-22T22:45:19.000Z",
-      "snippet": "Patients expect faster answers and more convenience than ever before, and smaller practices often struggle to keep up. This month, EverHealth announced the launch of FrontOffice+, an EHR integrated AI tool to help small practices juggle pho…"
+      "date": "2026-12-22T22:46:07.000Z",
+      "snippet": ""
     },
     {
       "title": "Gilead Gets FDA Nod for Multiple Myeloma Cell Therapy From $7.8B Arcellx Acquisition",
-      "link": "https://medcitynews.com/2026/12/gilead-sciences-multiple-myeloma-car-t-cell-therapy-fda-approval-anito-cel-zenddmya-bcma-gild/",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTWJrZExRSEJsWmttUE9mXzM3eXR5cDFCN29uZzZjTFZZUWVDYWszX0pDQWI2dmlvSTlxdU9oektaWjBvd2oyQkpiMkVpc1JTU1BkdHdIN0hrajB4bEd6R1VUUno5WnNoc3NJSnJwRlVraWU4NXRXN1JiY3hiTWYxWlFHazhTd0lsMEpldGxkSzVKR0N6aWlHSHJxaktMakp1dGhuenhVVG8weWVxeUNuVjh6ZUU5YlJrbTIwWFYxTWY3akJN?oc=5",
       "source": "MedCity News",
       "sourceId": "medcity",
-      "date": "2026-12-22T21:45:21.000Z",
-      "snippet": "Gilead Sciences’ Zenddmya received accelerated FDA approval as a fourth-line multiple myeloma treatment. Zenddmya comes from a platform technology intended to improve safety and efficacy of cell therapies, giving the new Gilead drug potenti…"
+      "date": "2026-12-22T21:49:08.000Z",
+      "snippet": ""
     },
     {
       "title": "Building member bonds at HIMSS' New York State chapter",
@@ -329,19 +433,19 @@
       "snippet": "AbbVie has licensed a GLP-1/GIP-targeting drug from Guangdong Raynovent Biotech Co., the latest pharma company to look for obesity candidates in China."
     },
     {
-      "title": "Deaths caused by infectious diseases are falling, study reports",
-      "link": "https://www.statnews.com/2026/12/22/health-news-deaths-caused-by-infectious-diseases-are-falling-study-reports/?utm_campaign=rss",
-      "source": "STAT News",
-      "sourceId": "stat",
-      "date": "2026-12-22T15:41:42.000Z",
-      "snippet": "Over the last three decades, deaths caused by infectious diseases have fallen from 20.5 million in 1990 to 18.3 million in 2023."
-    },
-    {
       "title": "A new framework for patient access to health information and care coordination",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdldZYU9MTndQYXJoRVpmWWRZRVJqTjBpOWRfT0R4Tlg5REJYeUxNV004REQ5WkQ2bzFzak1JWHhtNGtLc0ZNSTNZTVQ4SmM0VGtCamRsY3lxMEtVb3Z0aHpSRFBuQm5KMEVsdGN0VGF3T012UXZjcmhwa2Y4RE51YW82Ykt0SG5xSjhBWlFkM1FsYkNDUUQtT2xrVk5xTUlEbUpaUmhXUjRQaEdwMVBn?oc=5",
       "source": "Healthcare IT News",
       "sourceId": "hitn",
       "date": "2026-12-22T15:00:00.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "What Regulators Want from Today’s Cell and Gene Therapy Trials: Flexibility, With Evidence",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUG52eWF5YjlyVUZhcTBIQ0R2aXVYM2ZVUXFjU3M2OG9lYmJqSUliRUd4bTZzbTJ1V2xFX1NydGV1aEIwTDlMRVpQRkl6UTVlUEg2bkhHOXNEVzUySjlFM1dtWjJvRVNqVHluYWNjZ08wT2w4REl4dzBGZEtpbTlTTjhWeVdZekxyWWtidG9sLWF6NWRNb2lkZEFORFBkdFpfQlFrdnAyRFdJNHZTanJLOG02VHNHOW9BOFE3Qw?oc=5",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-22T14:50:26.000Z",
       "snippet": ""
     },
     {
@@ -353,20 +457,12 @@
       "snippet": ""
     },
     {
-      "title": "What Regulators Want from Today’s Cell and Gene Therapy Trials: Flexibility, With Evidence",
-      "link": "https://medcitynews.com/2026/12/what-regulators-want-from-todays-cell-and-gene-therapy-trials-flexibility-with-evidence/",
+      "title": "Victoria Coleman-Cowger",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wLU9IeGR3VkZGZVJVRnNWLWZUOFJZdzJPOFNzQjdfc1V5T3E1N0dETzVnZzlkeEJ6U003MFBZci1qb3VxcHl3a3lfYmRHRVMtVzdGQ2JKVlBGZw?oc=5",
       "source": "MedCity News",
       "sourceId": "medcity",
-      "date": "2026-12-22T14:33:00.000Z",
-      "snippet": "FDA’s guidance highlights five areas where sponsors can coordinate those decisions from the start. The post What Regulators Want from Today’s Cell and Gene Therapy Trials: Flexibility, With Evidence appeared first on MedCity News."
-    },
-    {
-      "title": "STAT+: HHS watchdog probes Epic over information blocking",
-      "link": "https://www.statnews.com/2026/12/22/hhs-watchdog-probes-epic-over-information-blocking-health-tech/?utm_campaign=rss",
-      "source": "STAT News",
-      "sourceId": "stat",
-      "date": "2026-12-22T14:32:11.000Z",
-      "snippet": "In this edition of STAT Health Tech: HHS watchdog looking into Epic's alleged information blocking, paying for AI tools in medicine, and more."
+      "date": "2026-12-22T14:36:35.000Z",
+      "snippet": ""
     },
     {
       "title": "Hospital capacity and access always top of mind, says CFO",
@@ -377,28 +473,20 @@
       "snippet": ""
     },
     {
-      "title": "STAT+: Pharmalittle: We’re reading about a Gilead CAR-T approval, GSK pausing enrollment in ADC trials, and more",
-      "link": "https://www.statnews.com/pharmalot/2026/12/22/gilead-zenddyma-approved-multiple-myeloma-gsk-pauses-trial-enrollment/?utm_campaign=rss",
-      "source": "STAT News",
-      "sourceId": "stat",
-      "date": "2026-12-22T14:06:02.000Z",
-      "snippet": "The FDA greenlighted Gilead’s CAR-T therapy for multiple myeloma, amid a boom of new treatments for the blood cancer"
-    },
-    {
       "title": "6 Questions Biotech Leadership Teams Should Address",
-      "link": "https://medcitynews.com/2026/12/6-questions-biotech-leadership-teams-should-address/",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYWtIU0FwMUJrUngtWWtGNTA4MTJzSTNQbng5RDZYeHRxOWFZcGZKNTg4NnNUNlhOb2NtRVNjR2s5bktGS0JncG1udHhweHgzc1NMckxhS3ZOUm1HTXNncmtoc3U4MUt6WUhZQk44V25kUzhpakhrSDM5dGFYam5aMEZqYWN3Q2ltRmlMMA?oc=5",
       "source": "MedCity News",
       "sourceId": "medcity",
-      "date": "2026-12-22T12:50:00.000Z",
-      "snippet": "[Sponsored] A white paper from VCLS offers an executive framework for how biotechnology companies can reap the benefits of a clearly articulated strategy for how their science leads to a product that regulators approve, health systems will…"
+      "date": "2026-12-22T13:07:52.000Z",
+      "snippet": ""
     },
     {
-      "title": "STAT+: FDA approves Gilead’s multiple myeloma cell therapy Zenddmya",
-      "link": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/?utm_campaign=rss",
-      "source": "STAT News",
-      "sourceId": "stat",
-      "date": "2026-12-22T12:20:56.000Z",
-      "snippet": "A CAR-T therapy for multiple myeloma from Gilead Sciences won FDA approval, setting up a showdown with another cell therapy."
+      "title": "FDA Alignment Is a Starting Point, Not a Rare Disease Strategy for the European Market",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWnRFRUx1MnlXcnYzRmhqVmZVeno1THp3QnRMX29XWDNEeWI5YVhZdTQwUTBUVEMzOWM2RURRb3BJOENZQTZXaEJFdEkyRVNUZXExVEVHTl8xZTRrQ2lCMkdwRW85UE1iclpEdHZJZ0JzTGZRNHNEV2FsTDVHal96QS1HaDMwR0VNTnFSb0h5dlNaUzZfdUNlM3RMRVRUNzBwcnhBbXV3M19BbzVYSWI3QUZxU2s?oc=5",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-22T11:57:22.000Z",
+      "snippet": ""
     },
     {
       "title": "Providing culturally safe tech-enabled care for First Nations elders",
@@ -425,36 +513,28 @@
       "snippet": ""
     },
     {
-      "title": "Investor",
-      "link": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxObGkxTjQyS0FjRnZyc1VhUHBGWllLb25KUjJ6RnE1ekp2Mkkzc1c2akwwVjVHS3lwTFY0U2E3Nk1OMThOOU9wS3FDU1RwbjJTWW5qbm92ZEkyNkNrVEM3dGpUR2FOdzJacTFIWWFDaHhYOE5SLVBfSkFPVGVWUk9QeElCbm81UDV1VVpKcFItcTVKUWc3WHdFaWtjQjJMNkNPQ1FVbVNYWU9DUDFBN0hYVWg3VDd1ZVpBN0FjSnAwYmtjVTliTFVTblNGZmRwUlY2REZzU3YxN0I0VWdHQnJJaGNMVWlKMWN5MEhxSk9UcWVuTDFVM0pSV2RiVnFIYXFKRzlydDd4TXVES3NuMEFTU2loZksxZ000SHZHNE1WVzZYQ1pfZEZrdkNxemNJZjZzUlN1RGxNOW9JWktIdU5tUkV5dU1QTVBMaS02U0d1YkJ4MVJYNjhZcEdYOXA2b3RQT3lrdlo0RW8wbUFRNjFuWjZscVRyN3lfMGFSeTBsZzNxUUJQLU4xRnh5RzlhemZVZlA3ZGZuLXU5YWFEV3NmdWQ0SWZJY0lwMjc1dWRuaXVHT3lHelg5SHJzWERsS2xvbVZPbXN3SmNVY0hFTUQtM1FPSUFNY0RtTWNEM28zeFBkODc3YVVvSVd1RnEyWEZ5T3M3Z29yckw0TjBHTnF0RnVnTGo4NlF4WF9Z?oc=5",
-      "source": "MobiHealthNews",
-      "sourceId": "mobi",
-      "date": "2026-12-22T00:25:57.000Z",
+      "title": "FDA Approves Mineralys Hypertension Drug, Rival to a New AstraZeneca Pill",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTjMwS1BscDBXa0xKSWh0ek1fcncyUk01Szladkt5Y3FYZWVjTDdrWWQ2ZzhZME1nM2NDSkhVRnZadHEwTWJtNWNFVTNsajhKRi1lS1JFQUYyZXIyT2ota09aSy1aWmx0WkZlRThZZzI0T0YycFJOazlmYlZTbkRWd3NpclVnQmpJbFhxRW5aZzZUYkFndktaWmxobmJlMXg4ajRnbnd3ZklCWldxSVJfcGhSeXhpTjFfeTJOcUpTdXo0UDNxNzBVRm0zczZxZlhVRExlRg?oc=5",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-21T23:45:45.000Z",
       "snippet": ""
     },
     {
-      "title": "FDA Approves Mineralys Hypertension Drug, Rival to a New AstraZeneca Pill",
-      "link": "https://medcitynews.com/2026/12/uncontrolled-hypertension-fda-approval-mineralys-aldosterone-synthase-inhibitor-lorundrostat-lohypto-mlys/",
-      "source": "MedCity News",
-      "sourceId": "medcity",
-      "date": "2026-12-21T23:45:36.000Z",
-      "snippet": "Mineralys Therapeutics’ Lohypto is now approved for treating uncontrolled hypertension. It’s the second aldosterone synthase inhibitor approved this year, joining AstraZeneca’s Baxfendy, which cleared the regulatory bar this past spring. Th…"
-    },
-    {
       "title": "Wearable and Biosensing Patent Filings Surge as AI Reshapes the Healthtech Landscape",
-      "link": "https://medcitynews.com/2026/12/wearable-and-biosensing-patent-filings-surge-as-ai-reshapes-the-healthtech-landscape/",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcm16NkRnYVIxVWxHU3lNcTUtQkRqVzRqRFRGN2d0dGpyaDF4bU5fY1U3d1gzMHh4Y24zUjIxZE9nUmdTYVQ5SVNESjdMV2dYOTVCTDcxZVY3cFBTR2M0YWlwQlJDSVVDeUE3ZjR1cjNLMHY3QjhYVkNJLUNnblJjRFVVZWd1UHNzTGY1WjJIZFBOSnJiUm1QMi1VYkRxcTV0bHpUdGdoNGVUZTdYMWNCdkJFaUZrX3Ns?oc=5",
       "source": "MedCity News",
       "sourceId": "medcity",
-      "date": "2026-12-21T23:02:14.000Z",
-      "snippet": "Wearable health technology innovation is growing rapidly, with a patent applications surging by 87% from 2024 to 2025, according to a new report by Patsnap. The post Wearable and Biosensing Patent Filings Surge as AI Reshapes the Healthtech…"
+      "date": "2026-12-21T23:18:58.000Z",
+      "snippet": ""
     },
     {
       "title": "How Healthcare Leaders Are Reacting to the Passage of Congress’ Healthcare Package",
-      "link": "https://medcitynews.com/2026/12/how-healthcare-leaders-are-reacting-to-the-passage-of-congress-healthcare-package/",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMHp0NGRkSTB0QXF2UmtJN0M3R2dKb2Z6MEFEQ1JLaVBucFdyR0lhWnVvRkpGM2liM1RUZnN2d2paeDduTWROeVdFbGlndVRrdWZJOXFLUEI1R2gtbVN0bXZGZFFkblJFVU1fWlpSU3IwMnc2SlljaGpCYWpsR0JZNmZBTlhnTGZzU2txVHo0QnVQdFdzTmlSTXhRelllaDg4QkJTajE2QmlhOGotQjRMcjBzczU?oc=5",
       "source": "MedCity News",
       "sourceId": "medcity",
-      "date": "2026-12-21T22:55:07.000Z",
-      "snippet": "Congress passed a healthcare package addressing prior authorization, Medicaid PBM practices and employer access to claims data, drawing praise from industry groups. The post How Healthcare Leaders Are Reacting to the Passage of Congress’ He…"
+      "date": "2026-12-21T23:09:57.000Z",
+      "snippet": ""
     },
     {
       "title": "CHAI releases AI cybersecurity playbooks to ready healthcare SecOps",
@@ -481,28 +561,44 @@
       "snippet": ""
     },
     {
-      "title": "Provider",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSVlNV0VDcjdNLWpXUjZjVzZqLV9mOXYyNFhoWUNRZWZyU1Y2R0VXTTRkRkNfYndTWWRxZFUzdkVsNWp5Sk9TSWFYMkY2bXF0bG8wOVFqeHRDTGRtcDhKWUI1dWxuWHd4cFlCdC1XdUpJalJpWk9YSXFTWDB6M3B6Q1NqUGZNazJGTEhTNjk3c1Y5SmRWdnB3TldiTQ?oc=5",
-      "source": "MobiHealthNews",
-      "sourceId": "mobi",
-      "date": "2026-12-21T15:21:04.000Z",
+      "title": "LTCareNav Coverage",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6VFlTckFpSVF5blFxX1V2cnRKT29VeWRkYVNZQVNBTUh0M3RwOXFVM3RHb3RrclM2b2VCTFAzTlVtcDhpY0lzZFZBSXNWclE?oc=5",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-21T16:12:40.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "hospitals long-term care Coverage",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sVDN5YUpHOUpTZ21Obl9LMlpIZzJReWlMbUNMS3J0NkFLOWM0Z3NjbjNCVHZ6bnpMU2pfZXNrZGxYXzFvR3pKSzVfdGx1dElrYkpPOVQ3dHQ5aGt5b2JVOFNRWQ?oc=5",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-21T16:12:40.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "Presented by LTCareNav Coverage",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uenIwWXMzZVJRNmtBZVZJRVEyX2t1Qjk0ZzNUUUNmN3ZWcC1ZcGctYTFfUlZjQUFXcnJxdWh0MzR6M2QwVktVdFVGTTdGWUpOU1YyaDRxbkItU0tEaGZjLQ?oc=5",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-21T16:12:39.000Z",
       "snippet": ""
     },
     {
       "title": "Closing the Discharge Gap: How Care Navigation Speeds Long-Term Care Placement",
-      "link": "https://medcitynews.com/2026/12/closing-the-discharge-gap-how-care-navigation-speeds-long-term-care-placement/",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU1NHTl83SGFZdmdKQ096ZkIwaWNhMm1Ld2NWWFExd1NNQmFBVXo2NmRObE4tNlYyQUNjWE9YdmtTUVliM2FiTGE3Q3oyTlprMXBvZFY2QWRqbmxvdkpFbnVBNjJYV002TW1ISngzbFZPYzJHakVEZ3FWZEFXRE9qV3gxdENPTFNScDVwNkpSM1VOM2NGT1NNVVNWb3RTbG9WVjNmSktvVzk0dy0xeVpJ?oc=5",
       "source": "MedCity News",
       "sourceId": "medcity",
-      "date": "2026-12-21T14:59:15.000Z",
-      "snippet": "[Sponsored] Hospital discharge delays aren’t just a bed shortage – they’re a planning failure. See how early care navigation helps families decide faster and frees up beds. The post Closing the Discharge Gap: How Care Navigation Speeds Long…"
+      "date": "2026-12-21T15:00:44.000Z",
+      "snippet": ""
     },
     {
       "title": "AI Was Supposed to Shrink the Clinician Inbox — It Turned Writing Into Reviewing",
-      "link": "https://medcitynews.com/2026/12/ai-was-supposed-to-shrink-the-clinician-inbox-it-turned-writing-into-reviewing/",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdkg2RVJrNjZDMFBvS1N1UElmeUI3ZFVLSGsxWVBXSE5OS0FpczkxRkw3MHVlLUVwUDU3dWttLVJzNzZBZFhOajRDNkRxMTJUc1pIZUk5WXFLNEJ2WFdyX1lPZm1sTVI0UlpyMHFCdEc5SEExU3hkb0NWbTEzUXFFNHNoQUVmVUVEdUdfZEVyT2ZxYU9GdjVsc3VjZm5mTkI2SzVGNS1sdXdXOC1fTV9oVQ?oc=5",
       "source": "MedCity News",
       "sourceId": "medcity",
-      "date": "2026-12-21T14:09:00.000Z",
-      "snippet": "Every draft also forces a small decision: send it, edit it, or discard it and start again. Across a full inbox, those decisions add up to constant switching that rarely shows up in time logs. The post AI Was Supposed to Shrink the Clinician…"
+      "date": "2026-12-21T14:18:07.000Z",
+      "snippet": ""
     },
     {
       "title": "Collaboration can help close the AI adoption gap",
@@ -521,19 +617,19 @@
       "snippet": ""
     },
     {
-      "title": "How Can Understaffed Hospitals, Healthcare Facilities Improve Staff Retention, Avoid Clinician Burnout and Maintain Patient Safety?",
-      "link": "https://medcitynews.com/2026/12/how-can-understaffed-hospitals-healthcare-facilities-improve-staff-retention-avoid-clinician-burnout-and-maintain-patient-safety/",
+      "title": "workforce data Coverage",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90MXYwaTVHYUF4QTJ0WnNpaExxeE9qcG4xUGNQLWtKSERYUWpPYU8ySXA1VUdIdGZyUDlzTXFEeFEybGZzcjJ5NE9VZTRXT2R0RmtaSXJ3?oc=5",
       "source": "MedCity News",
       "sourceId": "medcity",
-      "date": "2026-12-21T12:30:00.000Z",
-      "snippet": "[Sponsored] Overtime, agency costs and scheduling chaos are pushing clinicians out the door. In an Inovalon-sponsored webinar, executives discussed how workforce technology helps leaders stabilize staffing before patient safety suffers. The…"
+      "date": "2026-12-21T13:14:29.000Z",
+      "snippet": ""
     },
     {
-      "title": "Rural health transformation starts with the foundation, not the features",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ3Uya2ppWUlKejhGaVNLNEVoek5pTExzOEpNQnRtaVQydEtvRHRZeWR2N28zcUEwOGNHNTRuNFNtT3FkYWNVd0pQUUVFVVZMRElQeEYxV29RVUFOOHBObDM3ZlRKRHlPVTMzdW40MTVyRUVVSk42SHB6ZWNpZHc3MjMxZ3pqZVpFc09aaGh4dTVtTmlzejlMNEtfNzk?oc=5",
-      "source": "Healthcare IT News",
-      "sourceId": "hitn",
-      "date": "2026-12-21T11:00:57.000Z",
+      "title": "How Can Understaffed Hospitals, Healthcare Facilities Improve Staff Retention, Avoid Clinician Burnout and Maintain Patient Safety?",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNMkYzbjBpcnF5Q1U3dzhDME9sNzJzZ1ZVV1Z2T0JSdEFlTWJaRV9yQ3BMTFNkcUhZdElSb0JNbGN4N243Rko5cU5xeFZTYS1qWGV4S19DNUVGNTBoeTlJQTlITTBtMmc4RU84aHBsYkRzYjNsT3pNN0JTVzNwLVNHR2hBRDRwa0VnU2pfeGUtV3IyVWpRZk5KR3B4R1ByUzNjWFlzQ2laNEEzLTQxNVpGRE5rekJxZWFtbHNsVThrQ2QwXzZnNlBzSFk1b0dVR2Iwakp4TWM3Y0xMdjY3UUZZb28xc2NKZlF4enQtRVNiMVppeVU?oc=5",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-21T12:39:48.000Z",
       "snippet": ""
     },
     {
@@ -545,14 +641,6 @@
       "snippet": ""
     },
     {
-      "title": "KPJ Healthcare integrates Malaysian network and more briefs",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWE15TkhYOHBXQS0yWjlTUVgtS3QzN3ZVOTh2cTZtMVlZV25lWm41aEtnbmQxOWd3NHNUVmstZEt0dE1ETW1RX1RHQjBvbktXaHRUR3pFMmlmeVY4blZvNVNpSlg1N1BZZ1hXS3lvQ0xyaEUxbFQ0UHNNelBCZGE5cWQzQjEyZ3dWdDlDZlMyc0NlSjZJRElzM2NuR3FHVXlJQXJpYg?oc=5",
-      "source": "Healthcare IT News",
-      "sourceId": "hitn",
-      "date": "2026-12-21T06:01:33.000Z",
-      "snippet": ""
-    },
-    {
       "title": "Diabetes-focused startup bags $17M Series B funding and more briefs",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOajNjUnByaGUtTVdPdnlJV3daOHZ6N055Z2RRQkVXdVc1clpybnFWQ1ByeVFGMUVyTVJyWFdQUkpMRlQyYURJZmFzNGlLVV8yakJGZFIzcVlycER0OXRCY3RIYXVtb2tuWTY5akN4N04zd0dRNzRQbUR1d1FzQTdiTC11ZUhrbXVaZjB2R1BFM3hzWVRQeEt6cVhRVVZ5T2J5Q1FlSVZxWGQ3Y3M?oc=5",
       "source": "MobiHealthNews",
@@ -561,60 +649,84 @@
       "snippet": ""
     },
     {
-      "title": "Bean Secures $15M to Scale Childhood Obesity Care",
-      "link": "https://medcitynews.com/2026/12/bean-secures-15m-to-scale-childhood-obesity-care/",
+      "title": "Consumer",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xdGFMLWZiYXNhdDAwRGcxQTkwa1NFMUo4cHJqRU55U1hpbUhSTGY0TGxHdmFoVzRvQWQ1S0JxQl9jYjFRY0hKTm5qY1pvRGFwUmdwMmFZb1IyTmZlNnFlTkpHZmRsOXpuNTNzbkgwa25aUDNnNVRKLW93?oc=5",
+      "source": "MobiHealthNews",
+      "sourceId": "mobi",
+      "date": "2026-12-21T05:46:10.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "Bean Coverage",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5MS181bl9oSzBCbk9OV0R5ZlJwakQ4NVNZNHczZ3lhWC1VaGc4TmtmSWlSdmZ0UUdSMVNWSmtRT2tES01sR3ZXNQ?oc=5",
       "source": "MedCity News",
       "sourceId": "medcity",
-      "date": "2026-12-20T22:36:31.000Z",
-      "snippet": "Bean’s seed round was led by Headline, with participation from SpringTide Ventures and Mother Ventures. The post Bean Secures $15M to Scale Childhood Obesity Care appeared first on MedCity News."
+      "date": "2026-12-21T05:34:28.000Z",
+      "snippet": ""
     },
     {
       "title": "After ASH Data Reveal, BeOne Looks to Change Standard of Care in Rare Blood Cancer",
-      "link": "https://medcitynews.com/2026/12/beone-medicines-brukinsa-first-line-mcl-btk-inhibitor-ash-onc/",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWmczMDczcTFCdFBVZGl6TGxpTExMb3VMQ0dHbGlYYk1HQzM0M1R6SU9BaDBBWGxUYi1lRjRhYTdtNUJrTWNDWllTZWkzRzd2QmJ1eGg0cG5kU05VUTl1d3Rad3VJTW51NklGVXRlVVYwdXF2dUFxX0oyMTRLUUQtdmJ4YXE3VjBYMnpJQktWdE8zcVhJZzZzUWtR?oc=5",
       "source": "MedCity News",
       "sourceId": "medcity",
-      "date": "2026-12-20T14:58:54.000Z",
-      "snippet": "BeOne Medicines’ Brukinsa significantly improved overall survival compared to a chemotherapy regimen in previously untreated mantle cell lymphoma, meeting the main goal of its confirmatory Phase 3 trial. If approved in this setting, the BTK…"
+      "date": "2026-12-20T15:15:01.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "Jim Martin",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nQ2Z4cW9OWXhKQ1JEc0FRX1k3V1o4M3dzR0diOXJrallSUnRWUkkybWNKUFVJa1ZSUVozc3d4N0o1SHVUUDNacmZpM205eEE4MEEw?oc=5",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-20T14:51:19.000Z",
+      "snippet": ""
     },
     {
       "title": "Preventative Screening Can Save a Life",
-      "link": "https://medcitynews.com/2026/12/preventative-screening-can-save-a-life/",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1adlFJTG5VMG9yeXBweE9zWHVWMm9oSGNEemJXbE9PZXMxSk04VmtIZ2w4ak5WbUcwdUUySFNnblo2LXZ0Qk5zLS1oVzE0dFhMTW1KcDhkaWQ4MDh1ampzcVdwaUtYZFEtc3M3QlRyejE4NmJtTFBNclpJSQ?oc=5",
       "source": "MedCity News",
       "sourceId": "medcity",
-      "date": "2026-12-20T14:47:00.000Z",
-      "snippet": "Blood tests may present a desirable alternative to traditional colonoscopies — but easier doesn’t always mean better. The post Preventative Screening Can Save a Life appeared first on MedCity News."
+      "date": "2026-12-20T14:50:43.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "Dr. Ayesha Appa",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0tajcxTUw4Zkdvd0Z4Vk55aFF3bTBBZjNaR3loREM4TjhGTmx2QzM2Mk55eEI0eWwzbkh3eG5tOXVQWWtBQUlOZGVyaXdrbVlB?oc=5",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-20T14:16:28.000Z",
+      "snippet": ""
     },
     {
       "title": "Kratom is Driving the Next Wave of the Opioid Crisis — and America Isn’t Prepared",
-      "link": "https://medcitynews.com/2026/12/kratom-is-driving-the-next-wave-of-the-opioid-crisis-and-america-isnt-prepared/",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR3hSbEkxa29vajZNUVFjcWV0djVvcUUtNE5xNGxFM2NmRS1OTmJmdDhZR29QeTFhWVBpdV8tODlFRnJjejc5TXlFR0Q0aF9xMUhYU1F3ODRCSVdjalNmRWZaNFhNMnd2REp6c1pyb0NaSFMtZ0NxSy1IX0JPekRyNmFEa0lCQjBNdnN3c1I1aXE4aTU4NV9ac0RYQ0ZGOEVyYmozdjFabG05eHliWHdSNw?oc=5",
       "source": "MedCity News",
       "sourceId": "medcity",
-      "date": "2026-12-20T14:11:00.000Z",
-      "snippet": "Many have never touched heroin, fentanyl, or pills. They bought kratom and 7-OH products for energy or pain relief, with no idea how potent it was or that it could cause dependence. The post Kratom is Driving the Next Wave of the Opioid Cri…"
+      "date": "2026-12-20T14:15:43.000Z",
+      "snippet": ""
     },
     {
       "title": "Elucid Raises $80M to Advance AI-powered Imaging Platform for Cardiovascular Disease",
-      "link": "https://medcitynews.com/2026/12/elucid-raises-80m-as-ge-healthcare-and-iag-increase-investments/",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOTVDMTV3M3RCTEkycHpnY1FHSWFCa2FuQ0Q2cFBRczkyM29TWDR3ZFJkQlV4UFdsRmRHUFllOUtXNlBXbTFrXzJvdGZzMHVBbml6aHd1M3B3VVJpNk1YdEgxbjdaS2pobkVnbWc0Q2lsTGlObmtBNGhDWUoyVW9sN2xCX3U1T1FyZVhNQ2NsMWlIQXFja0ZlMUJFbjM?oc=5",
       "source": "MedCity News",
       "sourceId": "medcity",
-      "date": "2026-12-20T14:08:00.000Z",
-      "snippet": "Medical technology company Elucid raised an upsized $80M in Series D financing, backed by GE Healthcare and IAG Capital Partners. The money will further commercialize its FFR-IQ platform, which is an AI-powered imaging tool that helps physi…"
+      "date": "2026-12-20T14:15:43.000Z",
+      "snippet": ""
     },
     {
       "title": "Novo Gets FDA Nod for Obesity Combo Drug, But Its Most Competitive Feature Is Price",
-      "link": "https://medcitynews.com/2026/12/novo-nordisk-obesity-glemway-semaglutide-cagrilintide-cagrisema-glp-1-amylin-nvo/",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdHRfUHZHNGQxdHdnU0dqc0pRTHd2dUI0U1RlYU1WeDNZUHRjSDFwN3ZjMElaMHVUSEpUNDJFUkttNGMybW1UT3lvdUFHdGJ2VDdleVVxQ0k0RVRkYVJidjktM1NyMnMydFNTUGFxMkN0RmlGeHZlREZGV1IwUUdhYzY2d0dxTXFPc3FfWDMwOUs5OXRndGFzdVVLQURfdjc4bTJHWHJaOFotSnlEMnJiREE0MA?oc=5",
       "source": "MedCity News",
       "sourceId": "medcity",
-      "date": "2026-12-18T22:46:46.000Z",
-      "snippet": "Novo’s Glemway is a next-generation obesity drug comprised of two peptides. While the greater weight reduction achieved by this combination was sufficient to secure FDA approval, Glemway still fell short of Eli Lilly’s Zepbound in a head-to…"
+      "date": "2026-12-18T23:03:24.000Z",
+      "snippet": ""
     },
     {
       "title": "UHG’s PBM Restructure Signals Another Shift From ‘Vertical Integration at Any Cost’",
-      "link": "https://medcitynews.com/2026/12/uhgs-pbm-restructure-signals-another-shift-from-vertical-integration-at-any-cost/",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLUxkTmo3b2pWRl94S1hEOWVGMVZjZHpMdlJEY1NRY0pRVjh6RlRkMWVFZkl0MnEyZnl3NXlLS0hqd3VKcGdzemVWaXFxT050NmxXTHpqa0txZ0piN25vVW1JbVJNcGhRazIwRHBhTXdWTENMLWdrTXFtMlYyMzNWVUZEaXFBVWhZa3ltdmIxaS05b0VLVF8ydHBRRWpEMmhSN0dxckZLWElBUVN6UWhCZXRiOA?oc=5",
       "source": "MedCity News",
       "sourceId": "medcity",
-      "date": "2026-12-18T21:45:41.000Z",
-      "snippet": "UnitedHealth Group’s PBM restructuring reflects a broader shift away from traditional vertical integration amid regulatory pressure. The post UHG’s PBM Restructure Signals Another Shift From ‘Vertical Integration at Any Cost’ appeared first…"
+      "date": "2026-12-18T21:59:01.000Z",
+      "snippet": ""
     },
     {
       "title": "AMA seeks common foundations for state health AI sandboxes",
@@ -657,36 +769,20 @@
       "snippet": ""
     },
     {
-      "title": "Why More Deals Do Not Guarantee Health System Growth",
-      "link": "https://medcitynews.com/2026/12/why-more-deals-do-not-guarantee-health-system-growth/",
+      "title": "Cathryn Connolley",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ITkxFSlRvV2VCUmVEakFaNFV1dEEteUZXQThiZXpyNHc5NFhFaE0xNkJsWk83WWFVTXpSY2hOVmlZME1pUDZQbU1FYlJGWlUwMmVFVA?oc=5",
       "source": "MedCity News",
       "sourceId": "medcity",
-      "date": "2026-12-18T14:30:00.000Z",
-      "snippet": "A health system should understand where it can improve care and build a sustainable business before deciding what to buy. More transactions alone will not deliver that result. Leaders have to choose where to invest, what to improve and, som…"
-    },
-    {
-      "title": "AI should sit 'silently' within EMR workflows",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYjZiSTdYQi05SkozM19BYU1yQkNmN2FWV0doZjF1VG1lRkxOcnBaOXRMTXlObkhqbDd5WWNpTlk0T0JkSUNlZ0ZfUUh6R3hRb3pLSmEtQUFfeEkwdEpvM1hQc3BKTjFsai1lTDJkQ0JLQUlnWDhrcmlyd2RDbWU5WjJ3cVdnM3dwdklsdFR4dC0?oc=5",
-      "source": "Healthcare IT News",
-      "sourceId": "hitn",
-      "date": "2026-12-18T14:28:00.000Z",
+      "date": "2026-12-18T14:33:00.000Z",
       "snippet": ""
     },
     {
       "title": "Smirk Health Raises $12M to Put Individuals at the Center of Health Benefits",
-      "link": "https://medcitynews.com/2026/12/smirk-health-raises-12m-to-put-individuals-at-the-center-of-health-benefits/",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOam9HRlgxYU0wWUdERjg3TDgxNUI2ZUVEdUtnRUxoMFdFZ1FsS2NBQXZkWTZoVGhhVnp1RllXLW4tNU1xTTI5bVVyNV85S20xVlV0NXpiQmQ1R05sMGR4Yl9NeDZBWGRlbzNmZGZGVjNhaE5hbDNpX0lCcUIwWVhxakdzVWlVX3h6X0RmMXFYRUNpZGRPSldURkVhUzNmQUxUejlhOEN6aF9CdXNx?oc=5",
       "source": "MedCity News",
       "sourceId": "medcity",
-      "date": "2026-12-17T23:14:46.000Z",
-      "snippet": "Smirk Health’s seed round included support from Stand Together Ventures Lab, City Light Capital, Stellar Fund, Plug and Play and Brainstorm Ventures. The post Smirk Health Raises $12M to Put Individuals at the Center of Health Benefits appe…"
-    },
-    {
-      "title": "Airfield Bio Launches With $285M for Clinical Trials of Dual-Targeting COPD, Asthma Drug",
-      "link": "https://medcitynews.com/2026/12/airfield-bio-copd-asthma-inflammation-bispecific-antibody-tslp-il-33/",
-      "source": "MedCity News",
-      "sourceId": "medcity",
-      "date": "2026-12-17T22:47:36.000Z",
-      "snippet": "Airfield Bio’s lead drug candidate is a bispecific antibody designed to inhibit TSLP and IL-33 as a potential treatment for COPD. The startup’s Series A round was announced the day after GSK struck a deal to buy Clement Therapeutics and its…"
+      "date": "2026-12-17T23:26:01.000Z",
+      "snippet": ""
     },
     {
       "title": "AI makes chronic disease treatment more precise",
@@ -713,36 +809,12 @@
       "snippet": ""
     },
     {
-      "title": "VA migrates data intelligence platform to Oracle Cloud",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWDZvcUVtOWRZZDJoVnRLX3p3dVZ2U1p0eFZDcDRfS1Zoa084bUxVZmJtTGRFVG9sa0x1dUJRc3gtOHI4X3RVVmM2S2h3cTczT0hRUEpKQXN5MV80cjFPWGJmYlk4bndHdzh0QkM1aUxEV1ZRNXdyYVpkR084dG1sLVdxdTFzYmdyVktfSkwzX1FUNzQ?oc=5",
-      "source": "Healthcare IT News",
-      "sourceId": "hitn",
-      "date": "2026-12-17T20:45:45.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "Bean raises $15M in seed funding for pediatric obesity care",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRmp3M0hoOEhEckRNbWQzTVdfbmdVdzVNRlFGZ29WQmZBLWpWbzBveHpGS2txSU5TWlVpdGFfUjg1RnJ0N2hwcEhRZVZSbHJUUE1TaGd1UnlWN1pUdUNzSWh5WFlZaHZwT0Z0dmxYamFNdkI1ZzYxWmZEWHREekR5NG5aLW5kOVd3ckxGTmJlN2c?oc=5",
-      "source": "MobiHealthNews",
-      "sourceId": "mobi",
-      "date": "2026-12-17T20:31:45.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "Providers may need to outsource revenue cycle work",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb3V0WDBGbHV2M29GU3h6NThxYUxJRkZhNEVJb29scXhkbjJTUURsSHhIVWJCU2NpZXBBYlRfcHNublMxX1VCX1dwazdXWmFPdHU4OTB6RlpJTmRuTjJhWVdUbWZxNzBSanhoR2h5aDB4dXdxVElfZ0FqTmFLUVJTdVQzbHlyQm9KNmhRUQ?oc=5",
-      "source": "MobiHealthNews",
-      "sourceId": "mobi",
-      "date": "2026-12-17T15:06:39.000Z",
-      "snippet": ""
-    },
-    {
       "title": "Is Big MedTech Selling the Category Short?",
-      "link": "https://medcitynews.com/2026/12/is-big-medtech-selling-the-category-short/",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44VTdHT2JzNHN2MVpZaURDVHd0Z0VUQV91b0QxNktiYU9Qb0RlRkxVUDE0b3M4dTFvV0JWNlJIeVJlTmNSZkl0ZlVHLUdMNjlGaW5QT0lZX3ljQ3hLbDBMNGhmb1JQRnRfVWdiZjV1NlRCNlJvNDV4emJjLUJ0bUk?oc=5",
       "source": "MedCity News",
       "sourceId": "medcity",
-      "date": "2026-12-17T14:24:00.000Z",
-      "snippet": "Pharma has learned to sell the dramatic. MedTech has yet to learn to sell stability. The post Is Big MedTech Selling the Category Short? appeared first on MedCity News."
+      "date": "2026-12-17T14:24:56.000Z",
+      "snippet": ""
     },
     {
       "title": "SingHealth to trial explainable medical AI",
@@ -753,27 +825,27 @@
       "snippet": ""
     },
     {
-      "title": "Beyond Efficiency: Rethinking the Role of the Care Team",
-      "link": "https://medcitynews.com/2026/12/beyond-efficiency-rethinking-the-role-of-the-care-team/",
+      "title": "A Catalyst to Transform Ambulatory Care",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE50NmNJamgtYkE3QlF3Ymw3WnA1OVI4cHdublhkLVBvNFN2SHVDVm1qenRQV1B3Zzl4WmxXbFpYX1M2UzdFcjJlUXNVbGNZQW4xTU9mZ2pGLW5qVnUxSXhsYnhLaFZQTThtWTIzYnVFaDB6LXl0VFZGRHdyeEM?oc=5",
       "source": "MedCity News",
       "sourceId": "medcity",
-      "date": "2026-12-17T12:30:00.000Z",
-      "snippet": "[Sponsored] The future of healthcare should be defined not by greater efficiency alone, but by a more human approach to care. The post Beyond Efficiency: Rethinking the Role of the Care Team appeared first on MedCity News."
-    },
-    {
-      "title": "Major Victoria health services hit by cyberattacks",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaGpHU1VELUZ6aHpoWXEwSzg5c3lSc1FlX29LT1VBZnJMeFFxMHZpVHBYZU5JRjJrV09ZZ2x6REFlSkhLVWdHUDhqNHNTcUFzOXhySUpzd2t6cnAxck9nRFZZZFRvaTFIQ1JnZEF0VE1TWV9nZ2RzOWJMR0YxVy1tNzhRMkhObHptVkRaeEw5Z0MzRTg?oc=5",
-      "source": "Healthcare IT News",
-      "sourceId": "hitn",
-      "date": "2026-12-17T02:25:58.000Z",
+      "date": "2026-12-17T12:34:55.000Z",
       "snippet": ""
     },
     {
-      "title": "Hiring won’t solve health systems’ access problems",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeG52OFFVQlhsaGVRSkZRczZId3NUaWx1TXowWkVrSzhqajhnUE9zOGZBTjUxX09QbUpoNFd2T3lMbnNNdDlTX1Z3QzRjVXF3cFNMV2dBX3FxeDhPeXJBUy1HczNJLXdwb1ZKUm5PWTQyM3lmMWc3bWV1b1NXNEgxMnR1VkFRNzZEOV9PNFFUZ0l0cGc?oc=5",
-      "source": "Healthcare IT News",
-      "sourceId": "hitn",
-      "date": "2026-12-16T19:10:15.000Z",
+      "title": "How Can Mayo Clinic Solutions Studio Help Unlock Your Clinical AI Breakthrough?",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa01mSFludGtXdmNRV2xGMDdVeUhhNzFpNUd2ZEJzTmxtTGVqNEtwbmdQM3JwUmVuSzJLSFF0cnJ3VlFMVC1RRlhVcl9waGFGaFFyaXZNQkpFcTFGTzlNdFZFLWlxMTVmem80X25WNUE4RGIyRldndWZJY0JrQXNMLVdtaXM1dWRkZXJWdWprbjdMc3NSZTltTDlUM2xVbU5ueVkwTFdwbGFfNXM?oc=5",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-16T21:32:09.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "Report: Frontier AI Models Practicing Medicine Fail Most of the Time",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcUJ3X0thejIwVi1KY2hXVVJMZmszVGZocG9FeVp4NU0wMVk4aVpBVXdLUDFYQ0Y2bnlDeUFPVlBFU2YtVUdDYUQ4SDdPZEI1UDNMd0tuNDFMQ1c4MDRiY1FTUGpqaVNuT1prMzBpYVhESnd3Mktrek1xaTJaMjJzVlVSSm1MS0s3cUJGY05MdWN0LWpkQk45MGhmeTlXeERFeVE?oc=5",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-16T21:21:51.000Z",
       "snippet": ""
     },
     {
@@ -785,43 +857,51 @@
       "snippet": ""
     },
     {
-      "title": "At Mayo Clinic, nurses shape the future of their own AI",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdGtaX1pDY1BCRF9OSFdpVFZZVjBfS1lxdnM4Y2VUaXlBcGFtRlhVWUFmQlJUYnh5TGVJSWRCZU5MYnpLd2c5ZWVib054elI2bHFfaUVtdHlkMmRNano3VmViaFJocWxWRURYS1dmY3ZsR3VmYlFLT2dDZUVwY0tYTE1VclhTUzlRTnc?oc=5",
-      "source": "Healthcare IT News",
-      "sourceId": "hitn",
-      "date": "2026-12-16T17:04:42.000Z",
+      "title": "Biotech Showcase 2027",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DWWlMRVlKZFdtcEZmcENjQ1pjRTRfOHplNXFwNGQ4ZVhPTHZ5QzYyb2tPUWRCVlBucWx6MEdQT19aT1JYNnFOZWszNnhCc1lwNk9Ec2F0dURTTS1EMHMxWjQ5UFc?oc=5",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-16T16:38:55.000Z",
       "snippet": ""
     },
     {
-      "title": "ATA proposes policies for integrating AI deeper into virtual care",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNnRWQ2VYNGtVUUZ5RHBIUDFsNlZLMjRqdFZhNl9Fa29rWWNQX0FZbGdjODRaejdoNG1vbDZDUk1tbVI4dlpOR0plZ2hJMmpwVmEyTTRCMFdWcFlqemNZalFUa1hDU0daQ0F2SThvYlVmV2FXZkVLTHB5NTZZMnVnSXJMcktTY0lKYmx4LUtjd0QyMHRxaFJBc0pn?oc=5",
-      "source": "Healthcare IT News",
-      "sourceId": "hitn",
-      "date": "2026-12-16T15:09:15.000Z",
+      "title": "A Telehealth Rule Gives Clinics Permission — It Does Not Give Them A Program",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYTd2bFFhdC1FRjBFbVdVSXhmanlqNFZuZDJPdTF3NURYa3RDNzhWQXlGYXF5b1N5RzY5c1lKVXZUWnVEMTBoeEZLX0FvNDRVd1lycnZNWFdWcU9xWWtaNFBiMjB0QnE4ZmpPUG5NSEpBeU9iaUM1RkJ4d2dVRTFfaUpxSDRzRk5rOU5LVFFRSHdSelFWOTNvOG9lWFNpVVY0S09ocmFrSQ?oc=5",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-16T14:39:50.000Z",
       "snippet": ""
     },
     {
-      "title": "Workforce trust determines healthcare AI success",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRkZJTEs0RzJWbjQzOWgwMjg0ZDV4YmNGLWRQcVZoRFZHMUJYZmt4dFdRSlplT0VDX0F5SFJCd0x3c2duNTdqeUh0cjBPYVJVTDVXVHA4RlNfeUxRV1U1R3FJUm8tVEN2VHNyRXpwbEdCN3dlY01NUU55Z29abkdnZVRYTHMxVHRNRzlBQzRn?oc=5",
+      "title": "Can Too Much Health Data Be…Too Much?",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11cUZGUnhPVF9qSkd3WVo5TEppTVA4Q1VEeVlQYVpOUHBiUEdGVzRzMDM2UURINmtsUlA5alpJQjZyZ2ptbVEtRlBvY3hyNTU3cUZFcXpYbldQNzEyNnFJZnNDV1dCdGlNbXE1OUJTb2VuLVJLWG4w?oc=5",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-16T00:04:29.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "WellTheory and Rightway Partner for Autoimmune Care Support",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLWVKZlNnd3JXX2UxZ2pVbFhDdEp5aFZCdTRzQkF5ZlRGTVFiNU8xNUVQSkFET2c4TzF2SDE3eW5tOFllTVJLYXJxS05YQWUyZllYRGFNOVJmNlhyc3p3cllpZ2Y0a2RzNzFIcnQwY3Fla0J5MFhnSllxWjRxX1FtQ1ZvNE9lY1FxeHkyRXdXemNrOGJzWWIw?oc=5",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-15T23:19:28.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "FDA Decision Makes Grail’s Galleri the First Approved Multi-Cancer Detection Test",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLWdMQmJ4RXFVRVc0LXdFcUZwUXVQVlBWcWdRTkhrdFR4QjJVeV8zLWJHNFd1eXpEb21lN2VRa0ZSUzRRX2VfOHRCd0QtemlaaU50cWdFby1YWXpDcVJMaFVYNjBOTUdSMXFTVjVOZzlxNFVnTDRUMUkzMGJxUEJ1dlFkMlFwMmN0TVJYTmJPYXB6OG5fM0RfbFpCN1NmWnpBMk1NVXNVVURfa2ZJeHJ4MQ?oc=5",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-15T22:34:28.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "Executives share their biggest fears about AI in healthcare, Part 1",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLXNmWnRCVHhtaFZxMS15N1oxZ0tLQkhwNWpiZi11R1Rpa3pWUTU2Tjg5YWIwbWdHbzhVVzk5UkdpcUFwWlRDdG1jS0phNmdKNWtSb3hQNFRWUFd2TDlOY2JnMUtpOWNjVl9RUjFrU0ppZE14Y2FaNWQ0Y1daUlo4aThSZTJCalF3VGVadGs4OXVSbVlrQlFWMkRUWE50MXFT?oc=5",
       "source": "MobiHealthNews",
       "sourceId": "mobi",
-      "date": "2026-12-16T15:00:30.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "Predictive analytics enable preventive care",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOWY1eXR0aXJZQmhKVEw2RzBSQXRtck1jUGZZaWRBTlgxcDFmX0p5WllzenFEQ3I0U3RkenpiN0pTa0NUaGRsLVdaaXFZaTBZY0NfamRBdUhkSGZoUFlJaEV1bGJBTTYwUWpta3EyY2FPTGl0czNTeXVYR3VtN21hS29WVHJOd3c?oc=5",
-      "source": "MobiHealthNews",
-      "sourceId": "mobi",
-      "date": "2026-12-15T23:37:31.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "Rural behavioral health access gets a boost in North Dakota",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaEpmOUlRaGVGQmF2UkRDckZFdnJHSWxwVHE4WGxSZ2stZjJKQ1BoOThUTkFyZ3ljczdLUXNpeXpHM1RTMGZYRVVwRDZReF9WQ2xoajdhdGROZXg2ZTBDeW9zR25tZlhZNUpVZzVtcGVPRmkxUm1vYy1sMmNmRjRkUG5NbFBrWUl5bGlGWGo0Q1QwZUk2UnBGMA?oc=5",
-      "source": "Healthcare IT News",
-      "sourceId": "hitn",
-      "date": "2026-12-15T22:01:00.000Z",
+      "date": "2026-12-15T16:45:49.000Z",
       "snippet": ""
     },
     {
@@ -830,6 +910,30 @@
       "source": "MobiHealthNews",
       "sourceId": "mobi",
       "date": "2026-12-15T14:58:42.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "Chad Powers",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qdXI4eUdRZERWMDdwUU1WczZmT3EwQy1qRkJRb2duOUVJRWhjZjU5WGh5MmEyeVZQalRQWUZWQThkZ2Zsc1dnSUpCOVViZllJV2c?oc=5",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-15T14:22:28.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "Could your toilet be a health tracker?",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwUHVTcVY4Q3lRcUdqZm5RY3RGR3hFVWFvMHpnY0ZBQk55LXViS1hXSnJvX3dHME42aHVJcDVMWC1zNnN1MFhXazdodWVpNXJTYVREVG9tc3h2alZQUmlPM3BOR3BIOU1KNGVULXM0R0k0YXZ5UW9qN0ZRV2xtNUk?oc=5",
+      "source": "Healthcare IT News",
+      "sourceId": "hitn",
+      "date": "2026-12-15T14:08:00.000Z",
+      "snippet": ""
+    },
+    {
+      "title": "Suspect in ManageMyHealth cyberattack arrested in Morocco",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMk5OYy1HdW9MazVhUVByNEpWMEZ5VjNPZ0I0T3VDZkJWeHB5NHJ2My1Wa3ktLXlDckxMZW8wQWFHRUxQVDlvVjNkQTFDdTRnS05Pd2xJdU5NWkpvM3VDcW1hM1BrN0dSQktRUTRUR0dJUjN1bzZPSGVmck5sZndwaTdQTFJDOGZLUG9IbG9Yd3hOclV1UWstdA?oc=5",
+      "source": "Healthcare IT News",
+      "sourceId": "hitn",
+      "date": "2026-12-15T08:45:27.000Z",
       "snippet": ""
     },
     {
@@ -849,6 +953,14 @@
       "snippet": ""
     },
     {
+      "title": "Can Electrical Neuromodulation Therapy Replace Migraine Drugs? Kaiser Study Adds to Growing Evidence",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOamNSQ1JoZ0l6WW1DTlo0alpuT3dtWnAwTXUxRGN2LWlRQXQybWd1bkh0UGphczlrZ3pENG1CN1d6ZzZiUFpidWM0Rklxei11TkpNR1dFTXRqcmlpV2dDZjhndmpDTk5JNFNidjRMUmk4bGl0THNPRW5wUFVKaVVFVExkU2RWTHVNLUE3Uy1qVlJjS0tQU2J6aXJTY25lTmNyd2JvSUhPQVVPTFMyZThCU2VnUjhOWGplUjg0OEtfOENKN21EUFNoaVNNY0Y?oc=5",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-14T23:04:11.000Z",
+      "snippet": ""
+    },
+    {
       "title": "RefleXion Medical raises $130M for next-generation cancer radiotherapy",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdGF6VnIta09uZjNjdm9PcTdiZ1luLXBMVVh1dFZoLTQ4NzA3MmJzc1lPZDRfZTdRSlI0bTdxSVd6UmJkZkVfMmctZ19iMVRRMFRsZW5GZ012bU91NVhSdkFoeGdPMmpiRHpLdk5FMnlPal9XalBwS1BqRExyMkZOWU5PVFBpWmFFd0ZnZy1LUllTMHlzdXlVUy1odWhMN3dPQmFr?oc=5",
       "source": "MobiHealthNews",
@@ -857,131 +969,19 @@
       "snippet": ""
     },
     {
-      "title": "NUS researchers turn clothing into wireless steth",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd0dQMjdqZDdHMGF1ZE95QWRCVjJEM2pyMWd2d1ZwaF9yZ3plX1B2TTFGdjRkUEhaQ05rZ3FIOUdFQ2gxMmt3clVQcmQ3ZUJheTh4bVl4dzE1NXFuaVlRVmFHRTlRYmxwWXl0MW9qM0hqb0dhZDZCSDg5NF9qd0psVkF1Ymx0S3ZEWkRpZlJR?oc=5",
-      "source": "MobiHealthNews",
-      "sourceId": "mobi",
-      "date": "2026-12-14T01:29:05.000Z",
+      "title": "Leah Grant",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BRTRoS3M2TWs5N1k3SUtkSVY1eXByOHV3Q2N5RURRWXZWenl4NVAzQVdhdWZCSjNPV2liQXA5TVZJNklUZjlKcEhWMWxuMGs?oc=5",
+      "source": "MedCity News",
+      "sourceId": "medcity",
+      "date": "2026-12-14T20:47:09.000Z",
       "snippet": ""
     },
     {
-      "title": "FHIR coming to QLD, Vic aged care services",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQkFYZEhsQ0lzZU1mdDVQdGktVFE3SEx6akNlX3k5NHM5SHQ1aGZjSVk5Y0oycm9DcHdRM0s3bUtzNEViR01RLUNBcjZFTVh5MnNZWk5pQUdLV01MZ09ZcEgySlNibXo3RV92YzlTLVFpZnkyejFKMDgxS0oyRFlzQl9RbW80V3c?oc=5",
+      "title": "How AI phone monitoring could help older adults at home",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOXhiTlR1Rmtvdk1qZVptUVBpVUdsUTAtZWt2bmpGNzVXUnIyWjBLY1gybEdIYzAtMk92em5QTHBuR2tuNmxGdE0xOTcwcGJCU3FRamtTYlpiS1VncWxaeVdFc2hpbldXUHhfMjBicHVQV3RJZmlJTnBXVHNsUERYcDBwZXRzVW41LXBWMkZWOGZQdkZJeGc?oc=5",
       "source": "Healthcare IT News",
       "sourceId": "hitn",
-      "date": "2026-12-13T08:00:00.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "What's next for mental health AI in Hong Kong?",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdFVMQVhzMnRwa3VPcWhRMzhubE5vLU44eC03T0Q2RDctdW9kS2ZCN0N5T1NtSG9RLW5rUS1CYkwzNkdFWnF5bFpmbDZuU0RWZXNOSV8wbVg5VXFtMEdDM1pxakdNQnlqUkxwZ2d3d2s0bThQaG5SV3hGaXM1VWF2Mnc1SHA?oc=5",
-      "source": "MobiHealthNews",
-      "sourceId": "mobi",
-      "date": "2026-12-13T08:00:00.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "Inha University Hospital gets real with its digital posture",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM2ZCeHRTd1FsTTRkQTIxdmY5MUVTMXRZTzh5WFNfWXJLZnlvLVJiLWFyQW9jY3U1YWV5N0ZMMUNHY0hsV1lzN0hIZ0UtcTBIMEdRcHpSbVVHWm9ERkc3STdfQmdRRWUzbU5zWXNoUG5VRG53T3YtNXptekRRVFhmeE1VQTZUWE5Xc0JGMURmc2szTXpVYlZ6S1hFYXowXzQ?oc=5",
-      "source": "Healthcare IT News",
-      "sourceId": "hitn",
-      "date": "2026-12-11T22:22:00.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "AMC leaders make the case for tougher hospital AI oversight",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNTF5SWUxZk9NbGNTVzlpWFlWbUEtMWFQOTVKQjJUN0RKck9GWlFUN0ZXNmNQaGZ6Vy1OQTlURU1vaDJsSm83RlhqNWxOelVpQjJxa0F1MGlpR0lDYS1BLWh5b3ZRNzFBOEIwbHhHZS12SE5LS2RIRnpiVTJaVVRZVzhXVjA5RXNERlRrQ0dkQkswT28?oc=5",
-      "source": "Healthcare IT News",
-      "sourceId": "hitn",
-      "date": "2026-12-11T17:50:40.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "Q&A: Wolters Kluwer Health on AI in healthcare in 2027",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTW8yWUpuczRXUXR6OVZGYndGenpQR01PdFlCUWRqanl4OFRWWDE3LVptSHByQnJTM2hOTi0zSmZMZmxlbEtrNlFKUlBWWV9BOExOSmJVd1YyYV80RDNoanlaMUhZX3NmTkJFTmh1ekJfVnJCMHJjcXFBQ2RxN1JVQWhUcmxzdw?oc=5",
-      "source": "MobiHealthNews",
-      "sourceId": "mobi",
-      "date": "2026-12-11T16:09:45.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "AI governance can help increase health equity",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOamJpVmYycTVPRm0yVmFXSEhJY0IwcnFQeGk3aU95UXF6emFVZ1l1OXlKeTZ4WTRoUERldG5XOVd3Q1FMaTQ5WkNwTWNZN04wY0RTeVJmNnJwTjVOdUhEa3cxUUVlQUV4VVppZDhaaHBZNHFST0RaajhsRFM2OEJRYm8yclF4THh2SWc?oc=5",
-      "source": "MobiHealthNews",
-      "sourceId": "mobi",
-      "date": "2026-12-11T15:04:22.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "WebMD Ignite brings ChatGPT ads to health systems",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNa0llVkVWN1piV3B5WTUtRGt1UTU0NWRHMzZOSWYzT0ZfVXJIV19TQ0V4amMtS3p6b3pEOVVlb1hiNlVVVVV3V0pCaUF4d1VMbkw1anFXMkFqdFd3anhERDk2dlU2OWszalR0UnVkZ0JfZGwxZC1zOGtXalZxck1vbHlKLXpYUy1TX0xiRg?oc=5",
-      "source": "Healthcare IT News",
-      "sourceId": "hitn",
-      "date": "2026-12-11T08:00:00.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "AI agents may be at an inflection point in healthcare",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONVV0a2x3bnZWRl8xbGNXVlprdEdsVVFaM1hScnZNM3NsUEVSM09la09CUlh3NTFtbng4aXR1WkdDZGg5TWNRbzVfRnFGaFhRWHZ6cUkzM091MkxaN2RRNkhiUzdaQ3FiQ001R08zMW1uWldSNHBsc200YWNtOXpmME5WZ0lzM1AyN3JV?oc=5",
-      "source": "Healthcare IT News",
-      "sourceId": "hitn",
-      "date": "2026-12-11T08:00:00.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "Oracle's Larry Ellison testifies before House VA Committee",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY2I3VDdvaDdpUmZZU3dJRHVYYTFkZWhDeVhZbHZKc1AtRzlqSEZYLW1OVkRVbjVjekNYNzRnMlV3SVllTWtqY3FDRkd4a29oMmNNaU9GcWZ6aVFUMlA1NUJTUWNDM0lzdTNsR1BlQWpZUm54enFidUZ6SFVrRVZzVDNXQ09Lb25SQkRaZnJtMTJRUQ?oc=5",
-      "source": "Healthcare IT News",
-      "sourceId": "hitn",
-      "date": "2026-12-11T08:00:00.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "Building a sustainable digital health ecosystem",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY24zUEpwNFUyR3hrUFhTMXBjQ3NTaVljdEdHYWQxaS05YjRta0Fzdy1lanQ1YkRxOG01YWFmMTVGc2xwbHUzeVYteGpmNmlpSDNGOFhyRmZ2M3BsUjloMXV0MHhRcVpwV1VMSFY2Rmg4UUxUNm9YS3BGUmpUcUNhaHpCNXhKeGg1cldfdmRPSmE?oc=5",
-      "source": "MobiHealthNews",
-      "sourceId": "mobi",
-      "date": "2026-12-11T08:00:00.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "Ascertain raises $24M to expand agentic AI platform",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZTdsT2tsaDZvNDBpWHc4SGtYWnk5RnlRbDF4U25vN3dlRmpzVjhQUnM1SHcwXzdVZmJFMG9ITUp3bGxRa3p5Yll0XzdNMDNtdGhNZ3BHMkhsZjFWdG9VV01QMkdVN0VzMUtlYzlyTFVfWExrNnFsMlNDbmdCREx5bnhJb3dmMEVuRTZB?oc=5",
-      "source": "MobiHealthNews",
-      "sourceId": "mobi",
-      "date": "2026-12-11T08:00:00.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "Sensitive patient data copied from Monash IVF",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQnUwVmJJVkY3SlNudjFEREhnM05XZlZmWUhGdTZ1a2FFMllfTFpZZXZFMWlwUUlRUUVyWWx0ckt6WVRNaDY0XzJ1dEkyQnZJWllQTVhmSDdISUxLcWRmX05oUGNSakNjc0pPQVRtNVBnTENyTk1mcU8xa1BBakY2VE5SS1JYeUIzNkE?oc=5",
-      "source": "Healthcare IT News",
-      "sourceId": "hitn",
-      "date": "2026-12-10T08:00:00.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "In rural India, efforts to expand access to care",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQ2lwZncwd2pGZTdSU3lYdDRJSWpYdnFjZ0kzSVhnWTNtOFpvUE53X3VXTUVWM3hxNXQwMjBZZFByaWhnWFJOajNpZkdGeFQzbW5TZDBKT0RCaXBYeDM5UXdaM19QaGhyaXJGeU02dENaUzRiY3FIU0JDM0V3anVHbjZ6aw?oc=5",
-      "source": "Healthcare IT News",
-      "sourceId": "hitn",
-      "date": "2026-12-10T08:00:00.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "Epic teams with Wisconsin DHS to build an EHR for its home state",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVk5ya0N6UHVlelVZZGlwSDhiRFp1djJlbmU0cmI0ZWpHMkpVRFJxMjhxYkoweGQzd052V3RlNThCY05PQWNFSGFkVHBKMlFqYjQ0WlRmLTViaXpLcnNHNHRXT2RFUmZxMXVqY3ZUR0VfWkloTjZWLVotZm1oOTA1cF9uSEZYMDBxVTlxVDIyT0U?oc=5",
-      "source": "Healthcare IT News",
-      "sourceId": "hitn",
-      "date": "2026-12-10T08:00:00.000Z",
-      "snippet": ""
-    },
-    {
-      "title": "A hybrid model for rural India’s healthcare",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XY1RrTW4yNXlXanZvTnV5cWJCem1lMDN1cG01MmJlVVhCVzN2WG5OZ25sWmJNMXBSWVp2X2VUSnl4TlU5ZzdORmhEV2pXSzNiS0pxNUItRGJhS0JOejNjdk45VVZNQ0RodkFEc0twWmo2UE9YVFZLbjJzOUlRdw?oc=5",
-      "source": "MobiHealthNews",
-      "sourceId": "mobi",
-      "date": "2026-12-10T08:00:00.000Z",
+      "date": "2026-12-14T14:00:00.000Z",
       "snippet": ""
     }
   ]
