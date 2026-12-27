@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T00:27:32.057Z",
+  "mode": "ai",
+  "model": "claude-haiku-4-5",
+  "newCount": 2,
+  "sources": {
+    "Healthcare IT News": 1,
+    "MobiHealthNews": 1
+  },
+  "summary": "I appreciate you sharing these headlines, but I notice the information provided is incomplete. The first headline from Healthcare IT News about Victoria health services cyberattacks is clear, but the second item from MobiHealthNews only shows \"Digital Health\" without an actual headline or story details. To write an accurate and useful daily digest for an executive, I would need the complete headline and some indication of what that story covers. Could you provide the full headline and basic details for the MobiHealthNews article so I can give you a proper summary of today's key themes?",
+  "items": [
+    {
+      "title": "Major Victoria health services hit by cyberattacks",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaGpHU1VELUZ6aHpoWXEwSzg5c3lSc1FlX29LT1VBZnJMeFFxMHZpVHBYZU5JRjJrV09ZZ2x6REFlSkhLVWdHUDhqNHNTcUFzOXhySUpzd2t6cnAxck9nRFZZZFRvaTFIQ1JnZEF0VE1TWV9nZ2RzOWJMR0YxVy1tNzhRMkhObHptVkRaeEw5Z0MzRTg?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-16T08:00:00.000Z"
+    },
+    {
+      "title": "Digital Health",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTG11N0NsRzZ2MTdxTG9LZHdfSlFHNmJXOVZTbm14UmdaaXdFRXFkUWpjd3FZM3k1dm95cWdmS3g4ZVl3a05zQVBPX3JIQnJUYXIwSFB4OXl4UnBaUDkyZzJ6N1piSE5ZTVlQNEJGOW53TFBHOW1mU1ZiTmMtcEE1TUUzdkw?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-04-15T23:57:23.000Z"
+    }
+  ]
+}
