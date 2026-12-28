@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T00:46:35.524Z",
+  "mode": "ai",
+  "model": "claude-haiku-4-5",
+  "newCount": 6,
+  "sources": {
+    "MobiHealthNews": 6
+  },
+  "summary": "The day's stories reveal healthcare's dual push toward consumer convenience and operational efficiency alongside emerging concerns about sustainability. Hims & Hers is expanding its direct-to-consumer playbook with new erectile dysfunction formulations, while Ellipsis Health secured $70 million to scale its AI care management platform, suggesting continued investor confidence in AI-driven clinical tools despite executive anxiety about the technology's deployment. On the operational side, providers face mounting pressure to outsource revenue cycle management, underscoring persistent challenges in healthcare's back-office economics. Meanwhile, digital health companies are addressing underserved populations through new partnerships, with Calm Health and Birches Health launching a gambling support program, and hardware innovation continues with novel biometric approaches like a hydration-tracking toilet sensor. The mix suggests the industry remains bifurcated between high-growth consumer tech and cost-pressured provider infrastructure, with AI playing an increasingly central but still-contested role.",
+  "items": [
+    {
+      "title": "Hims & Hers Health adds gummy and oral spray for erectile dysfunction",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNDktWkNKTjJFR1E5WXQxd0c4aWdmRFlHZldpMUF3d1ZXb3RtTk15ZzlkbnFsSHQzUnc3NkRZLUpmMExlZXpYejdveVgwbW1QQ1c1QjFVMndNSHFwQ2lJeHNkallGamN1MjFNOGQycC10QlM5VHpVcUZHenpUd0J3Mlk3aXZyYVBVemU3bzF1MDU5UEhUcmE1eTBPR1c2X1RC?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-18T21:22:33.000Z"
+    },
+    {
+      "title": "Ellipsis Health raises $70M to expand AI care manager",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMWlqVURaV0dDdU9sUlVWRmUzcDE4aFRSckJfUF91ZmhZMjhrT0tCbXVTUzRndmY3cEFDWnlsV1Q3Z3RpMTJBRng3c2xEOGNDUnZseFBNV1VkQlhtUEJVS0JCZlpnSnFZMFBybkhJNEhxTXRGMVBPVHUtUFlzVEljMHNaWUF5TkJjX0laWEpB?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-17T20:56:40.000Z"
+    },
+    {
+      "title": "Executives share their biggest fears about AI in healthcare, Part 2",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN3dVSHYwWTQ0eGVaYm54dVZRRkZIU29EWkFfN2FhVFdfOHRfclMzMXZqTEltelMzdUFfM2Vxend4YlZjdlJfS21nTENjZkxsWUJabm1FNTY2dTVuQTZEc0hzMnRMMG1nUlJIX05VWUlkNjNWZUkxdG80YnlHY21pOVRPSjNWdHBMLVM0aFpzUXBkMHd0LTU1a1lTV0hVRGJz?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-17T17:29:11.000Z"
+    },
+    {
+      "title": "Providers may need to outsource revenue cycle work",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb3V0WDBGbHV2M29GU3h6NThxYUxJRkZhNEVJb29scXhkbjJTUURsSHhIVWJCU2NpZXBBYlRfcHNublMxX1VCX1dwazdXWmFPdHU4OTB6RlpJTmRuTjJhWVdUbWZxNzBSanhoR2h5aDB4dXdxVElfZ0FqTmFLUVJTdVQzbHlyQm9KNmhRUQ?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-17T15:06:39.000Z"
+    },
+    {
+      "title": "Calm Health, Birches Health launch gambling support program",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU0wyMk9xYXR5ajBjaE4zOTdzLWgyb3VCSjlxQk4xSVBDaHc1Q3RRakdnMWN0RktBUzJmU2wyUmJVUXBYTWpqVWZXc1hSWE9Cb1N3cjM1djMxbS1Xb1E5R19aY2JlOExIbVVEWlIzejA5eHBrczZYRWxtMVJyRk10T19PSDE0MWNNSlVfMEd4WEFvWUFPYWhJQ0Jn?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-15T21:26:08.000Z"
+    },
+    {
+      "title": "A toilet-mounted sensor tracks hydration, digestion",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWHI2SHIxVkE5Y3liLXN5cE02RnlfSDF0dXVpUmNrc2lneXhXaTVMUEpUcGdrTE1jNmRBRFpXUDNTdFVtMHdkLXREeUZJc3NNbkhfcFRMS21UVXRiZkxtQUp5VXhnVjYxcXAyQkNzZ1VXd2VDX1E0M0gyMFlUMXppS2h6S2kyZTJhM2FvNTB3?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-15T14:58:42.000Z"
+    }
+  ]
+}
