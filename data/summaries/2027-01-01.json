@@ -1,0 +1,135 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T01:49:31.132Z",
+  "mode": "ai",
+  "model": "claude-haiku-4-5",
+  "newCount": 20,
+  "sources": {
+    "MobiHealthNews": 5,
+    "Healthcare IT News": 11,
+    "STAT News": 4
+  },
+  "summary": "Healthcare technology continues its rapid evolution as the industry starts 2027 grappling with both opportunity and oversight challenges. Artificial intelligence remains the dominant theme, with funding flowing to specialized applications like Case45's $8M raise for precision oncology and a diabetes-focused startup's $17M Series B, while legal questions mount as UChicago Medicine faces a lawsuit over Abridge AI scribing technology. The healthcare system is increasingly focused on responsible AI deployment, with Adventist Health emphasizing ongoing oversight and experts advocating for AI to integrate seamlessly within existing EMR workflows rather than disrupting clinician workflows and identity. Security concerns are also intensifying as the NSA and CISA push healthcare organizations to accelerate migration away from vulnerable encryption algorithms, while the Healthcare AI Cybersecurity Initiative released new playbooks to strengthen defenses. Looking ahead, industry observers highlight telehealth's potential to transform senior care and point to three key trends—trust in science, clinical skill preservation, and the need for thoughtful technology integration—that will shape healthcare's trajectory in 2027.",
+  "items": [
+    {
+      "title": "Case45 raises more than $8M for precision oncology AI",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQnJBOGJqWEFQWDRfbkNoSElGM1VfaHVPWFlBYXN2LUNyem1ubkVPQXd5RFRNeDdZSmVVUTNHU1B0TmlhU0FRUjBnUjZWd0lvaWJSbmNoWEtCMmR6cEZyYW1iaVNYc2FRbWZJV2g4anhlQUdDaDhjenhiSl9mRnZIN2dWam5TUQ?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-31T20:30:08.000Z"
+    },
+    {
+      "title": "NSA and CISA urge faster PQC migration for certain algorithms",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNDZ2WDFUcnBvMlY5RU41TUs1TWJBem9xM0JlT05Dd0xEbGtZX1BsdFVvQS00ZTBZY1RHdG1FSkNlS0FwRHFvcm9ManRiUGZNN081WWV4czAxTklzb3BvdDNYa24tZUhVQm1ZWVdwWnJ5Nmo4YzBOdG51bTRzV1Z1NkxNLWhhQUc0LVpQcmJqZmJGNkhCQzNHM2Q3SQ?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-31T19:55:01.000Z"
+    },
+    {
+      "title": "UChicago Medicine sued over use of Abridge AI scribe",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONC03bmROTzZrd3NTalZUT0NjR0JnalpCazhCcEJWYzR3bEtDUVVCUXpMOTZ3ajdkWTl4TFg1MEJYVTlpM1liSTFaWVlDUmpCSzJici1hQ25UYmJWRlFmcVdCN0lUZ2lqZzVHenlqc3RtUmczeTdoaFhDb1kyc1BLZHlqTF9HeVNRWjRQTFJR?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-31T17:07:09.000Z"
+    },
+    {
+      "title": "Adventist Health pairs AI expansion with ongoing oversight",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZThTbEZtZG52S1FjU3VGY0JuSjFBbU5jVVp0ajB2bWFvX1YyQlF2V0ZqXzhWZml2dTY1MkVBekdEUHpUX01qTm1tTDlZaVZlNEQxY1hfMTduZlhlc3JLMkpEVVpIczV2Vi1qcXhkOFRRX3N6MU9Cb1hOT2didFhxVWtzMHZRdFIzUk96Rk9ERXpfeVJzMlE?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-31T16:00:00.000Z"
+    },
+    {
+      "title": "Top 10 healthcare AI stories of 2026: Fast-moving on all fronts",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYndZX0M5NTBmcTFhV1dqTmx2dVBDYWVNRFZGVnBuZ2JPNjJNaHhsektmY1NIQ2czOUdObjJ5d3c3ZmJjWHRWUUV3SndCX0VDRU9JczBEMzJZMEhSX3MyLTVIMms2eFlCdU9IOTVyNEVWb0ZVT1FiQ0pDWmJLYVIxTW1BUXNMc0JKQkI4Y2V5cUlSZFJpV05sZDR3?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-31T15:50:00.000Z"
+    },
+    {
+      "title": "Recapping the major healthcare stories of 2026",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTVdaQy1HbWNnREs3cUc5bEI4MXZuMUpjdWJhZkRVS0ZjWmVGUTl2M1BMcURnUThqNzNjQlpKLVZ3cS1GYWw5WmN5dk9UT2pkS1l1dHVmQURiejJRaXZMRncyYWJwcnd5ekFkRkx6clJPeWtjdnp4ZmlkeFJXQ3htYUNR?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-31T15:09:36.000Z"
+    },
+    {
+      "title": "Looking back on a busy and eventful 2026 for healthcare",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdEZPNmdpNzFYQ1I1TGdRU2hJcHVvMGlFRjVCNldud0h4M3M5NUxORHRtLWNhbXByUHZ4U2J5MndDQU4wclNiUkVKNkJRaWhFeUplbVZaSnViUjdjSHRUSm1DcmQzRDF2RV9UeE5ZeXZCTmZFZFQ0S2RtMkJwMFBnTjFpazIyb3lrLXMzTTJR?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-31T14:08:00.000Z"
+    },
+    {
+      "title": "STAT+: Inside one doctor’s efforts to preserve the lost art of breech births",
+      "link": "https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-31T09:30:00.000Z"
+    },
+    {
+      "title": "Opinion: The most-read First Opinions of 2026",
+      "link": "https://www.statnews.com/2026/12/31/first-opinion-stat-most-read-2026/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-31T09:30:00.000Z"
+    },
+    {
+      "title": "STAT+: The top medical advances of 2026",
+      "link": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-31T09:30:00.000Z"
+    },
+    {
+      "title": "3 trends to watch in trust in science",
+      "link": "https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/?utm_campaign=rss",
+      "source": "STAT News",
+      "date": "2026-12-31T09:30:00.000Z"
+    },
+    {
+      "title": "Elizabeth Laipson",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtZHRNUXVtTE10bmZNWUN1cm9ucUxEOVo2NTNwMzJxc3A3U1I3RU9ueDYtZGJvUG5BcWphbUtmUXo2UDNpbW9EYjJYY29HNXl6QUVOeHZmYWcyaXljOWQ1ckttNzRWTHJw?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-30T20:37:06.000Z"
+    },
+    {
+      "title": "John Monroe",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16ak5qYV85dGQ4T01VZzlvOXFudzJRUGxJN1UtT2ZsVlR5WTJmdFFLRGNKS1hOSF81dGMxMHZUb1QzMzZaZjRQeHBROXpPdUZIQUlzcW9tWjhLZlRiS3ZmXw?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-30T17:38:28.000Z"
+    },
+    {
+      "title": "Building member bonds at HIMSS' New York State chapter",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNU1jVTllT0N1WFlVLXltMFJiUmllc0hZTUc2dk5qWnNpdjJ4dVBrakNDbnVKTDE4NTdrd3duRGV2NnhtQmtLSk1GN0c5YVVMTTA4YUlaTlRmeURfY25mT0UtaVZqbkVNUzhMemk0UUF0a2gzVkF0TGFhcF9lTS1rN2FybHBrb054UUIwRW1ucTdFOWs?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-22T20:28:00.000Z"
+    },
+    {
+      "title": "How telehealth could transform senior care in 2027",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYVQtWEE3SU00SFJKUm1wZ1owMGNIZFNHNHlGRHJPMUkwUmU5NjY4dGdZdGxGQlNzanNDdzE2Y1ItRjZqZTRIbWFNYldhMnl1YUVEYkhaTEJjTGpNRmhXamNoQ202RFYyQ2FmRE5yVW9TZmp5US1mcDJrdVNZWS1HNjM3bGV4LXlWclZHSUJR?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-22T17:13:55.000Z"
+    },
+    {
+      "title": "CHAI releases AI cybersecurity playbooks to ready healthcare SecOps",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbmY3RVpGbWhQWWRHTjlpWVBNODRZcURvNDU5SGFkdnJ1Tmppbkxld21rTDAyOF9fTy1KV1MzaF9RVzhPT1QtbjJUcTRaS052OUx6cDMxX05QSXNyamNHcEVOQnJ4T2c1cUZHZk5IQUZ3M3NnY29vSTVJalUtM3ZSbXFVTlZnbF9fZDlYRFlUdEdabzdpQmlnRE8wRzVKWWZYVEFzag?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-21T20:31:18.000Z"
+    },
+    {
+      "title": "Among the many things AI is changing in healthcare: clinicians' identity",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd08yR1AtYVZQMEQ2cDhITHB0dE92SnkzMHVyMmgweVYwQzU4QkRsdDR5cmdscG5lNlpGeDlCa3JIM05zX3NQT2RfU3ZZWDYxTllCWnFsUUd4OUJkVjZHdVZwYlVFcmFzOG5NZDhhdkJ2dDdTWk5RbW95dDhNT2hGb0VKUmlWdEFtNzNNTlpBRm5iYUd6dWR5MUVwMm5KNU9I?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-21T14:00:00.000Z"
+    },
+    {
+      "title": "Diabetes-focused startup bags $17M Series B funding and more briefs",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOajNjUnByaGUtTVdPdnlJV3daOHZ6N055Z2RRQkVXdVc1clpybnFWQ1ByeVFGMUVyTVJyWFdQUkpMRlQyYURJZmFzNGlLVV8yakJGZFIzcVlycER0OXRCY3RIYXVtb2tuWTY5akN4N04zd0dRNzRQbUR1d1FzQTdiTC11ZUhrbXVaZjB2R1BFM3hzWVRQeEt6cVhRVVZ5T2J5Q1FlSVZxWGQ3Y3M?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2026-12-21T05:51:41.000Z"
+    },
+    {
+      "title": "AI should sit 'silently' within EMR workflows",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYjZiSTdYQi05SkozM19BYU1yQkNmN2FWV0doZjF1VG1lRkxOcnBaOXRMTXlObkhqbDd5WWNpTlk0T0JkSUNlZ0ZfUUh6R3hRb3pLSmEtQUFfeEkwdEpvM1hQc3BKTjFsai1lTDJkQ0JLQUlnWDhrcmlyd2RDbWU5WjJ3cVdnM3dwdklsdFR4dC0?oc=5",
+      "source": "Healthcare IT News",
+      "date": "2026-12-18T08:00:00.000Z"
+    },
+    {
+      "title": "ASIA",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5IeDZzTDUxRUdid25tSjVkVmNsMnFFTUdsOF9iTzFoMV9SU2ZNSFhnbjJPeUVSTmRWM2NYZ3R2V3A4V2FxRjhobEpBMA?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2021-08-31T07:13:56.000Z"
+    }
+  ]
+}
