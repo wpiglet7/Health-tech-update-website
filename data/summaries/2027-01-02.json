@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T01:52:15.227Z",
+  "mode": "ai",
+  "model": "claude-haiku-4-5",
+  "newCount": 1,
+  "sources": {
+    "MobiHealthNews": 1
+  },
+  "summary": "I appreciate you setting up this task, but I notice you've only provided one headline stub from MobiHealthNews without the full article title or content. The entry shows \"- [MobiHealthNews] Provider\" which appears incomplete.\n\nTo write an accurate and useful daily digest, I would need the complete headlines and ideally brief summaries or key details from all the articles you'd like me to cover. Could you please provide the full list of today's articles from STAT News, MedCity News, Healthcare IT News, and MobiHealthNews with complete titles and descriptions?",
+  "items": [
+    {
+      "title": "Provider",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94SUh0SFNlY016XzJQY3RTSTg2aHhUcHlheWZ4NDFNejN2d21QZXRFb3VWclp5U3ZVNjJBOTd4WHJZOU9uMy1UcjN5TUl5c2prdkNWejVSNjZjbnlzNElRbHNiX1B2UEVaeUQycldMbmd3SUJ3Mm1n?oc=5",
+      "source": "MobiHealthNews",
+      "date": "2025-05-05T08:26:39.000Z"
+    }
+  ]
+}
